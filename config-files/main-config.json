@@ -10,268 +10,97 @@
     "transport": "The calendar's transport chip comes ONLY from a stop's `leg`; plan activities never generate one. So naming a train/flight inside a plan activity's desc is safe and will not duplicate the calendar event.",
     "consistency": "A fact often lives in several places (description, highlights, food picks, notes.bookInAdvance, AND the day plan). When one changes, update all of them in the same pass; before overwriting existing detailed content, confirm it's intended rather than silently replacing it."
   },
-  "pageTitle": "Europe — {tripStart} to {tripEnd}, 2026",
-  "_statsNote": "Hero cards. Edit the values (these are budget estimates, not derived from data).",
-  "eurailPassCost": "658",
-  "statAvgPerNight": "~€115",
-  "_timelineNote": "Booking urgency timeline. Use {date:CityName} to reference a stop's date — it auto-updates if you change the stop.",
-  "timelineNow": "<strong>Hofburg</strong> — Sisi Museum, Imperial Apartments and Silver Collection, {date:Vienna} 16:15 if it fits after the Treasury: fixed-admission-time ticket, book online, last admission 16:30. <strong>Porgy &amp; Bess</strong> Sep 8, 20:30 — the David Helbock Sousaphon Trio, small room, buy at porgy.at.",
-  "timelineSoon": "<strong>Belvedere</strong> (Vienna) — 09:00, Sep 9, timed entry. The last Vienna ticket outstanding.",
-  "timelineJuly": "Nothing outstanding — the Dresden stopover is a walk-up Altstadt block with no timed ticket in it.",
-  "timeline60Days": "Nothing outstanding — every train and flight from here is reserved: RJ 252 to Prague, RJ 382 up the Elbe to Dresden, the Eurostar to Paris, TGV 6611 to Lyon, EasyJet to Venice, the Frecciarossa legs through Bologna and Florence, and FA 8551 to Rome.",
-  "staysTimelineNow": "<strong>London</strong> (Sep 16–20, with parents) — the last stay without a booking.",
-  "staysTimelineSoon": "<strong>Vienna</strong> (Miiro Spittelberg), <strong>Prague</strong>, <strong>Berlin</strong> — booked and paid.",
-  "staysTimeline2Months": "<strong>Paris</strong> (Le Marais), <strong>Lyon</strong>, <strong>Venice</strong>, <strong>Florence</strong>, <strong>Rome</strong> — booked and paid.",
-  "staysTimelineFlexible": "<strong>Dresden</strong> and <strong>Bologna</strong> are same-day stops on the way to Berlin and Florence — no bed needed for either.",
+  "pageTitle": "Belize — {tripStart} to {tripEnd}, 2027",
   "_actsNote": "Acts group stops in the Itinerary tab. Date range and nights are auto-computed from member stops. 'tagline' is whatever extra descriptor you want; the renderer combines: {dateRange} · {tagline} · {nights}",
   "acts": [
     {
       "num": "I",
-      "title": "Netherlands",
-      "tagline": ""
+      "title": "Cayo — Jungle & Caves",
+      "tagline": "San Ignacio"
     },
     {
       "num": "II",
-      "title": "Belgium",
-      "tagline": ""
-    },
-    {
-      "num": "III",
-      "title": "Austria/Germany",
-      "tagline": ""
-    },
-    {
-      "num": "IV",
-      "title": "Czech Republic",
-      "tagline": ""
-    },
-    {
-      "num": "V",
-      "title": "Germany",
-      "tagline": ""
-    },
-    {
-      "num": "VI",
-      "title": "United Kingdom",
-      "tagline": ""
-    },
-    {
-      "num": "VII",
-      "title": "France",
-      "tagline": ""
-    },
-    {
-      "num": "VIII",
-      "title": "Italy",
-      "tagline": ""
+      "title": "The Cayes — Reef & Islands",
+      "tagline": "Caye Caulker → San Pedro"
     }
   ],
   "_trainRegionsNote": "Groups of legs in the Trains tab. Date range auto-computed from member stops. Renderer combines: {dateRange} · {tagline}",
   "trainRegions": [
     {
-      "title": "Amsterdam→Berlin"
+      "title": "Arrival & Cayo"
     },
     {
-      "title": "London"
+      "title": "Island hopping"
     },
     {
-      "title": "France"
-    },
-    {
-      "title": "Italy"
+      "title": "Fly home"
     }
   ],
   "_staysRegionsNote": "Date range auto-computed. Renderer: {dateRange} · {nights} · {tagline}",
   "staysRegions": [
     {
-      "title": "Amsterdam→Berlin"
+      "title": "Cayo"
     },
     {
-      "title": "London"
+      "title": "Caye Caulker"
     },
     {
-      "title": "France"
-    },
-    {
-      "title": "Italy"
+      "title": "San Pedro"
     }
   ],
   "_planNote": "Per-day plans for the Itinerary tab. Each stop has a \"plan\" array of {date,name,cost} entries — one stub per day is pre-created. Fill in name (e.g. \"Colosseum tour\") and cost (number, e.g. \"18\"). Named entries show as a bulleted day-by-day list under the city AND as the event name on the Calendar. Costs roll up into the Activities total at the bottom of the Itinerary tab. Add or remove entries freely; blank ones are ignored.",
   "_stopsNote": "One entry per city. Edit 'start' or 'nights' here and every reference everywhere updates. In leg.detail, use {date} for this stop's arrival date — it's added automatically if you omit it. 'weather' shows the typical temp range, conditions, and approx sunrise/sunset for that stop's dates on the Itinerary tab — edit tempRange/type/sunrise/sunset freely.",
   "tripEnd": {
-    "date": "2026-10-08",
-    "label": "✈ FCO→ORD",
-    "lat": 41.8003,
-    "lng": 12.2389,
-    "country": "it",
-    "when": "10:00",
-    "transport": "FCO-ORD 10:00, flight AA 111 (~10h30, lands ORD 13:30 Chicago time). Leonardo Express from Roma Termini → FCO: 32 min."
+    "date": "2027-02-16",
+    "label": "✈ BZE→ORD / BOS",
+    "lat": 17.5391,
+    "lng": -88.3082,
+    "country": "bz",
+    "when": "14:45",
+    "transport": "Chicago: AA 2:45 PM BZE→DFW→ORD, lands 10:00 PM. Boston: AA 3:49 PM BZE→MIA→BOS, lands 12:59 AM Feb 17. Be at BZE by ~12:15 PM (Chicago flight)."
   },
-  "_homeNote": "Where the 'you are here' marker sits on the map before the trip starts and after it ends. During the trip it moves to whichever city that day belongs to. 'tz' is the clock the countdown runs on before departure; 'tripTimeZone' is the clock the marker runs on during the trip, so every viewer sees the same day whatever time zone their own device is in.",
+  "_homeNote": "Brendan flies from Chicago; his brother flies from Boston (the marker uses Chicago as home). Belize has no daylight saving: Feb = Chicago time (CST), so no jet lag.",
   "home": {
     "name": "Chicago",
     "lat": 41.8781,
     "lng": -87.6298,
     "tz": "America/Chicago"
   },
-  "tripTimeZone": "Europe/Paris",
-  "foodBookingGuide": {
-    "title": "Restaurant Booking Guide",
-    "intro": "Most tables only open 2–6 weeks out — you can't book them in June. This is the order of operations for the ones that matter.",
-    "tiers": [
-      {
-        "when": "Now (call / book this week)",
-        "items": [
-          {
-            "name": "Il Santo Bevitore",
-            "city": "Florence",
-            "action": "Reserve online (their site or Dish Cult) for the evening of Sep 30 — fills on weeknights. Open daily; no phone-only constraint."
-          },
-          {
-            "name": "Afternoon Tea at Fortnum & Mason",
-            "city": "London",
-            "action": "Book online now; Diamond Jubilee Salon slots for Sep 16–19 fill months ahead."
-          },
-          {
-            "name": "Gasthaus Pöschl",
-            "city": "Vienna",
-            "action": "Call to reserve for Sep 6 (phone only, no online booking; cash only)."
-          }
-        ]
-      },
-      {
-        "when": "From early August (as each city's window opens)",
-        "items": [
-          {
-            "name": "De Belhamel, Trattoria Koevoet",
-            "city": "Amsterdam",
-            "action": "Koevoet booked for Aug 30, 20:45."
-          },
-          {
-            "name": "Zum fidelen Affen",
-            "city": "Salzburg",
-            "action": "Reserve a day or two ahead for Sep 4 (arrival-day dinner); closed Sun."
-          },
-          {
-            "name": "Bistro Bruut",
-            "city": "Bruges",
-            "action": "Reserve for the evening of Sep 1 — small room, books out several days ahead. Arrival night (Aug 31) stays walk-in."
-          }
-        ]
-      },
-      {
-        "when": "From mid-August (London, ~4 weeks out)",
-        "items": [
-          {
-            "name": "Noble Rot",
-            "city": "London",
-            "action": "Book online for Sep 16–19."
-          },
-          {
-            "name": "Connaught Bar",
-            "city": "London",
-            "action": "Reserve for a Mayfair evening with your parents."
-          }
-        ]
-      },
-      {
-        "when": "From early–mid September (≈2 weeks out)",
-        "items": [
-          {
-            "name": "Le Garet, Café des Fédérations",
-            "city": "Lyon",
-            "action": ""
-          },
-          {
-            "name": "Anice Stellato",
-            "city": "Venice",
-            "action": "Book a few days ahead for Sep 28 (closed Mon/Tue)."
-          },
-          {
-            "name": "Da Teo",
-            "city": "Rome",
-            "action": ""
-          },
-          {
-            "name": "Roscioli",
-            "city": "Rome",
-            "action": "The hardest table of the five Rome nights; online reservations open ~1 month ahead and vanish fast, so set a reminder for early September and book the instant the window flips (fall back to sister Rimessa Roscioli if full)."
-          }
-        ]
-      },
-      {
-        "when": "Once you're in town (reserve a few days ahead)",
-        "items": [
-          {
-            "name": "Hemingway Bar",
-            "city": "Prague",
-            "action": ""
-          },
-          {
-            "name": "Locale Firenze",
-            "city": "Florence",
-            "action": ""
-          },
-          {
-            "name": "The Jerry Thomas Speakeasy",
-            "city": "Rome",
-            "action": "Needs the website password + reservation."
-          },
-          {
-            "name": "Cordobar",
-            "city": "Berlin",
-            "action": ""
-          },
-          {
-            "name": "Door 74",
-            "city": "Amsterdam",
-            "action": ""
-          }
-        ]
-      }
-    ],
-    "footer": "Already confirmed: La Meunière and Racine (Lyon)."
-  },
+  "tripTimeZone": "America/Belize",
   "_notesNote": "Bottom of the Itinerary tab. {date:CityName} placeholders work here too.",
   "notes": {
     "bookInAdvance": [
-      "✓ Rijksmuseum (Amsterdam) — 10:00, Aug 30",
-      "✓ Belfry climb (Bruges) — 09:20, Sep 1 — timed slot, ticket in Apple Wallet,",
-      "✓ Ghent Altarpiece, Saint Bavo's Cathedral (Ghent) — 10:30, Sep 2 — timed entry into the viewing room and it sells out days ahead; booked at sintbaafskathedraal.be.",
-      "✓ Bruxelles-Midi → Köln Hbf ICE — 14:25–16:15, Sep 2, booked",
-      "✓ Munich → Salzburg Railjet/EC — morning of Sep 4 — bahn.de or oebb.at, its own ticket separate from the Nightjet",
-      "✓ Imperial Treasury (Vienna) — 15:00, Sep 7",
-      "Hofburg Sisi Museum/Imperial Apartments (Vienna) — 16:15, Sep 7",
-      "Porgy & Bess (Vienna) — 20:30, Sep 8 — David Helbock Sousaphon Trio; buy at porgy.at now, the room is small.",
-      "Belvedere (Vienna) — 09:00, Sep 9",
-      "✓ Hohenschönhausen / Stasi prison (Berlin) — 10:00, Sep 14",
-      "✓ Reichstag DOME (Berlin) — 18:15, Sep 13 — booking no. SYS-20260814-023003; arrive 18:00, passport required.",
-      "✓ Reichstag roof terrace (Berlin) — 18:45, Sep 14 — booking no. SYS-20260813-230240; arrive 18:30, passport required. KEPT DELIBERATELY as a free backup in case the Sep 13 dome is cancelled for parliamentary business or weather (notice comes by email only). Terrace only — the dome is closed Sep 14–18 for cleaning.",
-      "✓ Royal Cinque Ports golf — 11:00, Sep 17",
-      "✓ Louvre (Paris) — 14:00, Sep 20",
-      "✓ Sainte-Chapelle (Paris) — 09:00, Sep 21",
-      "✓ Notre-Dame (Paris) — 10:30, Sep 21",
-      "✓ Musée d'Orsay (Paris) — 10:00, Sep 22",
-      "✓ Versailles — 09:00, Sep 23",
-      "✓ Ober Mamma (Paris) — 20:00, Sep 23 — counter seat, party of 1, réservation 8HNJ6Y3FWEA9",
-      "✓ Bell Tower (Venice) — 18:30, Sep 27",
-      "✓ St. Mark's Basilica Complete Experience (Venice) — 09:30, Sep 28",
-      "✓ Doge's Palace (Venice) — 11:15, Sep 28",
-      "✓ Archiginnasio Anatomical Theatre (Bologna) — 14:30, Sep 29",
-      "✓ Florence Duomo / Brunelleschi Pass — 08:15, Sep 30",
-      "✓ Uffizi (Florence) — 10:00, Sep 30",
-      "✓ Siena Duomo — 13:30, Oct 1",
-      "✓ Accademia / the David (Florence) — 09:30, Oct 2",
-      "✓ Vatican Museums + Sistine Chapel — 08:00, Oct 5",
-      "✓ St. Peter's Basilica + Dome (stairs) — 14:30/15:30, Oct 5",
-      "✓ Galleria Borghese (Rome) — 13:00–15:00, Oct 7"
+      "ATM cave (San Ignacio) — Feb 10 — LIMITED SPOTS, confirm availability before booking anything else. Not yet booked.",
+      "Hol Chan & Shark Ray Alley snorkel (Caye Caulker) — Feb 12 — not yet booked.",
+      "Water taxi schedules for Feb 11, Feb 14 and Feb 16 — CONFIRM; times in this plan are general knowledge, not a timetable.",
+      "Hotels — nothing booked; rates are estimates, get live rates for each town."
+    ],
+    "budget": [
+      "ALL FIGURES ARE ESTIMATES unless marked FARE. Two travelers; assumes ONE shared room per town (not stated — confirm).",
+      "Flights (FARE, as quoted): Boston $687 + Chicago $816 = $1,503",
+      "Hotels, pre-tax (EST, your rates): $680–$1030 per room for 7 nights — San Ignacio 2 nts @ $90–130, Caye Caulker 3 nts @ $100–150, San Pedro 2 nts @ $100–160",
+      "Hotels with 19% tax + service (EST): $809–$1,226",
+      "Ground transport, both travelers (EST): $176–$216 — airport shuttle $20–40 pp, SI→Caye Caulker van+ferry ~$43 pp, Caye Caulker→San Pedro water taxi ~$25 pp. San Pedro→BZE on Feb 16: PRICE NOT PROVIDED, not included.",
+      "Activities, both travelers (EST): $530 — ATM cave $150 pp (or Xunantunich + tubing $130 pp) + Hol Chan snorkel $115 pp",
+      "Food and other: GUESS — $640 placeholder (~$40 pp/day × 8 days). You said these are your estimates but gave no figures; replace with your own.",
+      "Estimated total with 10% buffer (EST): ~$4,020–$4,530 for both of you (~$2,010–$2,260 each, flights not split by person)"
+    ],
+    "confirm": [
+      "United nonstop ORD→BZE for Feb 9 and Feb 16 — not checked yet; could beat the AA connections.",
+      "Live hotel rates for each town.",
+      "ATM cave booking (limited spots).",
+      "Water taxi schedules for Feb 11, 14 and 16.",
+      "Current US State Department advisory for Belize.",
+      "Boat timings, Secret Beach and the Tropic Air hop are from general knowledge — verify them."
     ]
   },
   "trainReminders": [
-    "<strong>Passholder seat reservations sell out.</strong> TGV, Frecciarossa, Eurostar & Railjet all require a separate seat reservation even with a rail pass.",
-    "On <strong>bahn.de</strong>, choose \"Eurail/Interrail pass\" as the ticket type to reserve German ICE seats cheaply and change them for free.",
-    "Keep mobile tickets and confirmation codes saved <strong>offline</strong> (screenshots) — station Wi-Fi and roaming can be unreliable.",
-    "✓ <strong>Nightjet NJ 469</strong> Köln 21:51 → München Ost 05:43 is booked and paid — sleeper cabin, wagon 434, seat 65. The Brussels→Köln and Munich→Salzburg legs are separate tickets and are <em>not</em> included.",
-    "✓ <strong>Bruxelles-Midi 14:25 → Köln Hbf 16:15</strong> is booked — direct, 1h50m, 1 traveller. Reached off the 13:25 Gent-Sint-Pieters train with a 32-minute change at Midi."
-  ]
+    "<strong>Everything below is unconfirmed</strong> — times, durations and prices are estimates until you check live schedules.",
+    "<strong>Avoid driving at night between towns</strong> and spend as little time in Belize City as possible.",
+    "<strong>Both outbound flights land at BZE 1:47 PM</strong> — share one airport shuttle to San Ignacio (~2 hrs).",
+    "<strong>Feb 16 is the tightest day:</strong> water taxi out of San Pedro by ~9:30 AM (~75 min) puts you at BZE ~12:15 PM for the 2:45 PM Chicago flight. A Tropic Air hop is the lower-stress option (verify)."
+  ],
+  "statAvgPerNight": "~$100–160 (EST)",
+  "timelineNow": "<strong>ATM cave</strong> (San Ignacio) — limited spots, confirm availability first.",
+  "footerLeft": "Chicago + Boston → Belize · {tripStart} to {tripEnd}, 2027"
 }

@@ -20,6 +20,7 @@ const COUNTRIES = {
   hu:{name:'Hungary',         color:'#5C7A4A', tz:'Europe/Budapest'},   // flag green
   pl:{name:'Poland',          color:'#C61F36', tz:'Europe/Warsaw'},     // flag red
   hr:{name:'Croatia',         color:'#27408B', tz:'Europe/Zagreb'},     // flag blue
+  bz:{name:'Belize',          color:'#003F87', tz:'America/Belize'},    // flag blue
   ie:{name:'Ireland',         color:'#1B8A5A', tz:'Europe/Dublin'},     // flag green
 };
 // Fallback for any country code not in the map above — keeps map/calendar from crashing
@@ -57,8 +58,8 @@ const TRIP_HOME = {name:'Chicago', lat:41.8781, lng:-87.6298, tz:'America/Chicag
 // The clock the trip runs on, so every viewer sees the same day whatever zone their device is in.
 // Every stop but London is CET/CEST; London trails by an hour, which only matters for the last
 // hour of a London day. Config: `tripTimeZone`.
-let TRIP_TZ = 'Europe/Paris';
-const TRIP_END = {name:'Rome FCO ✈ Home', date:'2026-10-08', label:'✈ FCO→ORD', lat:41.8003, lng:12.2389, cc:'it', transport:'Leonardo Express from Roma Termini → FCO: 32 min. Fly home Oct 8 — direct ORD connections on United and American.'};
+let TRIP_TZ = 'America/Belize';
+const TRIP_END = {name:'Belize BZE ✈ Home', date:'2027-02-16', label:'✈ BZE→ORD', lat:17.5391, lng:-88.3082, cc:'bz', transport:'Fly home Feb 16 from Belize City (BZE).'};
 
 function _fmtIso(iso){const [y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d);}
 function _dateKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
@@ -1254,8 +1255,8 @@ function initMap(){
   // Set on the constructor rather than in a load handler — the OpenFreeMap style occasionally
   // fails to finish loading, and the camera shouldn't depend on that.
   const here=_whereAmI();
-  const cam=here.stop?{center:[6.5,47.5],zoom:isMobile?3.6:4.4}
-                     :{center:[(TRIP_HOME.lng+12.5)/2,44],zoom:isMobile?1.2:2.6};
+  const cam=here.stop?{center:[-88.2,17.5],zoom:isMobile?7.2:8.4}
+                     :{center:[-88.2,17.5],zoom:isMobile?7.2:8.4};
   const map=new maplibregl.Map({container:'trip-map',style,center:cam.center,zoom:cam.zoom,attributionControl:false,dragRotate:true});
   window._map=map;
   // The home framing has to hold Chicago and Rome at once, and how much longitude a given zoom
@@ -1266,7 +1267,7 @@ function initMap(){
   // basemap control buttons.
   if(!here.stop){
     _sizeMap();
-    try{ map.fitBounds([[TRIP_HOME.lng-7,35],[20,56]],{padding:{top:70,right:110,bottom:50,left:30},duration:0,animate:false}); }catch(e){}
+    try{ map.fitBounds([[-89.3,16.9],[-87.6,18.2]],{padding:{top:70,right:110,bottom:50,left:30},duration:0,animate:false}); }catch(e){}
   }
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-left');
   // Attribution collapsed to just the ⓘ by default (click to expand).
@@ -1705,6 +1706,7 @@ function renderBookingGuide(g){
 // Inline SVG flags (zero network requests). Renders to the right of the photo slideshow on
 // desktop — see .stop-media / .stop-flag in styles.css. Defined once, reused across stops.
 const FLAGS = {
+  bz:'<svg viewBox="0 0 3 2"><rect width="3" height="2" fill="#003F87"/><rect width="3" height="0.25" fill="#CE1126"/><rect y="1.75" width="3" height="0.25" fill="#CE1126"/><circle cx="1.5" cy="1" r="0.62" fill="#fff"/></svg>',
   nl:'<svg viewBox="0 0 3 2"><rect width="3" height="2" fill="#fff"/><rect width="3" height="0.6667" fill="#AE1C28"/><rect y="1.3333" width="3" height="0.6667" fill="#21468B"/></svg>',
   be:'<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#000"/><rect x="1" width="1" height="2" fill="#FDDA24"/><rect x="2" width="1" height="2" fill="#EF3340"/></svg>',
   de:'<svg viewBox="0 0 3 2"><rect width="3" height="0.6667" fill="#000"/><rect y="0.6667" width="3" height="0.6667" fill="#DD0000"/><rect y="1.3333" width="3" height="0.6667" fill="#FFCE00"/></svg>',
@@ -1892,6 +1894,10 @@ function renderItinerary(cfg){
     }).join('');
     html+=`<div class="notes"><div class="note-block"><h3>Book in advance</h3><ul class="book-list">${bkLi}</ul></div></div>`;
   }
+  [['budget','Budget (estimates)'],['confirm','Confirm before booking']].forEach(([k,t])=>{
+    if(!(notes[k]||[]).length)return;
+    html+=`<div class="notes"><div class="note-block"><h3>${t}</h3><ul class="book-list">${notes[k].map(n=>`<li class="bk-todo">${_resolve(n,_tripCtx())}</li>`).join('')}</ul></div></div>`;
+  });
   el.innerHTML=html;
   _initSlideshows(el);
 

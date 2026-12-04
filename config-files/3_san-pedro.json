@@ -1,0 +1,137 @@
+{
+  "_city": "SAN PEDRO",
+  "photos": [],
+  "act": 1,
+  "trainRegion": 1,
+  "staysRegion": 2,
+  "name": "San Pedro",
+  "country": "bz",
+  "start": "2027-02-14",
+  "nights": 2,
+  "lat": 17.9167,
+  "lng": -87.9667,
+  "arrival": "⛴ Caye Caulker→San Pedro",
+  "hub": true,
+  "weather": {
+    "tempRange": "EST — check forecast",
+    "type": "Dry season (general knowledge)",
+    "sunrise": "",
+    "sunset": ""
+  },
+  "language": {
+    "native": "English",
+    "nativePct": 100,
+    "englishPct": 100
+  },
+  "description": "Ambergris Caye's main town, explored by golf cart. Two days of beaches, the north end and Secret Beach, then a boat back to the airport.",
+  "highlights": [
+    "Golf cart",
+    "Beaches",
+    "Secret Beach"
+  ],
+  "specialHighlights": [
+    "Golf cart rental included"
+  ],
+  "leg": {
+    "mode": "⛴",
+    "route": "Caye Caulker → San Pedro",
+    "detail": "Water taxi, ~30 min (EST)",
+    "duration": "~30 min (EST)",
+    "fee": "~$25 pp (EST)",
+    "feeSub": "one way",
+    "when": "Morning (time TBC)",
+    "urgency": "soon",
+    "note": "CONFIRM the Feb 14 water taxi schedule.",
+    "booked": ""
+  },
+  "legOut": {
+    "mode": "⛴",
+    "route": "San Pedro → BZE",
+    "detail": "Water taxi out by ~9:30 AM, ~75 min (EST); Tropic Air hop is the lower-stress option (verify)",
+    "duration": "~75 min (EST)",
+    "fee": "price not provided",
+    "feeSub": "",
+    "when": "09:30–~10:45",
+    "urgency": "soon",
+    "note": "At BZE by ~12:15 PM for the 2:45 PM Chicago flight (Boston flight 3:49 PM). CONFIRM Feb 16 schedule.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "San Pedro",
+    "bookedTotal": "",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Coastal Bay Suites",
+        "desc": "Option · golf cart rental included · $100–160/night (EST, not a quote)",
+        "price": "",
+        "address": "San Pedro, Belize",
+        "links": []
+      },
+      {
+        "name": "Hotel Royal Blue",
+        "desc": "Option · golf cart rental included · $100–160/night (EST, not a quote)",
+        "price": "",
+        "address": "San Pedro, Belize",
+        "links": []
+      },
+      {
+        "name": "Ramon's Village",
+        "desc": "Splurge option · rate not provided",
+        "price": "",
+        "address": "San Pedro, Belize",
+        "links": []
+      }
+    ],
+    "note": "Feb 14–16 (2 nights). Rates are your estimates; 19% tax and service extra. Live rates NOT CHECKED."
+  },
+  "plan": [
+    {
+      "date": "2027-02-14",
+      "activities": [
+        {
+          "name": "Water taxi to San Pedro",
+          "time": "",
+          "endTime": "",
+          "cost": "25",
+          "desc": "~30 min, ~$25 pp (EST). Confirm Feb 14 schedule."
+        },
+        {
+          "name": "Golf cart + beaches",
+          "time": "",
+          "endTime": "",
+          "cost": "",
+          "desc": "Golf cart rental included with Coastal Bay Suites / Hotel Royal Blue."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-15",
+      "activities": [
+        {
+          "name": "Free day — golf cart to the north end and Secret Beach",
+          "time": "",
+          "endTime": "",
+          "cost": "",
+          "desc": "Secret Beach details are from general knowledge — verify access and route before going."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "activities": [
+        {
+          "name": "Depart San Pedro by water taxi",
+          "time": "09:30",
+          "endTime": "12:15",
+          "cost": "",
+          "desc": "~75 min to Belize City, at BZE ~12:15 PM for the 2:45 PM Chicago flight. Tropic Air hop is the lower-stress option. Confirm schedule; price not provided."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>No restaurants chosen yet. Food costs are guesses.</p>",
+    "picks": []
+  }
+}

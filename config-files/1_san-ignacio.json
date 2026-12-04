@@ -1,0 +1,106 @@
+{
+  "_city": "SAN IGNACIO",
+  "photos": [],
+  "act": 0,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "San Ignacio",
+  "country": "bz",
+  "start": "2027-02-09",
+  "nights": 2,
+  "lat": 17.1561,
+  "lng": -89.0714,
+  "arrival": "✈ ORD/BOS→BZE",
+  "hub": true,
+  "weather": {
+    "tempRange": "EST — check forecast",
+    "type": "Dry season (general knowledge)",
+    "sunrise": "",
+    "sunset": ""
+  },
+  "language": {
+    "native": "English",
+    "nativePct": 100,
+    "englishPct": 100
+  },
+  "description": "Jungle base in Belize's Cayo district, about 2 hours from the airport. Used for the ATM cave tour and Maya ruins. Belize is on Chicago time, so no jet lag.",
+  "highlights": [
+    "ATM cave",
+    "Xunantunich",
+    "Cave tubing"
+  ],
+  "specialHighlights": [
+    "ATM cave (limited spots)"
+  ],
+  "leg": {
+    "mode": "✈",
+    "route": "ORD / BOS → BZE → San Ignacio",
+    "detail": "American Airlines via MIA (Boston, Chicago); shared shuttle ~2 hrs (EST)",
+    "duration": "~2h shuttle (EST)",
+    "fee": "$20–40 pp (EST)",
+    "feeSub": "shuttle",
+    "when": "13:47–~16:30 (EST)",
+    "urgency": "soon",
+    "note": "Both flights land 1:47 PM — share one shuttle. Boston: AA 7:20 AM BOS→MIA→BZE. Chicago: AA 7:00 AM ORD→MIA→BZE. United nonstop ORD→BZE NOT YET CHECKED.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "San Ignacio / Cayo",
+    "bookedTotal": "",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Cahal Pech Village Resort",
+        "desc": "Primary pick · $90–130/night (EST, not a quote)",
+        "price": "",
+        "address": "San Ignacio, Belize",
+        "links": []
+      },
+      {
+        "name": "Windy Hill Resort",
+        "desc": "Backup · $90–130/night (EST, not a quote)",
+        "price": "",
+        "address": "San Ignacio, Belize",
+        "links": []
+      }
+    ],
+    "note": "Feb 9–11 (2 nights). Rates are your estimates; 19% hotel tax and service charge is extra. Live rates NOT CHECKED."
+  },
+  "plan": [
+    {
+      "date": "2027-02-09",
+      "activities": [
+        {
+          "name": "Land at BZE · shared shuttle to San Ignacio",
+          "time": "13:47",
+          "endTime": "16:30",
+          "cost": "30",
+          "desc": "Both flights land 1:47 PM. Shuttle ~2 hrs, $20–40 pp (ESTIMATE). Don't linger in Belize City."
+        },
+        {
+          "name": "Dinner in town",
+          "time": "18:30",
+          "endTime": "",
+          "cost": "",
+          "desc": "Walk to dinner in San Ignacio; no reservation or pick chosen yet. Food cost is a guess."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "activities": [
+        {
+          "name": "ATM cave tour",
+          "time": "08:00",
+          "endTime": "17:00",
+          "cost": "150",
+          "desc": "~9 hrs (EST). LIMITED SPOTS — confirm availability before booking. ALTERNATIVE: cave tubing + Xunantunich, $130 pp (swap in if ATM is full)."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>No restaurants chosen yet — dinner in town on arrival. All food costs are guesses.</p>",
+    "picks": []
+  }
+}

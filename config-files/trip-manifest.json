@@ -1,24 +1,7 @@
 {
   "stops": [
-    "1_amsterdam",
-    "2_antwerp",
-    "3_bruges",
-    "4_ghent",
-    "5_koln",
-    "6_munich",
-    "7_salzburg",
-    "8_berchtesgaden",
-    "9_salzburg-return",
-    "10_vienna",
-    "11_prague",
-    "12_dresden",
-    "13_berlin",
-    "14_london",
-    "15_paris",
-    "16_lyon",
-    "17_venice",
-    "18_bologna",
-    "19_florence",
-    "20_rome"
+    "1_san-ignacio",
+    "2_caye-caulker",
+    "3_san-pedro"
   ]
 }

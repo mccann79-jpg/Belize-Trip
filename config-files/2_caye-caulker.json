@@ -1,0 +1,118 @@
+{
+  "_city": "CAYE CAULKER",
+  "photos": [],
+  "act": 1,
+  "trainRegion": 1,
+  "staysRegion": 1,
+  "name": "Caye Caulker",
+  "country": "bz",
+  "start": "2027-02-11",
+  "nights": 3,
+  "lat": 17.7433,
+  "lng": -88.0267,
+  "arrival": "⛴ San Ignacio→Caye Caulker",
+  "hub": true,
+  "weather": {
+    "tempRange": "EST — check forecast",
+    "type": "Dry season (general knowledge)",
+    "sunrise": "",
+    "sunset": ""
+  },
+  "language": {
+    "native": "English",
+    "nativePct": 100,
+    "englishPct": 100
+  },
+  "description": "Walkable island with bikes easy to rent. Base for the Hol Chan and Shark Ray Alley snorkel tour, with a free day for bikes, kayaks and beach bars.",
+  "highlights": [
+    "The Split at sunset",
+    "Hol Chan & Shark Ray Alley",
+    "Bikes & kayaks"
+  ],
+  "specialHighlights": [
+    "Hol Chan snorkel"
+  ],
+  "leg": {
+    "mode": "⛴",
+    "route": "San Ignacio → Caye Caulker",
+    "detail": "Morning van plus water taxi, ~4 hrs (EST)",
+    "duration": "~4h (EST)",
+    "fee": "~$43 pp (EST)",
+    "feeSub": "van + ferry",
+    "when": "Morning (time TBC)",
+    "urgency": "soon",
+    "note": "CONFIRM the Feb 11 water taxi schedule. Passes through Belize City — keep it short. Avoid driving at night.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "Caye Caulker",
+    "bookedTotal": "",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Seaside Cabanas",
+        "desc": "Primary pick · $100–150/night (EST, not a quote)",
+        "price": "",
+        "address": "Caye Caulker, Belize",
+        "links": []
+      },
+      {
+        "name": "Iguana Reef Inn",
+        "desc": "Backup · $100–150/night (EST, not a quote)",
+        "price": "",
+        "address": "Caye Caulker, Belize",
+        "links": []
+      }
+    ],
+    "note": "Feb 11–14 (3 nights). Rates are your estimates; 19% tax and service extra. Live rates NOT CHECKED."
+  },
+  "plan": [
+    {
+      "date": "2027-02-11",
+      "activities": [
+        {
+          "name": "Van + water taxi from San Ignacio",
+          "time": "",
+          "endTime": "",
+          "cost": "43",
+          "desc": "~4 hrs (EST), ~$43 pp. Confirm Feb 11 water taxi schedule."
+        },
+        {
+          "name": "The Split at sunset",
+          "time": "17:30",
+          "endTime": "",
+          "cost": "",
+          "desc": "Sunset time not looked up; check the day-of time."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "activities": [
+        {
+          "name": "Hol Chan & Shark Ray Alley snorkel",
+          "time": "",
+          "endTime": "",
+          "cost": "115",
+          "desc": "$115 pp (EST). Not yet booked; start time TBC with the operator."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "activities": [
+        {
+          "name": "Free day — bikes or kayaks, beach bars",
+          "time": "",
+          "endTime": "",
+          "cost": "",
+          "desc": "Island is walkable; bike and kayak rental prices not provided."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>No restaurants chosen yet. Food costs are guesses.</p>",
+    "picks": []
+  }
+}
