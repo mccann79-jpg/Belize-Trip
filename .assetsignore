@@ -1,0 +1,12 @@
+# Files in the repo root that should NOT be uploaded as static assets.
+# wrangler.jsonc serves "./", so without this the whole repo — .git included — gets published.
+# Gitignore syntax. Wrangler never uploads this file itself.
+
+.git/
+node_modules/
+scripts/
+.claude/
+.DS_Store
+README.md
+wrangler.jsonc
+combined-config.json

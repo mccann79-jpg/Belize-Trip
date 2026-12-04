@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Europe — Aug 29 to Oct 8, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css"/>
+<script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+<link rel="stylesheet" href="styles.css?v=50">
+</head>
+<body>
+
+<!-- <div class="route-bar">
+  <div class="route-stops" id="route-stops"></div>
+</div> -->
+
+<div class="tabs-bar">
+  <button class="tab-btn active" onclick="switchTab('map',this)">Map</button>
+  <button class="tab-btn" onclick="switchTab('calendar',this)">Calendar</button>
+  <button class="tab-btn" onclick="switchTab('itinerary',this)">Itinerary</button>
+  <button class="tab-btn" onclick="switchTab('food',this)">Food</button>
+  <button class="tab-btn" onclick="switchTab('booking',this)">Transport</button>
+  <button class="tab-btn" onclick="switchTab('stays',this)">Stays</button>
+  <button class="tab-btn" style="margin-left:auto;color:var(--rust);" onclick="exportTripCSV()">⬇ CSV</button>
+</div>
+
+<!-- ITINERARY -->
+<div id="itinerary-panel" class="tab-panel">
+<main class="content">
+  <div class="section-label">Itinerary <span style="font-size:10px;color:var(--muted);text-transform:none;letter-spacing:0.04em;font-style:italic;font-weight:300;margin-left:auto;"><button class="reset-link" onclick="setActsState(true)">expand all</button> · <button class="reset-link" onclick="setActsState(false)">collapse all</button></span></div>
+
+  <div id="itinerary-stops"></div>
+
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-label">Activities</div><div class="stat-val" id="itinerary-plan-count">—</div><div class="stat-sub" id="itinerary-plan-count-sub">across 0 days</div></div>
+    <!-- Costs are kept in config but not shown on the site.
+    <div class="stat progress-stat"><div class="stat-label">Est. activities cost</div><div class="stat-val" id="itinerary-cost-total">—</div><div class="stat-sub" id="itinerary-cost-total-sub">0 activities priced</div></div> -->
+  </div>
+</main>
+</div>
+
+<!-- MAP -->
+<div id="map-panel" class="tab-panel active">
+  <div id="trip-map"></div>
+  <div class="map-controls">
+    <button class="map-toggle-btn" id="basemap-toggle-btn" onclick="toggleBaseMap()">Satellite</button>
+    <button class="map-toggle-btn" id="terrain-toggle-btn" onclick="toggleTerrain()">Terrain</button>
+    <button class="map-toggle-btn active" id="pins-toggle-btn" onclick="toggleTripPins()">Hide Pins</button>
+    <button class="map-toggle-btn active" id="route-toggle-btn" onclick="toggleTripRoute()">Hide Route</button>
+  </div>
+  <!-- Local time wherever the "you are here" figure is standing. Filled by updateMapClock();
+       hidden until then so it never flashes empty. -->
+  <div class="map-clock" id="map-clock" hidden>
+    <div class="map-clock-place"></div>
+    <div class="map-clock-row"><span class="map-clock-time"></span><span class="map-clock-zone"></span></div>
+  </div>
+  <!-- <div class="map-legend">
+    <h4>Trip Route</h4>
+    <div class="legend-item"><div class="legend-line" id="legend-train" style="background:#c9a84c;"></div>Train</div>
+    <div class="legend-item"><div class="legend-line" id="legend-flight" style="border-top:3px dashed #c9a84c;background:transparent;"></div>Flight</div>
+    <div class="legend-section">Countries</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#7a8c6e;"></div>Netherlands</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#8b7355;"></div>Belgium</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#4a6741;"></div>Germany</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#a0522d;"></div>Austria</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#3a3530;"></div>UK</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#6b5b8b;"></div>France</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#b85c38;"></div>Italy</div>
+  </div> -->
+</div>
+
+<!-- CALENDAR -->
+<div id="calendar-panel" class="tab-panel">
+  <div class="cal-header">
+    <!-- <div class="cal-color-key">
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--nl);"></div>Netherlands</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--be);"></div>Belgium</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--de);"></div>Germany</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--at);"></div>Austria</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--uk);"></div>UK</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--fr);"></div>France</div>
+      <div class="cal-key-item"><div class="cal-key-dot" style="background:var(--it);"></div>Italy</div>
+    </div> -->
+  </div>
+  <div class="cal-months" id="cal-months"></div>
+</div>
+
+<!-- BOOKING -->
+<div id="booking-panel" class="tab-panel">
+<main class="content">
+  <div class="section-label">Transport<span style="margin-left:auto;font-size:10px;text-transform:none;letter-spacing:0.04em;font-style:italic;font-weight:300;color:var(--muted);"><button class="reset-link" onclick="setRegionsState('booking',true)">expand all</button> · <button class="reset-link" onclick="setRegionsState('booking',false)">collapse all</button></span></div>
+
+  <div id="trains-legs"></div>
+
+  <!-- <div class="timeline">
+    <div class="timeline-title">Booking timeline</div>
+    <div class="timeline-row"><div class="timeline-when now">Now</div><div class="timeline-what" data-config-html="timelineNow">Reserve <strong>Eurostar London→Paris</strong> (passholder quota — only 6–16 seats per train, sells out months ahead). Book <strong>The Last Supper</strong> (Milan — months ahead, very limited).</div></div>
+    <div class="timeline-row"><div class="timeline-when soon">Soon</div><div class="timeline-what" data-config-html="timelineSoon">Book Italy Frecciarossa legs on trenitalia.com: Milan→Venice (Sep 25), Venice→Florence (Sep 27). Book regional legs: Florence→Assisi (Oct 1), Assisi→Rome (Oct 2).</div></div>
+    <div class="timeline-row"><div class="timeline-when soon">This week</div><div class="timeline-what" data-config-html="timelineJuly">Book <strong>CDG→MXP flight</strong> (Sep 23). Book <strong>BER→LHR flight</strong>. Book <strong>FCO→ORD return</strong> (Oct 8).</div></div>
+    <div class="timeline-row"><div class="timeline-when later">Trains + flights</div><div class="timeline-what" data-config-html="timeline60Days">Book Germany ICE + OBB Railjet + Czech reservations on bahn.de / oebb.at: Brussels→Bacharach (via Cologne), Bacharach→Munich, Munich→Salzburg, Vienna→Prague, Prague→Berlin.</div></div>
+  </div> -->
+
+  <!-- Costs are kept in config but not shown on the site.
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-label">Eurail pass</div><div class="stat-val" id="trains-pass">—</div><div class="stat-sub">rail pass</div></div>
+    <div class="stat progress-stat"><div class="stat-label">Total so far</div><div class="stat-val" id="trains-total">—</div><div class="stat-sub" id="trains-total-sub">0 legs booked</div></div>
+  </div> -->
+
+  <div class="reminders">
+    <div class="reminders-title">Tips & Tricks</div>
+    <ul id="trains-reminders"></ul>
+  </div>
+</main>
+</div>
+
+<!-- STAYS -->
+<div id="stays-panel" class="tab-panel">
+<main class="content">
+  <div class="section-label">Stays<span style="margin-left:auto;font-size:10px;text-transform:none;letter-spacing:0.04em;font-style:italic;font-weight:300;color:var(--muted);"><button class="reset-link" onclick="setRegionsState('stays',true)">expand all</button> · <button class="reset-link" onclick="setRegionsState('stays',false)">collapse all</button></span></div>
+
+  <div id="stays-cards"></div>
+
+  <!-- <div class="timeline">
+    <div class="timeline-title">Booking timeline</div>
+    <div class="timeline-row"><div class="timeline-when now">Now</div><div class="timeline-what" data-config-html="staysTimelineNow"></div></div>
+    <div class="timeline-row"><div class="timeline-when soon">Next up</div><div class="timeline-what" data-config-html="staysTimelineSoon"></div></div>
+    <div class="timeline-row"><div class="timeline-when later">Later</div><div class="timeline-what" data-config-html="staysTimeline2Months"></div></div>
+    <div class="timeline-row"><div class="timeline-when later">Day stops</div><div class="timeline-what" data-config-html="staysTimelineFlexible"></div></div>
+  </div> -->
+
+  <!-- Costs are kept in config but not shown on the site.
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-label">Avg / night</div><div class="stat-val" id="stays-avg-night" data-config="statAvgPerNight">~€115</div><div class="stat-sub" id="stays-avg-night-sub">boutique &amp; mid-range hotels</div></div>
+    <div class="stat progress-stat"><div class="stat-label">Total</div><div class="stat-val" id="stays-booked-total">—</div><div class="stat-sub" id="stays-booked-count">0 stays</div></div>
+  </div> -->
+
+  <!-- <div class="reminders">
+    <div class="reminders-title">Tips</div>
+    <ul id="stays-reminders"></ul>
+  </div> -->
+</main>
+</div>
+
+<!-- FOOD -->
+<div id="food-panel" class="tab-panel">
+<main class="content">
+  <div class="section-label">Libations<span style="margin-left:auto;font-size:10px;text-transform:none;letter-spacing:0.04em;font-style:italic;font-weight:300;color:var(--muted);"><button class="reset-link" onclick="setRegionsState('food',true)">expand all</button> · <button class="reset-link" onclick="setRegionsState('food',false)">collapse all</button></span></div>
+  <div id="food-cards"></div>
+</main>
+</div>
+
+<footer>
+</footer>
+
+<nav id="city-rail" aria-label="Jump to city"></nav>
+
+<button id="back-to-map" style="display:none" onclick="returnToMap()" title="Back to map">
+  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5 3 5.5v11l4.5-2 5 2 4.5-2v-11l-4.5 2-5-2Z"/><path d="M7.5 3.5v11M12.5 5.5v11"/></svg>
+  <span>Map</span>
+</button>
+
+<script src="app.js?v=58"></script>
+</body>
+</html>

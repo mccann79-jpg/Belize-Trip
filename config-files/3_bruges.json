@@ -1,0 +1,361 @@
+{
+  "_city": "BRUGES",
+  "photos": [
+    "bruges_photo1.webp",
+    "bruges_photo2.webp",
+    "bruges_photo3.webp",
+    "bruges_photo4.webp",
+    "bruges_photo5.webp",
+    "bruges_photo6.webp"
+  ],
+  "transportApps": {
+    "local": "The old town inside the ring canal is entirely walkable — you shouldn't need transit once you're settled. Use a De Lijn bus for the station → hotel run with bags (~10 min vs. a 25-min walk up to Sint-Gillis); contactless card tap works on board.",
+    "rail": "NMBS/SNCB app for Belgian trains."
+  },
+  "souvenirs": [
+    "Bobbin lace",
+    "Chocolate from a Katelijnestraat maker"
+  ],
+  "act": 1,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "Bruges",
+  "country": "be",
+  "start": "2026-08-31",
+  "nights": 2,
+  "lat": 51.2093,
+  "lng": 3.2247,
+  "arrival": "🚆 →Bruges",
+  "weather": {
+    "tempRange": "55–70°F",
+    "type": "Mild, showers off the North Sea",
+    "sunrise": "6:57am",
+    "sunset": "8:26pm"
+  },
+  "language": {
+    "native": "Dutch",
+    "nativePct": 90,
+    "englishPct": 55,
+    "third": "French",
+    "thirdPct": 60
+  },
+  "description": "Bruges froze in place when the Zwin channel to the sea silted up in the 15th century and the trade moved to Antwerp — which is why the wealthiest Flemish city of the Burgundian age is still standing largely as it was. The Belfry over the Markt, the Gothic Church of Our Lady, and the Groeningemuseum's rooms of Flemish Primitives — Van Eyck, Memling, van der Weyden — are the surviving core of it. The whole historic centre is UNESCO World Heritage.",
+  "highlights": [
+    "Belfry climb",
+    "Gruuthusemuseum",
+    "Canals by bike, day and night"
+  ],
+  "specialHighlights": [
+    "Michelangelo's Madonna and Child",
+    "The Gruuthuse oratory over the church choir",
+    "Van Eyck and Memling at the Groeningemuseum"
+  ],
+  "leg": {
+    "mode": "🚆",
+    "route": "Antwerp → Bruges",
+    "detail": "IC direct, Antwerpen-Centraal → Brugge via Gent",
+    "duration": "~1h29",
+    "fee": "$0",
+    "feeSub": "Eurail",
+    "when": "15:06–16:35",
+    "urgency": "later",
+    "note": "Went — 15:06–16:35, earlier than the original 17:10–18:30 slot since the wrong train through Rotterdam still got into Antwerp ahead of schedule. Direct IC via Gent-Sint-Pieters, Eurail-valid with no reservation. It leaves from the deep through-platforms at Antwerpen-Centraal, two levels below the concourse — collect the lockers with time in hand. Brugge station is a 20-minute walk from the Markt and about 25 from Hotel Ter Brughe, so take the De Lijn bus with bags.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "Sint-Gillis, on the Augustijnenrei",
+    "bookedTotal": "391",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Hotel Ter Brughe",
+        "desc": "Deluxe Canal View Room · 16th-c. house on the Augustijnenrei",
+        "price": "",
+        "address": "Oost-Gistelhof 2, 8000 Brugge, Belgium",
+        "links": [
+          {
+            "url": "https://www.hotelterbrughe.com"
+          }
+        ]
+      }
+    ],
+    "note": "<strong>Booked — reservation 58408, self-service portal PIN 6236.</strong> Aug 31 → Sep 2, 2 nights, Deluxe Canal View Room, 1 person, on the DIRECT FLEX PREP rate. North of the Markt in the quiet Sint-Gillis quarter — about 10 minutes on foot to the square, and roughly 25 from Brugge station, so take the De Lijn bus with bags on arrival."
+  },
+  "plan": [
+    {
+      "date": "2026-08-31",
+      "activities": [
+        {
+          "name": "Arrive Bruges · train from Antwerp",
+          "time": "15:06",
+          "endTime": "16:35",
+          "cost": "0",
+          "desc": "Into Brugge station at 16:35. Hotel Ter Brughe is north of the centre on the Augustijnenrei — take the De Lijn bus from the station forecourt rather than the 25-minute walk with bags."
+        },
+        {
+          "name": "Check in at Hotel Ter Brughe",
+          "time": "17:00",
+          "endTime": "19:15",
+          "cost": "0",
+          "desc": "Went — in at the hotel with the whole evening loose, since the earlier train from Antwerp landed at 16:35 and sunset wasn't until 20:26. Oost-Gistelhof 2, on the Augustijnenrei in Sint-Gillis, north of the Markt and away from the day-trip crowd."
+        },
+        {
+          "name": "Sunset beer at De Schilder",
+          "time": "19:15",
+          "endTime": "20:45",
+          "cost": "9",
+          "desc": "Went — outside on the canal-side terrace at Brasserie De Schilder, Jan van Eyckplein 13, four minutes from the hotel: a beer on the water through the 20:26 sunset. THE ROZENHOEDKAAI GOLDEN HOUR WENT UNUSED — the floodlit version is on the Sep 1 night walk instead."
+        },
+        {
+          "name": "Dinner at Onslow",
+          "time": "21:00",
+          "endTime": "22:45",
+          "cost": "45",
+          "desc": "Went, and it was the best meal of the stop — Onslow, Jeruzalemstraat 53, in the quiet Sint-Anna district ten minutes east of the hotel: casual, vintage-styled, a terrace, and in the Michelin guide. Walk-in, no booking. Fell in with a couple from Oregon at the next table."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "activities": [
+        {
+          "name": "Belfry climb — booked 09:20 slot",
+          "time": "09:20",
+          "endTime": "10:10",
+          "cost": "15",
+          "desc": "Went — the 09:20 slot, and the day started from the top of it. 366 steps, with the treasury room and the carillon drum mid-climb as good as the view from the top. ✓ Booked — 09:20 timed slot, ticket in Apple Wallet. Markt 7, 10 min on foot from the hotel. BE AT THE DOOR BY 09:10: numbers inside are capped and the slot is an entry window, not a reservation that waits for you."
+        },
+        {
+          "name": "Rent a bike",
+          "time": "10:15",
+          "endTime": "10:35",
+          "cost": "15",
+          "desc": "Went — picked up a bike straight after coming down the belfry, and the rest of the day ran on it. Rental shops sit around the Markt and by the station; a day's hire is about €15."
+        },
+        {
+          "name": "Basilica of the Holy Blood",
+          "time": "10:35",
+          "endTime": "11:10",
+          "cost": "6",
+          "desc": "Went — Two churches stacked — the plain 12th-c. Romanesque Saint Basil's chapel below, a gilded Gothic upper chapel above holding the phial venerated as carrying Christ's blood. Burg 13, two minutes off the Markt through the arch. Chapels free, treasury museum a few euros. CHECK ON THE DAY: it shuts roughly 12:15–14:00, which is why it sits here — and the relic is only presented at set times, commonly late morning and mid-afternoon, so 10:15 likely gets you the chapel but not the relic. If that matters, hold this to 11:30 and push everything after back an hour."
+        },
+        {
+          "name": "Ride to the Gruuthuse via Rozenhoedkaai",
+          "time": "11:10",
+          "endTime": "11:25",
+          "cost": "0",
+          "desc": "Went, on the bike rather than on foot — out of the Burg, down Blinde Ezelstraat under the arch and past the fish market to Rozenhoedkaai, then west along the Dijver."
+        },
+        {
+          "name": "Gruuthusemuseum",
+          "time": "11:25",
+          "endTime": "12:55",
+          "cost": "15",
+          "desc": "Went — The 15th-c. palace of the lords who taxed the herb mix used to flavour beer before hops, now three floors on Bruges from the Burgundian golden age to its 19th-c. rediscovery as a tourist town. Dijver 17C. Don't miss the private oratory — a wooden prayer box built out over the choir of the Church of Our Lady next door, looking straight down into it. ASK ABOUT THE COMBI TICKET at the desk: Gruuthuse plus the Church of Our Lady museum section costs less than the two separately."
+        },
+        {
+          "name": "Church of Our Lady — Michelangelo's Madonna",
+          "time": "13:00",
+          "endTime": "14:00",
+          "cost": "16",
+          "desc": "Went — straight on from the Gruuthuse, which connects to it by the family oratory over the aisle. Michelangelo's Madonna and Child stands behind the altar in the south aisle — the only sculpture of his to leave Italy in his lifetime, bought by a Bruges cloth merchant in 1504. Mariastraat, next door to the Gruuthuse, cheaper on the combi ticket if you bought one there. The museum section behind the choir holds the Burgundian tombs of Charles the Bold and Mary of Burgundy, plus the far side of the Gruuthuse oratory."
+        },
+        {
+          "name": "Shawarma wrap + a beer",
+          "time": "14:00",
+          "endTime": "14:45",
+          "cost": "14",
+          "desc": "Went — a shawarma wrap and a beer rather than a sit-down lunch at Cambrinus, which kept the afternoon on the bike."
+        },
+        {
+          "name": "Sint-Janshospitaal (Memling in Sint-Jan)",
+          "time": "14:45",
+          "endTime": "15:45",
+          "cost": "15",
+          "desc": "Went — SKIPPABLE, in hindsight. The medieval hospital wards on Mariastraat opposite the Church of Our Lady, with Memling's Saint Ursula shrine in the old chapel. It took the Minnewater and Begijnhof slot."
+        },
+        {
+          "name": "Beer at Duvelorium on the Markt",
+          "time": "16:00",
+          "endTime": "16:45",
+          "cost": "10",
+          "desc": "Went — the Duvelorium grand beer café on the first floor of the Historium building, Markt 14, for a beer on the balcony straight over the square."
+        },
+        {
+          "name": "Last canal boat of the day",
+          "time": "17:30",
+          "endTime": "18:05",
+          "cost": "12",
+          "desc": "Went — the last boat of the day, and it needed catching: departures stop around 18:00. A 30-min loop at canal level past the medieval rear facades, cash only, no booking, from any of five landings — Rozenhoedkaai and Huidenvettersplein are the central two. Busier water than the morning boats, and the same quays came back floodlit on the night ride."
+        },
+        {
+          "name": "Bike around Bruges",
+          "time": "18:15",
+          "endTime": "19:45",
+          "cost": "0",
+          "desc": "Went — an open ride through the town on the bike, no fixed list."
+        },
+        {
+          "name": "Sunset drink at In De Reisduif",
+          "time": "19:45",
+          "endTime": "21:00",
+          "cost": "10",
+          "desc": "Went — a brown café on the water at Langerei 30, north-east of the centre and close to the hotel, for the 20:24 sunset. This took the 't Brugs Beertje evening, which went unused."
+        },
+        {
+          "name": "Dinner at Ama Tibetan",
+          "time": "21:00",
+          "endTime": "22:30",
+          "cost": "30",
+          "desc": "Went — Ama Tibetan Mom's Kitchen, Langestraat 94: momos and Himalayan home cooking, a long way from waterzooi and all the better for it. The Broodje Américain from 't Putje, two doors along the same street, went unused."
+        },
+        {
+          "name": "Night bike ride",
+          "time": "22:30",
+          "endTime": "23:15",
+          "cost": "0",
+          "desc": "Went — the night canal loop ridden rather than walked. This is why you stay over: by 21:00 the day-trippers are gone and the canals are floodlit and empty."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "activities": [
+        {
+          "name": "Depart Bruges → Ghent · IC",
+          "time": "09:35",
+          "endTime": "10:00",
+          "cost": "0",
+          "desc": "Check out with everything — the next bed is a sleeper cabin on the Köln night train. <strong>Hotel Ter Brughe to Brugge station is about 2 km: 25–30 minutes on foot with luggage, or ~10 minutes on the De Lijn bus from the Markt.</strong> Leave by ~09:00 to walk, 09:05 for the bus. Direct IC to Gent-Sint-Pieters, ~25 minutes, every 20 minutes, Eurail valid, no reservation — confirm the exact departure on the NMBS app."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Flemish cooking is northern and rich: <strong>mosselen-friet</strong> (mussels with fries), <strong>stoofvlees</strong> or <strong>carbonade flamande</strong> (beef braised in dark beer), waterzooi, and grey North Sea shrimp. <strong>Frites</strong> are the national dish and come from a <em>frituur</em> in a paper cone with a sauce you pick — mayonnaise by default, andalouse or samouraï if you want the local answer.</p><p>Beer is the other half of it. Bruges pours Trappist and abbey ales in glasses shaped per brewery, and portions are generous by Dutch or German standards. Kitchens run early — many stop serving by 21:30 — and the restaurants directly on the Markt are the ones to avoid.</p>",
+    "picks": [
+      {
+        "type": "Dinner",
+        "name": "Onslow",
+        "venue": "Bistro",
+        "reserve": "walkin",
+        "order": "Whatever the kitchen is doing that night",
+        "desc": "Casual, vintage-styled bistro with a terrace in the quiet Sint-Anna district, ten minutes from the hotel · Michelin-guide listed · went Aug 31 and was the best meal of the stop · walk-in",
+        "price": "$$$",
+        "address": "Jeruzalemstraat 53, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Brasserie De Schilder",
+        "venue": "Brasserie",
+        "reserve": "walkin",
+        "order": "A Belgian blonde on the terrace",
+        "desc": "Bistro-brasserie on Jan van Eyckplein with a canal-side terrace, four minutes from Hotel Ter Brughe · went Aug 31 for the 20:26 sunset · walk-in",
+        "price": "$$",
+        "address": "Jan van Eyckplein 13, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Ama Tibetan Mom's Kitchen",
+        "venue": "Tibetan",
+        "reserve": "walkin",
+        "order": "Momos",
+        "desc": "Small Tibetan kitchen on Langestraat, momos and Himalayan home cooking · went Sep 1 after the sunset drink · walk-in",
+        "price": "$$",
+        "address": "Langestraat 94, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "In De Reisduif",
+        "venue": "Brown café",
+        "reserve": "walkin",
+        "order": "A Belgian beer on the canal",
+        "desc": "Brown café on the water at Langerei 30, north-east of the centre near the hotel · went Sep 1 for sunset, in place of 't Brugs Beertje · walk-in",
+        "price": "$",
+        "address": "Langerei 30, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Beer",
+        "name": "Duvelorium",
+        "venue": "Grand beer café",
+        "reserve": "walkin",
+        "order": "A Duvel on the balcony",
+        "desc": "First floor of the Historium on the Markt, balcony straight over the square · went Sep 1 mid-afternoon · walk-in",
+        "price": "$$",
+        "address": "Markt 14, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Bistro Bruut",
+        "venue": "Bistro",
+        "reserve": "book",
+        "order": "The set menu",
+        "desc": "Small modern Flemish bistro on the water at the Meestraat bridge · short daily menu · books out well ahead for a Tuesday · not used — arrival-night dinner went to Onslow, walk-in",
+        "price": "$$$",
+        "address": "Meestraat 9, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Cambrinus",
+        "venue": "Bierbrasserie",
+        "reserve": "walkin",
+        "order": "Stoofvlees with frites, and something off the beer book",
+        "desc": "Beer brasserie two minutes off the Markt · 400-odd beers in a bound list · big plates of Flemish stew and mussels · reliably walk-in at lunch · not used this trip",
+        "price": "$$",
+        "address": "Philipstockstraat 19, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "'t Brugs Beertje",
+        "venue": "Biercafé",
+        "reserve": "walkin",
+        "order": "Ask the bar what's on that you can't get at home",
+        "desc": "The classic Bruges beer café since 1983 · ~300 Belgian beers, each in its own glass · small, wood-panelled, no food beyond cheese and pâté · not used this trip",
+        "price": "$$",
+        "address": "Kemelstraat 5, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Beer",
+        "name": "De Halve Maan",
+        "venue": "Brouwerij",
+        "reserve": "walkin",
+        "order": "A Brugse Zot blond in the courtyard",
+        "desc": "The last working brewery in the old town, family-run since 1856 · courtyard bar you can use without the tour · the beer pipeline to the bottling plant runs under the city",
+        "price": "$$",
+        "address": "Walplein 26, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "The Chocolate Line",
+        "venue": "Chocolatier",
+        "reserve": "walkin",
+        "order": "A mixed box — the savoury ones are the point",
+        "desc": "Dominique Persoone's shop on Simon Stevinplein · the ambitious end of Bruges chocolate, not the tourist-strip kind",
+        "price": "$$",
+        "address": "Simon Stevinplein 19, 8000 Brugge, Belgium",
+        "links": []
+      },
+      {
+        "type": "Snack",
+        "name": "Frituur Chez Vincent",
+        "venue": "Frituur",
+        "reserve": "walkin",
+        "order": "A cone of frites with andalouse",
+        "desc": "Frituur behind Sint-Salvator's cathedral, away from the Markt stands · double-fried, paper cone, sauce of your choosing · not used this trip",
+        "price": "$",
+        "address": "Sint-Salvatorskerkhof 1, 8000 Brugge, Belgium",
+        "links": []
+      }
+    ],
+    "note": "Two nights, one full day, and the eating happened at the edges — all of it walk-in, none of it Flemish. Arrival night went to the canal terrace at De Schilder for the sunset and then Onslow in Sint-Anna, so Bistro Bruut, the one thing here worth reserving, was never booked. Sep 1 ran on a bike: a shawarma wrap and a beer instead of lunch at Cambrinus, a Duvel on the Markt balcony, a sunset drink at In De Reisduif on the Langerei, and momos at Ama on Langestraat."
+  }
+}

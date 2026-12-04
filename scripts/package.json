@@ -1,0 +1,24 @@
+{
+  "name": "sabbatical-planner",
+  "version": "1.0.0",
+  "description": "Europe trip planner — Aug 29 to Oct 8, 2026.",
+  "main": "../app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-config": "node build-combined-config.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mccann79-jpg/sabbatical-planner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mccann79-jpg/sabbatical-planner/issues"
+  },
+  "homepage": "https://github.com/mccann79-jpg/sabbatical-planner#readme",
+  "dependencies": {
+    "sharp": "^0.35.3"
+  }
+}

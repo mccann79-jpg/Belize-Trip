@@ -1,0 +1,379 @@
+{
+  "_city": "FLORENCE",
+  "photos": [
+    "florence_photo2.webp",
+    "florence_photo3.webp",
+    "florence_photo4.webp",
+    "florence_photo5.webp",
+    "florence_photo6.webp",
+    "florence_photo7.webp"
+  ],
+  "transportApps": {
+    "local": "Mostly walkable — you'll mainly need transit for the T2 airport tram or Fiesole. Tap a contactless bank card or phone directly on board (look for the 'Tip Tap' sticker) — simpler and more reliable than the 'at bus' app, which is Italian-only and reportedly buggy.",
+    "rail": "Trenitalia for trains."
+  },
+  "souvenirs": [
+    "Florentine leather (Scuola del Cuoio)",
+    "Florentine leather jacket",
+    "Vintage Watch"
+  ],
+  "guides": [
+    {
+      "label": "NYT Guide ↗",
+      "url": "https://www.nytimes.com/interactive/2023/10/05/travel/things-to-do-florence.html"
+    }
+  ],
+  "act": 7,
+  "trainRegion": 3,
+  "staysRegion": 3,
+  "name": "Florence",
+  "country": "it",
+  "start": "2026-09-29",
+  "nights": 4,
+  "lat": 43.7696,
+  "lng": 11.2558,
+  "arrival": "🚄 →Florence",
+  "weather": {
+    "tempRange": "56–74°F",
+    "type": "Mostly sunny, chance of showers",
+    "sunrise": "7:13am",
+    "sunset": "6:57pm"
+  },
+  "language": {
+    "native": "Italian",
+    "nativePct": 83,
+    "englishPct": 40
+  },
+  "description": "Florence began in 59 BC as Florentia, a Roman colony settled for army veterans on the Arno. Centuries later it grew rich on banking and the wool and silk trades into the city where the Renaissance began: its ruling Medici dynasty — bankers turned de facto princes — bankrolled Brunelleschi, Botticelli, Leonardo, and Michelangelo, while a Florentine, Dante, effectively created the modern Italian language. Brunelleschi's dome on the Duomo, raised in 1436 without scaffolding, was the largest masonry dome ever built and remains so. The Uffizi, the Bargello, and the Accademia (home of Michelangelo's David) hold one of the densest concentrations of Renaissance art on earth, and the historic center is a UNESCO World Heritage Site. <br><br>Shoe Shopping: Florence is arguably the world's best place to buy leather shoes — rooted in a 700-year guild tradition and steps from the Santa Croce sul'Arno tanning district, the source of much of the world's finest vegetable-tanned leather. For the best value, head to the Oltrarno neighborhood for artisan workshops or Via de' Tornabuoni for high-end boutiques; start with Francesco da Firenze (Via Santo Spirito 62r, where the cobbler works in the back; about €120–300), with Stefano Bemer and Mannina as higher-end references; Scuola del Cuoio, inside the Santa Croce basilica, sells bags, belts and jackets rather than shoes. Aim for the mid-range sweet spot where quality is genuine and the value over US prices is most dramatic. To avoid getting burned: stick to shops where production is visible, ask where the leather comes from (a real artisan will name the tannery), and look for the Consorzio Vera Pelle Italiana Conciata al Vegetale certification. When in doubt, just ask — 'Dove viene il cuoio?' ",
+  "highlights": [
+    "Uffizi Gallery",
+    "Duomo dome climb",
+    "Oltrarno",
+    "Ponte Vecchio",
+    "Accademia (David)"
+  ],
+  "specialHighlights": [
+    "Tuscan Farm Tour",
+    "Leather Shoe Shopping"
+  ],
+  "leg": {
+    "mode": "🚄",
+    "route": "Bologna → Florence",
+    "detail": "board at Bologna Centrale",
+    "duration": "37m",
+    "fee": "$17",
+    "feeSub": "reservation",
+    "when": "17:02–17:39",
+    "urgency": "later",
+    "booked": "✓ Bologna Centrale → Firenze S.M.N., 17:02→17:39 (37m)"
+  },
+  "hotel": {
+    "neighborhood": "Oltrarno",
+    "bookedTotal": "861",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Hotel Annalena",
+        "desc": "Private Garden",
+        "price": "",
+        "address": "Via Romana, 34, 50125 Firenze FI, Italy",
+        "links": [
+          {
+            "url": "https://annalena.hotelinfirenze.com"
+          }
+        ]
+      }
+    ],
+    "note": "<strong>Laundry — Lavanderia Rossana</strong><br>Via dei Serragli 49R, 50124 Firenze<br>~8 min walk (Via Romana → Via dei Serragli). Drop-off wash, dry, and fold, priced by weight, ready next day. Lavanderia Oltrarno at Via dei Serragli 108 is a second option another few minutes down the same street. Both are dry-cleaning/laundry shops in Oltrarno that handle regular clothes — drop in the morning, collect afternoon or next day. Hotel Annalena staff will also likely know the closest option directly; worth asking on arrival."
+  },
+  "plan": [
+    {
+      "date": "2026-09-29",
+      "activities": [
+        {
+          "name": "Arrive Florence · train from Bologna",
+          "time": "17:02",
+          "endTime": "17:39",
+          "cost": "",
+          "desc": "Frecciarossa from Bologna Centrale, ~37 min — ✓ booked, arr Firenze S.M.N. 17:39. Hotel Annalena is a 20-min flat walk or quick taxi to Via Romana, Oltrarno — drop the bags and head straight up for the sunset."
+        },
+        {
+          "name": "Piazzale Michelangelo at sunset",
+          "time": "18:20",
+          "endTime": "19:45",
+          "cost": "",
+          "desc": "Straight from the hotel, no dawdling with the bags. 25–30-min uphill walk from Via Romana (Annalena is on the same south side of the Arno), or bus 12/13. Sunset ~18:57, and the whole-city panorama as the Duomo goes pink. Walk back down toward San Niccolò/Piazza dei Renai for dinner."
+        },
+        {
+          "name": "Dinner: Osteria Di Rocco (booked)",
+          "time": "20:15",
+          "endTime": "21:45",
+          "cost": "40",
+          "desc": "✓ Booked — 20:15, right after sunset. Via dei Renai 27, in the Piazza dei Renai/San Niccolò pocket at the foot of the hill down from Piazzale Michelangelo — an easy walk down instead of toward San Frediano."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "activities": [
+        {
+          "name": "Duomo dome climb (booked)",
+          "time": "08:15",
+          "endTime": "09:00",
+          "cost": "35",
+          "desc": "The only fixed commitment is the Dome at 08:15 sharp; the rest of the Brunelleschi Pass — Baptistery, Giotto's Bell Tower, Opera del Duomo Museum, Santa Reparata — can be visited anytime across the three days, no slot needed. ✓ Booked, valid Sep 30 through Oct 2. Ticket ref 12-2421-63-717653928 · booking ref 87-5TYNIIP."
+        },
+        {
+          "name": "Baptistery + Duomo interior (booked)",
+          "time": "09:00",
+          "endTime": "09:30",
+          "cost": "0",
+          "desc": "Confirmed included in the Brunelleschi Pass — no separate booking needed. The Baptistery's gold mosaic ceiling and Ghiberti's Gates of Paradise (the door panels are copies — the originals are in the Opera del Duomo museum, which is next on the list)."
+        },
+        {
+          "name": "Uffizi Gallery (booked, ticket includes Pitti Palace and Boboli Gardens anytime after)",
+          "time": "10:00",
+          "endTime": "12:00",
+          "cost": "44",
+          "desc": "Built 1560–81 by Vasari as the offices ('uffizi') for Florence's magistrates; the top floor became the Medici's private gallery and opened to the public in 1769, making it one of the world's oldest museums. ~6 min walk from the Duomo. Booked passport ticket, 10:00 timed entry. PITTI PALACE and BOBOLI GARDENS are on the same ticket, anytime after the Uffizi."
+        },
+        {
+          "name": "(TBD) Lunch: All'Antico Vinaio",
+          "time": "12:45",
+          "endTime": "13:30",
+          "cost": "10",
+          "desc": "The legendary schiacciata sandwich on Via dei Neri — line is always long, moves fast. La Favolosa: truffle, pecorino, and whatever they're pushing that day."
+        },
+        {
+          "name": "(TBD) Oltrarno decompress — Ponte Vecchio → Santo Spirito",
+          "time": "16:15",
+          "endTime": "18:30",
+          "cost": "0",
+          "desc": "After the Uffizi, walk it off slowly: back across Ponte Vecchio into the Oltrarno, through Santo Spirito and San Frediano with a coffee or an early Negroni, and time to rest before dinner. If the Uffizi runs long, this block absorbs it. Stop in at Francesco da Firenze, Via Santo Spirito 62r, to check sizes, stock and prices before buying on Oct 2."
+        },
+        {
+          "name": "Dinner: Osteria Antica Casa Torre (booked)",
+          "time": "20:30",
+          "endTime": "22:00",
+          "cost": "50",
+          "desc": "✓ Booked — 20:30, Piazza di San Pier Maggiore 7r, Santa Croce. Tuscan classics in a medieval tower building a few minutes from the Duomo."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "activities": [
+        {
+          "name": "Florence: Farm Tour, Wine & Pasta in the Tuscan Countryside (booked)",
+          "time": "14:00",
+          "endTime": "21:15",
+          "cost": "112",
+          "desc": "✓ Booked, Pastamania — PM session, 7 hours. Arrive by 14:00 at the meeting point (15 min before the 14:15 slot) — Piazza del Tiratoio, in front of Antico Ristoro di Cambi; look for the white minibus marked 'My Farm'. Roundtrip minivan €20pp, pay by card to the driver before return. Welcome refreshments, a vineyard/cellar tour and guided countryside walk (~1hr on foot), 5 organic Tuscan wine tastings paired with appetizers, then a hands-on pasta class (ravioli, fettuccine) with dinner and more wine at a long table. Ends near Santa Maria Novella. Non-cancellable. Booking ref GYGWZAK29MNH, PIN =jNp6S/Y. Provider contact +39 337 716 547."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "activities": [
+        {
+          "name": "Accademia — the David (booked)",
+          "time": "09:30",
+          "endTime": "10:45",
+          "cost": "33",
+          "desc": "Booked 9:30 slot. Michelangelo's David stands at the end of the hall, flanked by his unfinished Prisoners straining out of the marble. Also a strong room of gilded medieval panels and a plaster-cast hall. Compact museum, ~75 min."
+        },
+        {
+          "name": "Bargello — Renaissance sculpture (booked)",
+          "time": "11:00",
+          "endTime": "12:15",
+          "cost": "0",
+          "desc": "Italy's great sculpture museum in a 13th-c. fortress with a fraction of the Uffizi's crowds — Donatello's bronze David, Michelangelo's drunk Bacchus, and the Brunelleschi-vs-Ghiberti competition panels that launched the Renaissance. ~12 min walk from the Accademia, ~75 min for the main halls."
+        },
+        {
+          "name": "(TBD) Lampredotto lunch + San Lorenzo",
+          "time": "12:15",
+          "endTime": "13:30",
+          "cost": "7",
+          "desc": "Tripe sandwich from a trippaio cart (Da Nerbone in the Mercato Centrale, or the cart at Via de' Macci) — bagnato, salsa verde. Mercato Centrale upstairs if you want variety instead."
+        },
+        {
+          "name": "(TBD) Clothes browse — Repubblica → Tornabuoni",
+          "time": "13:30",
+          "endTime": "16:45",
+          "cost": "100",
+          "desc": "New menswear across two shopping streets, walking toward the Oltrarno. From the Mercato Centrale lunch, walk 7 minutes to Piazza della Repubblica: RINASCENTE (many brands under one roof, easy tax-free) plus Via Roma and Via Calimala for mid-range labels. Then go west to VIA DE' TORNABUONI and VIA DELLA VIGNA NUOVA for Florentine heritage and high-end menswear. Cross Ponte Santa Trinita toward Santo Spirito."
+        },
+        {
+          "name": "Handmade shoes — Francesco da Firenze",
+          "time": "17:00",
+          "endTime": "18:00",
+          "cost": "300",
+          "desc": "One pair of handmade shoes, $300 CAP (about €255), bought off the shelf. Via Santo Spirito 62r, three minutes from Annalena; the cobbler works in the back (about €120–300). Stock and sizes are already checked on the Sep 30 scouting stop. Ask for the TAX-FREE FORM (over €70) and get it stamped at FCO on Oct 8 BEFORE bag drop."
+        },
+        {
+          "name": "(TBD) Leather goods — where to look",
+          "time": "18:00",
+          "endTime": "19:15",
+          "cost": "0",
+          "desc": "Optional, while the Oltrarno shops are still open. Mannina (Via de' Guicciardini) and Stefano Bemer (Via San Niccolò) are the higher-end Oltrarno shoemakers, a few minutes from Francesco da Firenze. Scuola del Cuoio, inside Santa Croce, sells bags, belts and jackets rather than shoes, and closes ~18:00, so fit it into another day. Ask 'Dove viene il cuoio?' — a real maker names the tannery — and look for Consorzio Vera Pelle certification."
+        },
+        {
+          "name": "(TBD) Last night: Santo Spirito + pack for Rome",
+          "time": "19:30",
+          "endTime": "21:30",
+          "cost": "50",
+          "desc": "Aperitivo on the Santo Spirito steps, a casual dinner nearby (Osteria Santo Spirito or wherever the square suggests), a final gelato at dei Neri and a last Arno crossing at dusk. PACK TONIGHT: tomorrow's FA 8551 to Rome leaves 10:06 from CAMPO DI MARTE, not SMN — a 10-min taxi from Annalena, so leave by 09:30."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-03",
+      "activities": [
+        {
+          "name": "Depart Florence → Rome · train",
+          "time": "10:06",
+          "endTime": "11:36",
+          "cost": "",
+          "desc": "Frecciarossa FA 8551, Firenze Campo di Marte (NOT Santa Maria Novella) 10:06 → Roma Termini 11:36 — leave Hotel Annalena ~09:15 for the 10-minute taxi to Campo di Marte. A quick espresso near the hotel if there's time."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Tuscan food is rustic, frugal and built on great ingredients — bread (famously unsalted), olive oil, beans, and meat over fire. The icon is the <strong>bistecca alla fiorentina</strong>: a thick T-bone from Chianina cattle, grilled rare and sold by weight (priced per <em>etto</em>/100g, so one steak easily feeds two). Other staples: <strong>ribollita</strong> (bread-and-bean soup), pappa al pomodoro, crostini di fegatini.</p><p>For a true local bite, find a <strong>lampredotto</strong> cart — the slow-simmered tripe sandwich is Florence's beloved street food. Trattorias add a small <em>coperto</em> (cover charge) per person, and house Chianti by the carafe is the natural pairing. Dinner starts around 19:30–20:00; lunch spots wind down by 14:30.</p>",
+    "picks": [
+      {
+        "type": "Lunch",
+        "name": "Trattoria Mario",
+        "venue": "Trattoria",
+        "reserve": "walkin",
+        "order": "Bistecca or bollito, lunch only",
+        "desc": "Lunch-only spot near the San Lorenzo market since 1953, with shared tables and a loud, fast room. The classic high-energy meal in town; solo diners just get slotted in. Cash, no bookings, arrive by noon, closed Sun.",
+        "price": "$",
+        "address": "Via Rosina 2r, 50123 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Da Nerbone",
+        "venue": "Mercato",
+        "reserve": "walkin",
+        "order": "Bollito panino, bagnato (dipped), or lampredotto",
+        "desc": "Lampredotto and boiled-beef counter on the Mercato Centrale ground floor, running since 1872. You eat standing next to market workers. Morning to mid-afternoon; closed Sun.",
+        "price": "$",
+        "address": "Mercato Centrale (ground floor), Piazza del Mercato Centrale, 50123 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "Il Santino",
+        "venue": "Enoteca",
+        "reserve": "walkin",
+        "order": "A glass of natural wine + the charcuterie",
+        "desc": "A small, buzzy Oltrarno wine bar, sister of Il Santo Bevitore across the street and a few doors from the hotel. Easy to perch at the bar alone.",
+        "price": "$$",
+        "address": "Via di Santo Spirito 60r, 50125 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Semel",
+        "venue": "Paninoteca",
+        "reserve": "walkin",
+        "order": "Whatever's on today's board",
+        "desc": "A one-man panini stand by the Sant'Ambrogio market with a rotating, unusual menu. Eat on the pavement; closes when the bread runs out.",
+        "price": "$",
+        "address": "Piazza Lorenzo Ghiberti 44r, 50122 Firenze (Sant'Ambrogio), Italy",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "Fiaschetteria Nuvoli",
+        "venue": "Enoteca",
+        "reserve": "walkin",
+        "order": "A cheap glass of red + crostini",
+        "desc": "A stand-up hole-in-the-wall wine bar a block from the Duomo. Cheap glasses and a local crowd.",
+        "price": "$",
+        "address": "Piazza dell'Olio 15r, 50123 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "Gelateria dei Neri",
+        "venue": "Gelateria",
+        "reserve": "walkin",
+        "order": "Ricotta e fichi, or the pistachio",
+        "desc": "Consistently one of the best gelaterias in Florence · huge variety · walk away from the tourist gelato shops near the Duomo",
+        "price": "$",
+        "address": "Via dei Neri 9-11r, 50122 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Ditta Artigianale",
+        "venue": "Caffè",
+        "order": "A flat white done properly",
+        "desc": "Florence's specialty-coffee pioneer · flat whites and filter done right (rare here) · also brunch and a gin bar · Via dei Neri flagship",
+        "price": "$",
+        "address": "Via dei Neri 30-32r, 50122 Firenze, Italy",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "Mad Souls & Spirits",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "A cheekily-named signature",
+        "desc": "A tiny, unpretentious San Frediano favorite right in your Oltrarno backyard near Piazza del Carmine; inventive drinks at fair prices and free snacks; arrive before 20:00, it fills fast; nightly ~18:00–02:00.",
+        "price": "$$",
+        "address": "Borgo San Frediano 36/38r, 50124 Firenze (Oltrarno), Italy",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "Locale Firenze",
+        "venue": "Cocktail Bar",
+        "reserve": "book",
+        "order": "Gimlet in Florence",
+        "desc": "World-50-Best cocktails inside Palazzo Concini, a 13th–16th-c. Medici-linked palace whose courtyard is now a glass-roofed winter garden — your architecture-plus-mixology splurge, a 12-min walk across Ponte alle Grazie; daily 19:30–02:00, reserve via their site.",
+        "price": "$$$",
+        "address": "Via delle Seggiole 12r, 50122 Firenze (Santa Croce), Italy",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "NH Siena rooftop / Hotel Athena terrace",
+        "venue": "Siena rooftop",
+        "reserve": "walkin",
+        "order": "A Chianti Colli Senesi + a tagliere at golden hour",
+        "desc": "Golden-hour glass over the hills once the day-trip coaches leave · NH Siena's rooftop terrace, or Hotel Athena's terrace on the southwest edge for open countryside · confirm seasonal bar hours",
+        "price": "$$",
+        "address": "Siena centro storico, Italy",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "La Taverna di San Giuseppe",
+        "venue": "Trattoria",
+        "reserve": "book",
+        "order": "Chianina + truffles in the cellar",
+        "desc": "Medieval cellar over Etruscan foundations · Sienese classics, Chianina beef and truffles · the Siena-day dinner if you stay into the evening · book ahead",
+        "price": "$$$",
+        "address": "Via Giovanni Dupré 132, 53100 Siena, Italy",
+        "links": []
+      },
+      {
+        "type": "Shop",
+        "name": "Francesco da Firenze",
+        "venue": "Calzoleria",
+        "reserve": "walkin",
+        "order": "Loafers or derbies in dark cool brown or navy suede",
+        "desc": "Tiny Oltrarno shoemaker, cobbler at work in the back, handmade shoes about €120–300, three minutes from Annalena",
+        "price": "$$",
+        "address": "Via Santo Spirito 62r, 50125 Firenze, Italy",
+        "links": []
+      }
+    ],
+    "note": "Florence's lampredotto (tripe sandwich) is a street food institution — get it from a tripperia cart near San Lorenzo market. <strong>Bistecca alla Fiorentina</strong> is sold by weight (per 100g) and must be ordered al sangue (rare) — asking for well-done is a minor offense. September is harvest season: ribollita and pappa al pomodoro will be on every menu."
+  }
+}

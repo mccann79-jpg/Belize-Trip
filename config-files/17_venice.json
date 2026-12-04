@@ -1,0 +1,293 @@
+{
+  "_city": "VENICE",
+  "photos": [
+    "venice_photo1.webp",
+    "venice_photo2.webp",
+    "venice_photo3.webp",
+    "venice_photo4.webp",
+    "venice_photo5.webp",
+    "venice_photo6.webp"
+  ],
+  "transportApps": {
+    "local": "Tap a contactless bank card at vaporetto stops — ACTV's 'Best Fare' system tracks taps across the day and automatically charges whichever is cheapest, singles or a day pass, same trick as London. No app needed for tickets. For the Alilaguna airport water bus, buy at the airport desk after landing (flight arrives 15:55, ticket office open until 21:05) rather than pre-booking — boats run every ~30 min and pre-purchase through resellers just adds a voucher-exchange step at a ticket office anyway.",
+    "rail": "Trenitalia for trains."
+  },
+  "souvenirs": [
+    "Murano glass jewelry",
+    "Venetian velvet slippers (furlane)"
+  ],
+  "guides": [
+    {
+      "label": "NYT Guide ↗",
+      "url": "https://www.nytimes.com/interactive/2024/12/12/travel/things-to-do-venice.html"
+    }
+  ],
+  "act": 7,
+  "trainRegion": 3,
+  "staysRegion": 3,
+  "name": "Venice",
+  "country": "it",
+  "start": "2026-09-27",
+  "nights": 2,
+  "lat": 45.4408,
+  "lng": 12.3155,
+  "arrival": "✈ Lyon→Venice",
+  "weather": {
+    "tempRange": "57–71°F",
+    "type": "Partly cloudy, occasional showers",
+    "sunrise": "7:05am",
+    "sunset": "6:58pm"
+  },
+  "language": {
+    "native": "Italian",
+    "nativePct": 88,
+    "englishPct": 40
+  },
+  "description": "Venice began in the 5th–6th centuries as a refuge, when mainlanders fleeing Germanic and Hunnic invaders settled the islands of the lagoon. From those marshes it rose into La Serenissima — an independent maritime republic and trading superpower that for eleven centuries (697–1797) bridged Christian Europe with the Byzantine and Islamic East, grew fabulously rich on the spice and silk routes (Marco Polo sailed from here), and built a city of marble palaces on millions of wooden piles driven into the lagoon. St. Mark's Basilica holds the body of the evangelist, smuggled out of Alexandria in 828 and sheathed in golden Byzantine mosaics; the Doge's Palace beside it was the seat of a thousand-year government that finally fell to Napoleon in 1797. That wealth funded an artistic golden age — Titian, Tintoretto (whose life's work fills the Scuola Grande di San Rocco), and Veronese — that still saturates the city's churches and scuole.",
+  "highlights": [
+    "St. Mark's Basilica (early AM)",
+    "Doge's Palace",
+    "Cannaregio",
+    "Scuola Grande di San Rocco",
+    "Santi Giovanni e Paolo",
+    "Vaporetto"
+  ],
+  "specialHighlights": [
+    "Venetian Legacy"
+  ],
+  "leg": {
+    "mode": "✈",
+    "route": "Lyon → Venice (LYS → VCE)",
+    "detail": "EasyJet",
+    "duration": "1h 20m",
+    "fee": "$50",
+    "feeSub": "",
+    "when": "14:35–15:55",
+    "urgency": "",
+    "note": "",
+    "booked": "Flight #: EJU4353, Check in 30 days prior"
+  },
+  "hotel": {
+    "neighborhood": "Rialto Bridge",
+    "bookedTotal": "350",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Hotel Rialto",
+        "desc": "",
+        "price": "",
+        "address": "Riva del Ferro, 5149, 30124 Venezia VE, Italy",
+        "links": [
+          {
+            "url": "https://www.rialtohotel.com"
+          }
+        ]
+      }
+    ]
+  },
+  "plan": [
+    {
+      "date": "2026-09-27",
+      "activities": [
+        {
+          "name": "Arrive Venice · flight from Lyon",
+          "time": "14:35",
+          "endTime": "15:55",
+          "cost": "0",
+          "desc": "EasyJet EJU4353 departs Lyon 14:35, lands Venice Marco Polo (VCE) 15:55. From the gate follow signs for the boat docks — a ~7-minute covered moving-walkway from the terminal to the Alilaguna / water-taxi pier."
+        },
+        {
+          "name": "Alilaguna Arancio · airport → Rialto",
+          "time": "16:35",
+          "endTime": "17:32",
+          "cost": "15",
+          "desc": "Orange line, one way — slower than the ATVO bus, but it comes in by water up the lagoon and Grand Canal to a short walk from Hotel Rialto. Departures every 30 min (:05 and :35); after landing at 15:55 and the walk to the dock, 16:35 is the realistic catch, arriving Rialto 17:32. That leaves time to drop bags before the 18:30 Campanile slot. With only carry-on you might make the 16:05 (Rialto 17:02) — worth a try, don't rush it."
+        },
+        {
+          "name": "St. Mark's Campanile (booked)",
+          "time": "18:30",
+          "endTime": "19:10",
+          "cost": "17",
+          "desc": "Lift only, ~40 seconds up, and sunset at ~18:58 puts you on the platform for it. Confirmed timed entry 18:30–19:00 via the official Procuratoria site, booking ref 171-PN1VINB. Reserved holders use the base entrance facing Piazza San Marco, a separate line from the basilica. Allow 30–40 minutes at the top; evening slots queue far shorter than the daytime crush."
+        },
+        {
+          "name": "Pre-dinner cicchetti + drink",
+          "time": "19:30",
+          "endTime": "20:15",
+          "cost": "15",
+          "desc": "An hour of giro de ombre before the 20:30 booking — one spritz and a couple of bites. Fondamenta della Misericordia in Cannaregio is the natural anchor (Vino Vero for natural wine and baccalà mantecato, standing outside), or whatever bacaro looks right on the walk. Dinner is Ca' Dolfin at 20:30."
+        },
+        {
+          "name": "Ca' Dolfin (booked)",
+          "time": "20:30",
+          "endTime": "22:15",
+          "cost": "45",
+          "desc": "✓ BOOKED — confirmed reservation Sunday 27 Sep, 20:30. Save San Marco for tomorrow morning: basilica at opening, before the day-trippers land."
+        },
+        {
+          "name": "Late-night Line 1 vaporetto — full Grand Canal",
+          "time": "22:30",
+          "endTime": "23:15",
+          "cost": "0",
+          "desc": "After dinner, board Line 1 at any stop and ride it end to end — Piazzale Roma to San Marco or the reverse, ~40 minutes through the full Grand Canal. At this hour the day-trippers are gone and the palazzi are lit from within. Covered by your ACTV 24h card. Line 1 runs until around midnight, every 20 minutes."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "activities": [
+        {
+          "name": "St. Mark's Basilica — Basilica + Pala d'Oro + Museum + Loggia dei Cavalli (booked)",
+          "time": "09:30",
+          "endTime": "10:20",
+          "cost": "34",
+          "desc": "Covers the basilica floor, the Pala d'Oro's Byzantine gold-and-gem altarpiece, and the upstairs Museum/Loggia dei Cavalli with the original bronze horses and the terrace over the piazza. Confirmed timed entry 09:30–10:00, ticket ref 12-1469-61-3386521670. Enter via Porta di San Pietro, second door left of the main façade — the reserved-ticket line, separate from the walk-up queue at the central door. Bags over 40×30×20cm go to free storage at Ateneo San Basso, Piazzetta dei Leoncini, just before entry. Shoulders and knees covered."
+        },
+        {
+          "name": "Doge's Palace (booked) (+ Museo Correr, optional)",
+          "time": "11:15",
+          "endTime": "12:45",
+          "cost": "30",
+          "desc": "The institutional machinery of a 1,000-year republic — the Grand Council hall with Tintoretto's Paradise, then over the Bridge of Sighs into the prisons, ~1½ hours paced. ✓ BOOKED timed entry 11:15, confirmation TLITE0139056833999, in Apple Wallet (just show the QR). The same combined ticket covers MUSEO CORRER at no extra cost — optional, timed entry 13:10, confirmation TLITE0139056873345, also in Wallet, across the square in the Napoleonic wing. The afternoon (Frari, San Rocco) is full, so treat Correr as a swap-in, not a must-do."
+        },
+        {
+          "name": "Explore",
+          "time": "13:00",
+          "endTime": "17:30",
+          "cost": "3",
+          "desc": "Plenty of sights saved in maps, and Venice book on kindle. Check out Basilica dei Santi Giovanni e Paolo, with Enrico Dandolo's tomb and other artifacts."
+        },
+        {
+          "name": "Cicchetti hour · Osteria al Squero",
+          "time": "18:15",
+          "endTime": "20:30",
+          "cost": "15",
+          "desc": "Osteria al Squero on Fondamenta Nani, directly across the canal from the San Trovaso gondola workshop — a spritz and a plate of cicchetti standing canal-side, watching the boatbuilders. Directly opposite Cantine del Vino già Schiavi, the city's most inventive bacaro, so do both: a bite and an ombra at each. Walk-in, cash-friendly, no booking; mind the seagulls. Vaporetto up to Cannaregio afterwards for the last dinner."
+        },
+        {
+          "name": "Tintoretto (booked) — alternative to La Divina Comida",
+          "time": "20:30",
+          "endTime": "22:15",
+          "cost": "45",
+          "desc": "✓ BOOKED — Monday 28 Sep, 20:30. Cannaregio 2578, 30121 Venezia, +39 041 528 5541. A second reservation, so tonight is a choice between this and La Divina Comida at 21:00; cancel whichever you skip. If you pick Tintoretto, leave Osteria al Squero by ~20:00 to make the vaporetto up to Cannaregio."
+        },
+        {
+          "name": "Trattoria La Divina Comida (booked)",
+          "time": "21:00",
+          "endTime": "22:45",
+          "cost": "45",
+          "desc": "✓ BOOKED — Monday 28 Sep, 21:00. The late sitting leaves room beforehand for a spritz and cicchetti as the light goes: carry the Dorsoduro hour onward, or drift up to the Misericordia. Tomorrow's Frecciarossa to Bologna leaves Santa Lucia 09:26 (booked), so only a short dawn wander remains after tonight. OR TINTORETTO at 20:30 — both are booked, so pick one and cancel the other."
+        },
+        {
+          "name": "Nightcap in St. Mark's Square · the dueling café orchestras",
+          "time": "23:00",
+          "endTime": "23:45",
+          "cost": "40",
+          "desc": "An outdoor table at Caffè Florian (open since 1720) or Gran Caffè Quadri across the square, whose two orchestras trade sets back and forth in the famous duel across the piazza. ~15-min walk from Cannaregio, or a couple of vaporetto stops. Order one thing and make it last — drinks are steep, and a per-person music surcharge is added once the band plays. By late September the final set can wrap by ~23:00–23:30, and the floodlit empty piazza is worth it anyway. Keep it short — dawn wander, 09:26 train."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "activities": [
+        {
+          "name": "Venice at its quietest — dawn wander",
+          "time": "07:15",
+          "endTime": "09:05",
+          "cost": "",
+          "desc": "The Frecciarossa to Bologna departs Venezia Santa Lucia (not Mestre) at 09:26, so this is a short travel morning. Take it anyway: the Rialto Market (fish and produce, open Tuesday, right on the way to the station) or an empty calle wander at first light, then vaporetto or a ~25-min walk to Santa Lucia to be there by ~09:05."
+        },
+        {
+          "name": "Depart Venice → Bologna",
+          "time": "09:26",
+          "endTime": "10:59",
+          "cost": "17",
+          "desc": "Frecciarossa/Italo from Venezia Santa Lucia to Bologna Centrale, ~1h33 — ✓ booked, arr 10:59. Reserved seat, so be on the platform by ~09:15. Bologna is a full stopover day before Florence: drop bags in the Centrale lockers on arrival and walk into the centro."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Venetian eating revolves around the <strong>bàcaro</strong> — the tiny wine bar — and its ritual of <strong>cicchetti</strong> (small bites: crostini, fried seafood, polpette) washed down with an <em>ombra</em> (a small glass of wine) or the local <strong>spritz</strong>, which was born in the Veneto. A 'giro de ombre', hopping bar to bar, is the most authentic way to eat here, and standing at the counter is cheaper than sitting.</p><p>This is a lagoon city, so the cooking is seafood-forward: <strong>sarde in saor</strong> (sweet-sour sardines), <strong>risotto</strong>, squid-ink pasta, baccalà. Beware the tourist traps near San Marco with photo menus and 'menù turistico' boards, and note Venice's high <em>coperto</em> (cover charge). Eat where the menu is short, seasonal and in Italian.</p>",
+    "picks": [
+      {
+        "type": "Drinks",
+        "name": "Vino Vero",
+        "venue": "Bacaro",
+        "reserve": "walkin",
+        "order": "Natural wine + baccalà mantecato cicchetti",
+        "desc": "Natural wine bar in Cannaregio · canalside · excellent cicchetti · the best kind of Venice evening · gets lively late",
+        "price": "$$",
+        "address": "Fondamenta della Misericordia 2497, 30121 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Anice Stellato",
+        "venue": "Osteria",
+        "reserve": "book",
+        "order": "Cicchetti to start, then the day's lagoon fish or cuttlefish",
+        "desc": "Quiet Cannaregio fondamenta well north of the Rialto crush — honest Venetian seafood sourced from the market, a local clientele, and bottles that don't gouge. Closed Mon/Tue; book ahead.",
+        "price": "$$",
+        "address": "Fondamenta de la Sensa, Cannaregio 3272, 30121 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Cantine del Vino già Schiavi",
+        "venue": "Bacaro",
+        "reserve": "walkin",
+        "order": "Inventive cicchetti + an ombra at the canal",
+        "desc": "Beloved Dorsoduro bacaro by the San Trovaso gondola yard · the city's most inventive cicchetti · stand canalside with a wine · cash, no seats",
+        "price": "$",
+        "address": "Fondamenta Nani 992, Dorsoduro, 30123 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Aperitivo",
+        "name": "All'Arco",
+        "venue": "Bacaro",
+        "reserve": "walkin",
+        "order": "Cicchetti + an ombra",
+        "desc": "The Rialto market's most beloved tiny bacaro, run by Francesco and son Matteo; bites built from the fish stalls next door, cheapest wine in town; standing-only and lunch/late-morning only — go before it sells out.",
+        "price": "$",
+        "address": "Calle Arco, San Polo 436, 30125 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Aperitivo",
+        "name": "Cantina Do Mori",
+        "venue": "Bacaro",
+        "reserve": "walkin",
+        "order": "Baccalà mantecato + sarde in saor at the counter",
+        "desc": "Venice's oldest bacaro (1462), a copper-pot-hung room steps from the Rialto; ~8:00–19:30, come between meals like the locals.",
+        "price": "$",
+        "address": "Sestiere San Polo 429 (Calle Do Mori), 30125 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Aperitivo",
+        "name": "Osteria al Squero",
+        "venue": "Bacaro",
+        "reserve": "walkin",
+        "order": "A spritz + cicchetti, canal-side",
+        "desc": "Directly across the canal from the San Trovaso gondola workshop and right opposite your existing Cantine del Vino già Schiavi, so do both; far calmer than San Marco; mind the seagulls.",
+        "price": "$",
+        "address": "Dorsoduro 943–944 (Fondamenta Nani), 30123 Venezia, Italy",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Caffè del Doge",
+        "venue": "Caffè",
+        "reserve": "walkin",
+        "order": "Espresso or cappuccino on the way out",
+        "desc": "A serious Venetian coffee roaster a minute from the Rialto; the antidote to St. Mark's tourist cafés.",
+        "price": "$",
+        "address": "Calle dei Cinque, San Polo 609, 30125 Venezia, Italy",
+        "links": []
+      }
+    ],
+    "note": "<strong>Cicchetti</strong> — Venice's answer to tapas — are the move for a cheap, local lunch or aperitivo. Small plates of seafood, crostini, and baccalà at osterie and bacari (wine bars). Order a <strong>spritz al Aperol</strong> (or Campari if you're serious) and stand at the bar like a local. Avoid any restaurant within 100m of the Rialto bridge."
+  }
+}

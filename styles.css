@@ -1,0 +1,810 @@
+  :root {
+    --ink:#1a1714; --paper:#f5f0e8; --cream:#ede8dc; --gold:#c9a84c;
+    --rust:#b85c38; --muted:#8a837a; --rule:#d4cfc6; --purple:#7e4f9e;
+    /* Country accent colours — flag-based; kept in sync with COUNTRIES in app.js. */
+    --nl:#E8740C; --be:#BE8A00; --de:#2C2A28; --at:#C8102E; --uk:#13294B;
+    --fr:#0044A0; --it:#149A4B; --cz:#2E6CB5;
+    --ch:#2a6080;  /* teal — UI "chill"/info accent (not a trip country) */
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.7;}
+
+  .route-bar{background:var(--ink);color:var(--paper);padding:16px 80px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;}
+  .route-bar::-webkit-scrollbar{height:0;display:none;}
+  .route-stops{display:inline-flex;align-items:center;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;}
+  .route-stop{color:var(--gold);}
+  .route-stop.hub{color:#cdd0d4;}
+  .route-arrow{color:var(--muted);margin:0 8px;font-size:10px;}
+  .route-divider{color:var(--rust);margin:0 14px;font-size:14px;}
+
+  .tabs-bar{display:flex;border-bottom:2px solid var(--rule);background:var(--paper);padding:0 80px;position:sticky;top:0;z-index:1100;}
+  .tab-btn{background:none;border:none;padding:16px 24px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:color 0.2s,border-color 0.2s;-webkit-tap-highlight-color:transparent;}
+  .tab-btn:focus{outline:none;}
+  .tab-btn:hover{color:var(--ink);}
+  .tab-btn.active{color:var(--ink);border-bottom-color:var(--ink);}
+  /* Tab icons are desktop-hidden (text labels only); the mobile media query swaps them in. */
+  .tab-btn .tab-icon{display:none;}
+  .tab-panel{display:none;}
+  .tab-panel.active{display:block;}
+
+  .content{max-width:960px;margin:0 auto;padding:21px 80px;}
+  .section-label{font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:11px;display:flex;align-items:center;gap:16px;position:sticky;top:52px;z-index:900;background:var(--paper);padding:10px 0;}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--rule);}
+
+  /* Floating city-navigation rail: a table-of-contents list in the left gutter of the four
+     content tabs. Anchored just left of the centered 960px column (its left edge is at
+     calc(50vw - 480px)); on narrower desktops the max() clamps it to the viewport edge (14px)
+     instead of pushing it off-screen. Hidden by default; the media query below reveals it at
+     >=1100px, where the clamped rail still clears the reading column. JS toggles inline
+     display:none on map/calendar (no cities) and back to '' elsewhere. */
+  #city-rail{display:none;flex-direction:column;gap:1px;position:fixed;top:96px;
+    left:max(14px, calc(50vw - 480px - 148px));width:124px;max-height:calc(100vh - 120px);overflow-y:auto;
+    z-index:1000;scrollbar-width:none;}
+  #city-rail::-webkit-scrollbar{width:0;display:none;}
+  #city-rail button{background:none;border:none;border-left:2px solid transparent;
+    font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:0.04em;
+    color:var(--muted);text-align:left;padding:5px 10px;cursor:pointer;line-height:1.35;
+    transition:color 0.15s,border-color 0.15s;-webkit-tap-highlight-color:transparent;}
+  #city-rail button:hover{color:var(--ink);}
+  #city-rail button.cur{color:var(--ink);border-left-color:var(--gold);}
+  @media(min-width:1100px){ #city-rail{display:flex;} }
+
+  .act-header{margin:13px 0 10px;padding:10px 22px;border:1px solid var(--rule);background:var(--cream);display:flex;align-items:center;gap:18px;}
+  .act-num{font-family:Georgia,serif;font-size:27px;font-weight:700;color:var(--rule);line-height:1;width:52px;text-align:center;flex-shrink:0;}
+  .act-title{font-family:Georgia,serif;font-size:18px;font-weight:700;margin-bottom:2px;}
+  .act-sub{font-size:12px;color:var(--muted);letter-spacing:0.04em;}
+
+  /* No left timeline rail — stop content spans full width. */
+  /* scroll-margin-top lands itinerary-icon jumps just under the sticky tabs bar + section label,
+     so the city name (sticky at top:84px) sits at the top of the view. */
+  .stop{position:relative;scroll-margin-top:84px;}
+  .stop-left{display:none;}
+  .stop-right{padding:0 0 7px 0;}
+  /* City name pins under the sticky "Itinerary / expand all" label so the current city
+     stays visible while scrolling. top is set to butt against the label (no gap → no bleed). */
+  .stop-header{display:flex;align-items:baseline;gap:14px;margin-bottom:0;flex-wrap:wrap;position:sticky;top:84px;z-index:50;background:var(--paper);padding:8px 0 4px;}
+  .stop-city{font-family:Georgia,serif;font-size:26px;font-weight:700;line-height:1;}
+  .stop-country{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+  .stop-guides{display:flex;gap:8px;flex-wrap:wrap;margin:-2px 0 14px;}
+  .stop-guides a{font-size:10px;font-weight:500;padding:3px 9px;border:1px solid var(--rule);border-radius:2px;background:var(--paper);color:var(--ink);text-decoration:none;letter-spacing:0.02em;white-space:nowrap;transition:background 0.15s,border-color 0.15s;}
+  .stop-guides a:hover{background:var(--cream);border-color:var(--muted);}
+  .stop-dates{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .stop-nights{background:var(--cream);padding:2px 8px;border-radius:2px;font-weight:500;font-size:12px;color:var(--ink);}
+  .stop-transport{font-size:12px;color:var(--gold);font-weight:500;}
+  .stop-sidetrip{font-size:11px;color:var(--muted);font-style:italic;}
+  .stop-transport-i{display:inline-flex;align-items:center;vertical-align:-2px;margin-right:4px;}
+  .stop-transport-i svg{width:13px;height:13px;}
+  .stop-weather{display:inline-block;font-size:12px;color:var(--muted);font-weight:500;background:var(--cream);padding:4px 10px;border-radius:2px;margin-bottom:14px;}
+  .stop-weather svg{width:13px;height:13px;vertical-align:-2px;margin-right:1px;}
+  /* Language shares — the title attribute explains what the two numbers are. */
+  .stop-lang{cursor:help;}
+  .stop-body{font-size:14px;line-height:1.75;color:#3a3530;margin-bottom:14px;}
+  /* Photo slideshow — between the weather bar and the description */
+  .stop-slideshow{position:relative;width:100%;aspect-ratio:16/9;margin:0 0 16px;border-radius:4px;overflow:hidden;background:var(--cream);}
+  .stop-slideshow .ss-track{position:absolute;inset:0;}
+  .stop-slideshow .ss-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 0.8s ease;user-select:none;}
+  .stop-slideshow .ss-slide.is-active{opacity:1;}
+  .stop-slideshow--single .ss-slide{opacity:1;}
+  .stop-slideshow .ss-nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:none;border-radius:50%;background:rgba(26,23,20,0.42);color:#f5f0e8;font-size:22px;line-height:1;cursor:pointer;opacity:0;transition:opacity 0.2s,background 0.15s;z-index:2;}
+  .stop-slideshow .ss-prev{left:10px;}
+  .stop-slideshow .ss-next{right:10px;}
+  .stop-slideshow:hover .ss-nav{opacity:1;}
+  .stop-slideshow .ss-nav:hover{background:rgba(26,23,20,0.72);}
+  .stop-slideshow .ss-dots{position:absolute;left:0;right:0;bottom:9px;display:flex;justify-content:center;gap:7px;z-index:2;}
+  .stop-slideshow .ss-dot{width:7px;height:7px;padding:0;border:none;border-radius:50%;background:rgba(245,240,232,0.55);cursor:pointer;transition:background 0.15s,transform 0.15s;box-shadow:0 0 3px rgba(0,0,0,0.35);}
+  .stop-slideshow .ss-dot.is-active{background:#f5f0e8;transform:scale(1.35);}
+  @media (hover:none){.stop-slideshow .ss-nav{opacity:1;}}
+  /* Decorative flag + landmark panel beside the photo (inline SVG, built by _flagPanelHtml).
+     Hidden by default (mobile); revealed and flexed next to the photo on desktop below. */
+  .stop-media{margin:0 0 16px;}
+  .stop-flag{display:none;}
+  /* Desktop (≥701px): cap the photo at 540px so the web-optimized photos render at high density
+     instead of stretching to the full ~800px column. Mobile keeps the photo full width. */
+  @media (min-width:701px){
+    .stop-slideshow{max-width:540px;}
+    .stop-media{display:flex;gap:22px;align-items:center;}
+    .stop-media .stop-slideshow{flex:0 0 540px;margin:0;}
+  }
+  /* Flag + stamp panel: only revealed once the column is wide enough (≥875px) to seat the panel
+     beside the 540px photo without cramping. Below this the panel stays hidden and the photo sits
+     alone in its 540px frame. */
+  @media (min-width:875px){
+    .stop-flag{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:1 1 auto;color:var(--muted);}
+    .flag-frame{width:150px;border:1px solid var(--rule);border-radius:4px;overflow:hidden;box-shadow:0 2px 8px rgba(26,23,20,0.12);background:var(--paper);}
+    .flag-frame svg{display:block;width:100%;height:auto;}
+    .flag-stamp{display:block;width:108px;height:auto;}
+  }
+  .highlights{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
+  .tag{font-size:11px;padding:4px 10px;border:1px solid var(--rule);border-radius:2px;color:var(--muted);}
+  .tag.special{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,0.06);}
+  .tag.chill{border-color:var(--ch);color:var(--ch);background:rgba(42,96,128,0.06);}
+  .tag.souvenir{border-color:var(--purple);color:var(--purple);background:rgba(126,79,158,0.07);}
+
+  .rail-info-box{background:#edf4f7;border-left:3px solid var(--ch);padding:14px 18px;margin-top:4px;font-size:13px;}
+  .rail-info-box h4{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--ch);font-weight:500;margin-bottom:8px;}
+  .rail-info-box p{color:#3a3530;font-size:13px;line-height:1.7;margin-bottom:6px;}
+  .rail-info-box p:last-child{margin-bottom:0;}
+
+  /* "Consider" / "Day trip" suggestion blocks inside a stop */
+  .stop-consider{background:#f3eef8;border-left:3px solid var(--fr);padding:10px 14px;margin:10px 0 6px;font-size:12.5px;color:#3a3530;line-height:1.65;}
+  .stop-consider .consider-label{display:inline-block;font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--fr);font-weight:600;margin-right:8px;vertical-align:1px;}
+  .stop-consider .consider-title{font-weight:600;color:var(--ink);}
+  .stop-consider .consider-verdict{display:inline-block;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;padding:1px 6px;border-radius:2px;margin-left:6px;vertical-align:1px;}
+  .stop-consider .v-yes{background:rgba(122,140,110,0.18);color:#52684a;}
+  .stop-consider .v-maybe{background:rgba(201,168,76,0.22);color:#8a6f1f;}
+  .stop-consider .v-skip{background:rgba(184,92,56,0.18);color:#8e3d1f;}
+  .stop-consider p{margin-top:4px;}
+
+  /* Inline callout (yellow strip used for tips like "Brussels = layover") */
+  .stop-callout{background:#fff8ec;border-left:3px solid var(--gold);padding:8px 12px;margin:8px 0 6px;font-size:12px;color:#3a3530;line-height:1.6;}
+  .stop-callout strong{font-weight:600;}
+  /* Transport-apps guidance — per-stop block + the one-time intro at the top of the Itinerary tab. */
+  .stop-transport-apps{background:#eef3f6;border-left:3px solid #5b7a8c;padding:10px 14px;margin:10px 0 6px;font-size:12.5px;color:#3a3530;line-height:1.6;}
+  .stop-transport-apps .ta-label{display:inline-block;font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:#4a6675;font-weight:600;margin-right:8px;vertical-align:1px;}
+  .stop-transport-apps .ta-flag{display:inline-block;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;padding:1px 6px;border-radius:2px;vertical-align:1px;}
+  .stop-transport-apps .ta-prep{background:rgba(184,92,56,0.18);color:#8e3d1f;}
+  .stop-transport-apps .ta-easy{background:rgba(122,140,110,0.18);color:#52684a;}
+  .stop-transport-apps p{margin:5px 0 0;}
+  .stop-transport-apps .ta-key{font-weight:600;color:var(--ink);}
+
+  /* Day-by-day plan inside a stop (Itinerary tab) */
+  .stop-plan{margin:14px 0 4px;border-top:1px solid var(--rule);padding-top:12px;}
+  .stop-plan-title{font-size:9.5px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px;}
+  /* Day Plans: date on its own row, then each activity (name + desc) full width,
+     with cost and the time pinned to the far right (time rightmost). */
+  .plan-day{padding:8px 0;border-top:1px solid var(--cream);}
+  .plan-day:first-of-type{border-top:none;}
+  .plan-day-date{display:block;font-size:14px;font-weight:600;color:var(--gold);margin-bottom:1px;}
+  .plan-items{list-style:none;margin:0;padding:0;}
+  .plan-items li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px;font-size:14px;color:#3a3530;line-height:1.6;padding:6px 0;}
+  .plan-act{flex:1;min-width:0;}
+  .plan-desc{display:block;flex-basis:100%;color:var(--muted);font-size:14px;font-weight:300;line-height:1.45;margin-top:1px;}
+  .plan-cost{color:var(--muted);font-size:12.5px;white-space:nowrap;flex-shrink:0;}
+  .plan-time{font-size:13px;font-weight:400;color:var(--gold);font-variant-numeric:tabular-nums;flex-shrink:0;width:42px;text-align:right;}
+  .plan-items--ranged .plan-time{width:82px;}
+
+  /* Itinerary activities rollup — mirrors the Booking/Stays hero stats */
+  #itinerary-panel .hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:40px;}
+  #itinerary-panel .stat{background:var(--paper);padding:14px 16px;}
+  #itinerary-panel .stat-label{font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:4px;}
+  #itinerary-panel .stat-val{font-family:Georgia,serif;font-size:22px;font-weight:700;line-height:1.1;}
+  #itinerary-panel .stat-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+  #itinerary-panel .stat.progress-stat{background:#e8f0e6;}
+  #itinerary-panel .stat.progress-stat .stat-val{color:#4a6741;}
+
+  .notes{margin-top:48px;padding-top:40px;border-top:2px solid var(--ink);display:grid;grid-template-columns:1fr;gap:40px;}
+  .note-block h3{font-family:Georgia,serif;font-size:16px;margin-bottom:12px;font-weight:400;font-style:italic;}
+  .note-block ul{list-style:none;font-size:13px;color:#3a3530;line-height:1.8;}
+  .note-block ul li::before{content:'— ';color:var(--muted);}
+  /* Book-in-advance colour coding: green = booked, amber = still to book */
+  .note-block ul.book-list{font-size:13.5px;}
+  .note-block ul.book-list li{padding-left:2px;}
+  .note-block ul.book-list li.bk-done{color:#1d6b3a;font-weight:600;}
+  .note-block ul.book-list li.bk-todo{color:var(--ink);font-weight:400;}
+  .note-block ul.book-list li.bk-done::before{content:'✓ ';color:#1d8a45;font-weight:700;}
+  .note-block ul.book-list li.bk-todo::before{content:'○ ';color:var(--ink);font-weight:700;}
+  .note-block ul.book-list li.bk-done strong,.note-block ul.book-list li.bk-todo strong{font-weight:600;}
+
+  #map-panel{position:relative;}
+  /* On the map tab the map fills the viewport (sized via JS); hide the footer so nothing shows below. */
+  body:has(#map-panel.active) footer{display:none;}
+  #trip-map{width:100%;height:calc(100dvh - 102px);min-height:480px;}
+  .map-controls{position:absolute;top:16px;right:16px;z-index:1000;display:flex;flex-direction:column;gap:8px;}
+  .map-toggle-btn{width:110px;text-align:center;background:var(--paper);border:1px solid var(--rule);padding:8px 14px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;color:var(--muted);transition:all 0.2s;white-space:nowrap;}
+  .map-toggle-btn:hover{color:var(--ink);border-color:var(--ink);}
+  .map-toggle-btn.active{color:var(--ch);border-color:var(--ch);background:#edf4f7;}
+  /* Local clock for wherever the trip is right now. Bottom-left is the one free corner of the map
+     (nav top-left, layer toggles top-right, attribution bottom-right). */
+  .map-clock{position:absolute;bottom:22px;left:22px;z-index:1000;background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--rust);padding:9px 16px 10px;box-shadow:0 3px 14px rgba(0,0,0,0.22);pointer-events:none;}
+  .map-clock-place{font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-weight:500;line-height:1.4;}
+  .map-clock-row{display:flex;align-items:baseline;gap:6px;}
+  .map-clock-time{font-family:Georgia,serif;font-size:22px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;}
+  .map-clock-zone{font-size:10px;letter-spacing:0.1em;color:var(--muted);font-weight:500;}
+  .map-legend{position:absolute;bottom:32px;left:32px;z-index:1000;background:var(--paper);border:1px solid var(--rule);padding:16px 20px;font-size:12px;min-width:190px;box-shadow:0 4px 20px rgba(0,0,0,0.12);}
+  .map-legend h4{font-family:Georgia,serif;font-size:13px;margin-bottom:10px;font-style:italic;}
+  .legend-item{display:flex;align-items:center;gap:10px;margin-bottom:7px;color:var(--ink);font-size:12px;}
+  .legend-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;}
+  .legend-line{width:24px;height:3px;flex-shrink:0;}
+  .legend-section{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 6px;font-weight:500;}
+  /* Outer rim + shadow are applied per-pin inline (pinFilter) so the rim can be colour-coded. */
+  .trip-pin{filter:drop-shadow(0 2px 3px rgba(0,0,0,0.4));}
+  /* "You are here" — a little traveller standing on a pulsing white ring. Non-interactive so it
+     never steals the click that opens the neighbouring pin's popup. z-index above the numbered
+     pins (which have none, so 0/DOM-order by default) — added to the map before them in DOM order
+     for the halo-behind-the-pin-tip effect (see initMap()), but a dense cluster of pins otherwise
+     buries him completely, and he's the one thing on the map you always want to be able to find. */
+  .here-marker{position:relative;width:26px;height:26px;pointer-events:none;z-index:10;}
+  /* Feet at the ring's centre, so he stands on the point rather than floating over it. Deliberately
+     NO filter: a filtered element rasterizes at a fixed resolution that ignores the display's pixel
+     ratio, so he rendered at 1x and got scaled up — visibly jagged next to the unfiltered ring. His
+     rim and outer edge are geometry inside the SVG instead (see HERE_GUY_SVG). Don't reintroduce a
+     drop-shadow here. */
+  .here-marker .here-guy{position:absolute;left:50%;bottom:50%;transform:translateX(-50%);line-height:0;}
+  .here-marker .here-guy svg{display:block;}
+  /* White reads on the satellite base but would vanish on the light one, so the ring carries a
+     faint dark edge on both sides of the stroke to hold its shape over either. */
+  /* Sized at the pulse's LARGEST extent and scaled down, never up. An animated transform puts the
+     element on its own composited layer, which the browser rasterizes once and then scales — so
+     growing 0.4x -> 3.2x meant magnifying that bitmap 3.2x, which is what made the ring blurry.
+     Built at full size the raster is only ever minified, so it stays sharp the whole sweep. Border
+     and edges are pre-multiplied to match what they used to render as at full extent. */
+  .here-marker .here-ring{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;
+    border-radius:50%;border:6px solid #fff;
+    box-shadow:0 0 0 3px rgba(0,0,0,0.32),inset 0 0 0 3px rgba(0,0,0,0.22);
+    animation:here-pulse 3.4s ease-out infinite;}
+  /* Home has no numbered pin beside it, so the marker names itself. */
+  .here-marker .here-label{position:absolute;left:32px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--paper);color:var(--ink);border:1px solid var(--rust);border-radius:2px;padding:3px 8px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;box-shadow:0 2px 6px rgba(0,0,0,0.25);}
+  /* One ping every 3.4s rather than a continuous throb: the sweep runs over the first ~2s, then the
+     ring holds fully transparent at full size for the rest of the cycle, giving a quiet gap between
+     pulses. Opacity still holds up through the sweep rather than fading linearly — with ease-out the
+     ring reaches full size early, so a straight fade left it faint for most of its visible life. */
+  @keyframes here-pulse{
+    0%{transform:scale(0.12);opacity:0;}
+    8%{opacity:0.95;}
+    36%{opacity:0.6;}
+    58%{transform:scale(1);opacity:0;}
+    100%{transform:scale(1);opacity:0;}
+  }
+  @media(prefers-reduced-motion:reduce){.here-marker .here-ring{animation:none;opacity:0.9;transform:scale(0.32);}}
+  /* Mid-leg (see _updateTransitMarker): the pulsing ring/label don't make sense while the dot is
+     moving along the route, so swap them for a small vehicle chip and stand the figure on top of
+     it instead of on the bare point. */
+  .here-marker .transit-vehicle{display:none;}
+  .here-marker.is-transit .here-ring,.here-marker.is-transit .here-label{display:none;}
+  .here-marker.is-transit .transit-vehicle{
+    display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:22px;height:22px;border-radius:50%;background:var(--paper);
+    border:1.5px solid var(--gold);color:var(--rust);align-items:center;justify-content:center;
+    box-shadow:0 1px 4px rgba(0,0,0,0.35);
+  }
+  .here-marker.is-transit .transit-vehicle svg{width:14px;height:14px;display:block;}
+  .here-marker.is-transit .here-guy{transform:translate(-50%,-16px);}
+  /* Popups ship with no z-index of their own, so the traveller's z-index:10 (which is there to lift
+     him over the numbered pins) outranked them too and he stood on top of an open card. Markers live
+     in .maplibregl-canvas-container and popups are its sibling, both in the map container's stacking
+     context — so anything above 10 settles it. Keep this above .here-marker if that value changes. */
+  .maplibregl-popup{z-index:20;}
+  .maplibregl-popup-content{border-radius:4px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,0.2);}
+  .maplibregl-popup-close-button{font-size:18px;line-height:1;color:var(--muted);padding:2px 7px;}
+  .maplibregl-popup-close-button:hover{background:none;color:var(--ink);}
+  .maplibregl-ctrl-attrib{font-size:9px;}
+  .popup-nav{display:flex;gap:6px;margin-top:11px;padding-top:10px;border-top:1px solid #d4cfc6;}
+  .popup-nav button{flex:1;display:flex;align-items:center;justify-content:center;height:32px;color:var(--muted);background:var(--cream);border:1px solid var(--rule);border-radius:6px;cursor:pointer;transition:all 0.15s;}
+  .popup-nav button svg{display:block;}
+  .popup-nav button:hover{color:var(--ink);border-color:var(--ink);background:var(--paper);transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,0.12);}
+  /* In-header jump row — sits to the right of the city name and pins with the sticky header. */
+  .city-nav{display:flex;gap:5px;margin-left:auto;align-self:center;flex-shrink:0;}
+  .city-nav button{display:flex;align-items:center;justify-content:center;width:32px;height:27px;padding:0;color:var(--muted);background:var(--cream);border:1px solid var(--rule);border-radius:6px;cursor:pointer;transition:all 0.15s;}
+  .city-nav button svg{display:block;width:15px;height:15px;}
+  .city-nav button:hover{color:var(--ink);border-color:var(--ink);background:var(--paper);transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,0.12);}
+  .city-nav button.cur{color:var(--ink);border-color:var(--ink);background:var(--paper);}
+  .city-nav button.cur:hover{transform:none;box-shadow:none;}
+  #back-to-map{position:fixed;bottom:24px;right:24px;z-index:1200;display:flex;align-items:center;gap:7px;padding:10px 16px 10px 13px;background:var(--ink);color:var(--paper);border:none;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.28);transition:transform 0.15s,box-shadow 0.15s;}
+  #back-to-map:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(0,0,0,0.34);}
+  #back-to-map svg{display:block;}
+
+  #calendar-panel{padding:1px 7px;}
+  .cal-header{margin-bottom:7px;}
+  .cal-header h2{font-family:Georgia,serif;font-size:28px;font-weight:400;font-style:italic;margin-bottom:8px;}
+  .cal-header p{font-size:13px;color:var(--muted);}
+  .cal-color-key{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px;}
+  .cal-key-item{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);}
+  .cal-key-dot{width:10px;height:10px;border-radius:2px;flex-shrink:0;}
+  .cal-months{display:flex;flex-direction:column;gap:48px;}
+  .cal-month-title{font-family:Georgia,serif;font-size:20px;font-weight:700;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;align-items:baseline;gap:12px;}
+  .cal-month-title span{font-size:13px;font-family:'DM Sans',sans-serif;font-weight:300;color:var(--muted);font-style:italic;}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;}
+  /* Day-of-week header: its own grid (same columns/gap as .cal-grid) so it can stick to the top
+     while the days scroll under it. The exact `top` offset is set in JS (below the tabs bar). */
+  .cal-dow-row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;position:sticky;top:0;z-index:5;background:var(--paper);}
+  .cal-dow{text-align:center;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:6px 0 7px;}
+  /* Fixed height (not min-height) so every row is uniform regardless of how many events a day has; overflow clips, and "+N more" / the detail popover surface the rest. */
+  .cal-day{height:96px;border:1px solid var(--rule);padding:6px 7px;background:white;font-size:11px;overflow:hidden;}
+  .cal-day.empty{background:transparent;border-color:transparent;}
+  .cal-day.today{border:2px solid var(--rust);}
+  .cal-day-num{font-size:11px;font-weight:500;color:var(--muted);margin-bottom:4px;display:flex;align-items:baseline;gap:6px;}
+  .cal-month-badge{font-family:Georgia,serif;font-size:10px;font-weight:700;font-style:italic;color:var(--ink);letter-spacing:0.04em;text-transform:uppercase;background:var(--cream);padding:1px 5px;border-radius:2px;}
+  /* Desktop: stretch the month grid to fill the viewport height instead of leaving a gap below.
+     Rows grow from the 96px minimum to share the remaining height evenly. */
+  @media(min-width:701px){
+    #calendar-panel{max-width:1400px;margin:0 auto;}
+    #calendar-panel .cal-stage{display:flex;flex-direction:column;min-height:calc(100dvh - 74px);}
+    #calendar-panel .cal-grid{flex:1;grid-auto-rows:minmax(96px,1fr);}
+    #calendar-panel .cal-day{height:auto;}
+  }
+  .cal-event{border-radius:2px;padding:2px 5px;font-size:10px;font-weight:500;line-height:1.3;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .fill-nl{background:rgba(122,140,110,0.15);}
+  .fill-be{background:rgba(139,115,85,0.15);}
+  .fill-de{background:rgba(74,103,65,0.13);}
+  .fill-at{background:rgba(160,82,45,0.12);}
+  .fill-uk{background:rgba(58,53,48,0.1);}
+  .fill-fr{background:rgba(107,91,139,0.12);}
+  .fill-ch{background:rgba(42,96,128,0.12);}
+  .fill-it{background:rgba(184,92,56,0.15);}
+  .ev-nl{background:var(--nl);color:white;}
+  .ev-be{background:var(--be);color:white;}
+  .ev-de{background:var(--de);color:white;}
+  .ev-at{background:var(--at);color:white;}
+  .ev-uk{background:var(--uk);color:white;}
+  .ev-fr{background:var(--fr);color:white;}
+  .ev-ch{background:var(--ch);color:white;}
+  .ev-it{background:var(--it);color:white;}
+  .ev-fly{background:var(--ink);color:white;}
+  .ev-special{background:var(--gold);color:white;}
+  .ev-plan{background:var(--paper);color:var(--ink);border:1px solid var(--rule);font-weight:500;}
+  /* Optional time prefix shown before an event name in a calendar cell */
+  .cal-event .cal-ev-time{font-weight:400;font-variant-numeric:tabular-nums;margin-right:4px;opacity:0.85;}
+  .cal-ev-modei{display:inline-flex;align-items:center;vertical-align:-0.1em;margin-right:3px;}
+  .cal-ev-modei svg{width:1.05em;height:1.05em;}
+  .ev-plan .cal-ev-time{color:var(--gold);opacity:1;}
+  /* "+N more" hint when a day has more events than the cell shows */
+  .cal-more{font-size:9.5px;color:var(--muted);font-weight:600;letter-spacing:0.03em;padding:1px 2px;}
+  /* Days with events are clickable to open the detail popover */
+  .cal-clickable{cursor:pointer;transition:box-shadow 0.12s;}
+  .cal-clickable:hover{box-shadow:0 0 0 2px var(--gold) inset;}
+  /* ---- Day-detail popover ---- */
+  .cal-modal-backdrop{position:fixed;inset:0;background:rgba(26,23,20,0.55);display:none;align-items:flex-start;justify-content:center;z-index:2000;padding:40px 16px;overflow-y:auto;-webkit-tap-highlight-color:transparent;}
+  .cal-modal-backdrop.open{display:flex;}
+  .cal-modal{background:var(--paper);border:1px solid var(--rule);border-radius:4px;max-width:380px;width:100%;padding:24px 26px 22px;position:relative;box-shadow:0 12px 40px rgba(26,23,20,0.25);}
+  .cal-modal-close{position:absolute;top:10px;right:12px;background:none;border:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:4px;}
+  .cal-modal-close:hover{color:var(--ink);}
+  .cal-modal-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:16px;padding-bottom:12px;padding-right:22px;border-bottom:1px solid var(--rule);}
+  .cal-modal-headtext{flex:1;min-width:0;}
+  .cal-modal-city{display:block;font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .cal-modal-city[hidden]{display:none;}
+  .cal-modal-date{font-family:Georgia,serif;font-size:18px;font-weight:700;}
+  .cal-modal-list{display:flex;flex-direction:column;gap:2px;}
+  .cal-modal-empty{color:var(--muted);font-size:12.5px;font-style:italic;}
+  .cal-modal-jump{margin-left:auto;flex-shrink:0;padding:5px 11px;background:var(--cream);border:1px solid var(--rule);border-radius:3px;color:var(--ink);font-family:inherit;font-size:11.5px;font-weight:600;white-space:nowrap;cursor:pointer;transition:background 0.12s,border-color 0.12s,color 0.12s;}
+  .cal-modal-jump:hover{background:var(--gold);border-color:var(--gold);color:var(--paper);}
+  .cal-modal-jump[hidden]{display:none;}
+
+  /* Day timeline (calendar day-modal): proportional activity blocks + free-time gaps. */
+  .cal-tl-wrap{margin:6px 0 18px;}
+  .cal-tl{position:relative;margin-left:var(--tl-gutter);border-left:1px solid var(--rule);}
+  .cal-tl-hr{position:absolute;left:calc(-1 * var(--tl-gutter));right:0;height:0;border-top:1px dashed var(--rule);pointer-events:none;}
+  .cal-tl-hrlab{position:absolute;left:0;top:-7px;width:calc(var(--tl-gutter) - 9px);text-align:right;font-size:9.5px;color:var(--muted);font-variant-numeric:tabular-nums;background:var(--paper);}
+  .cal-tl-gap{position:absolute;left:5px;right:0;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,transparent,transparent 5px,rgba(138,131,122,0.06) 5px,rgba(138,131,122,0.06) 6px);border-radius:2px;}
+  .cal-tl-gap span{font-size:10px;color:var(--muted);font-style:italic;letter-spacing:0.03em;}
+  .cal-tl-seg{position:absolute;left:5px;right:0;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:2px 8px;background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--gold);border-radius:2px;overflow:hidden;box-shadow:0 1px 2px rgba(26,23,20,0.05);}
+  .cal-tl-seg.tl-compact{flex-direction:row;align-items:center;gap:8px;padding-top:0;padding-bottom:0;}
+  .cal-tl-seg.tl-compact .cal-tl-seg-name{flex:1;min-width:0;}
+  .cal-tl-seg.tl-compact .cal-tl-seg-time{flex-shrink:0;}
+  /* Side-by-side overlap lanes (e.g. two alternative activities sharing a time slot): keep the
+     name stacked over the time even when compact, and let the name wrap in the narrow column. */
+  .cal-tl-seg.tl-lane{padding-left:6px;padding-right:6px;border-left-color:var(--ink);}
+  /* Transport legs (train/flight/boat) get the black left-border to read as transit, not activity. */
+  .cal-tl-seg.tl-transport{border-left-color:var(--ink);}
+  .cal-tl-seg.tl-transport .cal-tl-seg-time{color:var(--ink);}
+  .cal-tl-seg.tl-lane.tl-compact{flex-direction:column;align-items:flex-start;gap:0;}
+  .cal-tl-seg.tl-lane .cal-tl-seg-name{white-space:normal;}
+  /* Clipped/short or lane blocks are tappable: a small affordance in the corner expands the
+     block into a full-width floating card with the complete name and description. */
+  .cal-tl-seg.tl-clickable{cursor:pointer;padding-right:18px;}
+  .cal-tl-exp{position:absolute;top:1px;right:2px;width:15px;height:15px;padding:0;border:none;background:transparent;color:var(--gold);cursor:pointer;opacity:0.65;font:inherit;}
+  .cal-tl-exp::before{content:'+';font-size:13px;line-height:15px;}
+  .cal-tl-exp:hover{opacity:1;}
+  .cal-tl-seg-desc{display:none;}
+  .cal-tl-seg.tl-open{left:5px !important;right:0 !important;width:auto !important;height:auto !important;z-index:6;flex-direction:column !important;align-items:flex-start !important;gap:3px !important;justify-content:flex-start !important;padding:7px 26px 9px 8px !important;box-shadow:0 5px 18px rgba(26,23,20,0.22);}
+  .cal-tl-seg.tl-open .cal-tl-seg-name{white-space:normal;overflow:visible;font-size:12.5px;}
+  .cal-tl-seg.tl-open .cal-tl-seg-desc{display:block;font-size:11px;color:var(--muted);line-height:1.4;max-height:170px;overflow-y:auto;}
+  .cal-tl-seg.tl-open .cal-tl-exp::before{content:'\2212';}
+  .cal-tl-seg-name{font-size:11.5px;font-weight:500;color:var(--ink);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .cal-tl-seg-time{font-size:10px;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .cal-tl-seg.tl-tbd{border-left-color:#3d7a3d;}
+  .cal-tl-seg.tl-tbd .cal-tl-seg-name{color:#3d7a3d;}
+  .cal-tl-seg.tl-tbd .cal-tl-seg-time{color:#3d7a3d;}
+
+  footer{padding:7px 80px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);letter-spacing:0.08em;}
+
+  /* Region section — base/desktop rules live here (before the media queries) so the
+     mobile overrides inside @media win on source order without needing !important */
+  :where(#booking-panel,#stays-panel,#food-panel) .region{margin-bottom:16px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .region-head{margin:13px 0 10px;padding:10px 22px;border:1px solid var(--rule);background:var(--cream);display:flex;align-items:center;gap:18px;}
+  /* Region header scrolls away like the Itinerary act bar / Food region bar; the per-city header pins instead. */
+  :where(#booking-panel,#stays-panel,#food-panel) .region-num{font-family:Georgia,serif;font-size:27px;font-weight:700;color:var(--rule);line-height:1;width:52px;text-align:center;flex-shrink:0;}
+  :where(#booking-panel,#stays-panel,#food-panel) .region-title{font-family:Georgia,serif;font-size:18px;font-weight:700;margin-bottom:2px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .region-meta{font-size:12px;color:var(--muted);letter-spacing:0.04em;}
+
+  @media(max-width:700px){
+    .masthead,.content,footer,.tabs-bar,#calendar-panel{padding-left:16px;padding-right:16px;}
+    .content{padding-top:24px;padding-bottom:32px;}
+    .route-bar{padding:14px 16px;}
+    .route-stops{font-size:11px;letter-spacing:0.05em;}
+    .route-arrow{margin:0 5px;}
+    .route-divider{margin:0 8px;}
+    .notes{grid-template-columns:1fr;gap:28px;}
+    .stop-city{font-size:22px;}
+    /* Keep all four tabs' city headers the same size on mobile. */
+    #food-panel.tab-panel .food-city-name,#stays-panel.tab-panel .stay-city{font-size:22px;}
+    .stop-body{font-size:14.5px;}
+    .act-header{padding:8px 14px;gap:11px;margin:11px 0!important;}
+    .act-num{font-size:24px;width:40px;}
+    .act-title{font-size:16px;}
+
+    /* Day Plans on mobile: base layout already stacks the date and pins cost/time right;
+       just nudge sizes and tighten the time column for the narrower screen. */
+    .plan-items li{font-size:14px;}
+    .plan-time{width:40px;}
+    .plan-items--ranged .plan-time{width:74px;}
+    .plan-desc{font-size:13px;}
+
+    /* Tabs: pinned to the bottom as a mobile nav bar, horizontally scrollable */
+    body{padding-bottom:calc(78px + env(safe-area-inset-bottom));}
+    /* Lift the back-to-map button above the fixed bottom tab bar */
+    #back-to-map{bottom:calc(90px + env(safe-area-inset-bottom));right:16px;padding:9px 14px;}
+    /* Bottom tab bar: icon-only so every tab fits across the screen — no sideways scroll. The
+       extra bottom padding keeps the icons clear of the iOS home indicator. */
+    .tabs-bar{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:1100;
+      overflow:hidden;flex-wrap:nowrap;padding:5px 0 0;
+      border-top:2px solid var(--rule);border-bottom:none;
+      box-shadow:0 -2px 14px rgba(0,0,0,0.1);padding-bottom:calc(env(safe-area-inset-bottom) + 16px);}
+    .tab-btn{flex:1 1 0;min-width:0;padding:11px 2px 9px;
+      border-bottom:none;border-top:2px solid transparent;margin-bottom:0;margin-top:-2px;}
+    .tab-btn .tab-label{display:none;}
+    .tab-btn .tab-icon{display:flex;align-items:center;justify-content:center;}
+    .tab-btn .tab-icon svg{width:27px;height:27px;}
+    .tab-btn.active{border-bottom-color:transparent;border-top-color:var(--ink);}
+    /* Hide the CSV/export action on mobile so the six real tabs fill the bar evenly. */
+    .tab-btn[style*="margin-left:auto"]{display:none!important;}
+
+    /* Section label: stack utility buttons */
+    .section-label{flex-wrap:wrap;gap:8px;margin-bottom:14px;top:0;padding:12px 0 10px;}
+    /* Section label pins at top:0 on mobile (tabs are bottom-docked). Pin the city/food headers
+       tight beneath it — top is just under the label's height so there's no gap to bleed through. */
+    .stop-header{top:34px;}
+    /* Match the smaller mobile sticky stack (section label only; tabs are bottom-docked).
+       The panel-scoped selectors carry .tab-panel so they out-specify the base 84px
+       scroll-margin rules (which appear later in the source for food/stays/booking and
+       would otherwise win the cascade, landing those jumps ~50px too low). */
+    .stop{scroll-margin-top:34px;}
+    #food-panel.tab-panel .food-city,#stays-panel.tab-panel .stay,#booking-panel.tab-panel .leg-card{scroll-margin-top:34px;}
+    #food-panel.tab-panel .food-city-head,#stays-panel.tab-panel .stay-head,#booking-panel.tab-panel .leg-card-head{top:34px;}
+    :where(#booking-panel,#stays-panel) .region-head{top:40px;}
+    .section-label > span{margin-left:0!important;}
+
+    /* Calendar — minmax(0,1fr) lets columns shrink below content so all 7 fit */
+    #calendar-panel{padding-top:7px;padding-bottom:0;}
+    /* Fill the viewport on mobile too, leaving room for the fixed bottom nav bar. */
+    #calendar-panel .cal-stage{display:flex;flex-direction:column;min-height:calc(100dvh - 92px - env(safe-area-inset-bottom));}
+    #calendar-panel .cal-grid{flex:1;grid-auto-rows:minmax(54px,1fr);}
+    #calendar-panel .cal-day{height:auto;}
+    .cal-header h2{font-size:22px;}
+    .cal-grid{gap:2px;grid-template-columns:repeat(7,minmax(0,1fr));}
+    .cal-dow-row{gap:2px;}
+    .cal-day{height:62px;padding:3px 4px;font-size:10px;overflow:hidden;min-width:0;}
+    .cal-day-num{font-size:10px;margin-bottom:2px;gap:4px;}
+    .cal-month-badge{font-size:8.5px;padding:0 3px;}
+    .cal-event{font-size:8.5px;padding:1px 3px;}
+    .cal-dow{font-size:9px;padding:4px 0 6px;min-width:0;}
+    .cal-months{gap:32px;}
+    .cal-month-title{font-size:16px;}
+
+    /* Date editor modal */
+    /* Map: legend drops out of the overlay and flows as a block below the map */
+    #map-panel.active{display:flex;flex-direction:column;}
+    .map-controls{top:8px;right:8px;}
+    .map-toggle-btn{font-size:10px;padding:6px 10px;}
+    /* Lift the clock above the fixed bottom tab bar, which otherwise covers the map's bottom-left
+       corner — same offset the back-to-map button uses on the opposite side. */
+    .map-clock{bottom:calc(90px + env(safe-area-inset-bottom));left:12px;padding:7px 12px 8px;}
+    .map-clock-time{font-size:19px;}
+    .map-legend{position:static;width:auto;max-width:none;margin:0;padding:16px;font-size:12px;box-shadow:none;border:none;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:6px 16px;}
+    .map-legend h4{font-size:13px;margin-bottom:4px;flex-basis:100%;}
+    .legend-section{font-size:9px;margin:8px 0 2px;flex-basis:100%;}
+    .legend-item{font-size:12px;margin-bottom:0;gap:8px;flex:0 0 42%;}
+    .legend-dot{width:11px;height:11px;}
+    .legend-line{width:22px;}
+    #trip-map{height:calc(100dvh - 140px);min-height:400px;flex-shrink:0;}
+
+    /* Footer */
+    footer{flex-direction:column;gap:6px;align-items:flex-start;padding:18px 16px;}
+
+    /* Booking/Stays */
+    :where(#booking-panel,#stays-panel,#food-panel) .hero-stats{grid-template-columns:repeat(2,1fr);}
+    :where(#booking-panel,#stays-panel,#food-panel) .timeline-row{grid-template-columns:1fr;gap:2px;padding:10px 0;}
+    :where(#booking-panel,#stays-panel,#food-panel) .region-head{padding:8px 14px;gap:11px;margin:11px 0;}
+    :where(#booking-panel,#stays-panel,#food-panel) .region-num{font-size:24px;width:40px;}
+    :where(#booking-panel,#stays-panel,#food-panel) .region-title{font-size:16px;}
+
+    /* Trains: collapse the 5-col desktop table to icon | details | status.
+       The #booking-panel.tab-panel prefix raises specificity above the desktop
+       `#booking-panel .leg` rule that appears later in the source, so this wins
+       on mobile regardless of source order. */
+    #booking-panel.tab-panel .leg{
+      grid-template-columns:minmax(0,1fr) auto!important;
+      grid-template-areas:"main when"!important;
+      gap:2px 12px!important;padding:12px 0!important;align-items:center!important;
+    }
+    #booking-panel.tab-panel .leg-main{grid-area:main;min-width:0;}
+    #booking-panel.tab-panel .leg-route{font-size:14.5px;white-space:normal;line-height:1.3;}
+    #booking-panel.tab-panel .leg-meta{white-space:normal;font-size:11.5px;margin-top:3px;}
+    #booking-panel.tab-panel .leg-fee{display:none!important;}
+    #booking-panel.tab-panel .leg-when{grid-area:when;display:block!important;text-align:right;font-size:11px;color:var(--muted);margin-top:0;}
+    #booking-panel.tab-panel .leg-note{padding:7px 12px!important;}
+
+    /* Per-city jump icons: always drop to their own line below the city name (flex-basis:100%
+       forces a wrap), left-aligned, with larger tap targets — consistent across every tab. */
+    .city-nav{margin-left:0;gap:6px;flex-basis:100%;justify-content:flex-start;}
+    .city-nav button{width:38px;height:33px;}
+    .city-nav button svg{width:17px;height:17px;}
+
+    /* Transport readability: these selectors out-specify the desktop .leg-card rules that follow
+       this media query in source order, so the bumped sizes actually win on mobile. */
+    #booking-panel.tab-panel .leg-card-head{padding:8px 0 4px;}
+    #booking-panel.tab-panel .leg-card-city{font-size:22px;}
+    #booking-panel.tab-panel .leg-card-country{font-size:11px;}
+    #booking-panel.tab-panel .leg-card-meta{font-size:12px;}
+    #booking-panel.tab-panel .leg-card .leg-route{font-size:15.5px;line-height:1.3;}
+    #booking-panel.tab-panel .leg-meta{font-size:12.5px;}
+    #booking-panel.tab-panel .leg-when{font-size:12px;}
+    #booking-panel.tab-panel .pill{font-size:11px;}
+    #booking-panel.tab-panel .leg-card .leg-note,#booking-panel.tab-panel .leg-card .leg-booked{font-size:12.5px;}
+
+    /* Food: the description/order/name/note text is tiny by default and has no mobile sizing of
+       its own — bump it for readability. Selectors out-specify the desktop #food-panel rules that
+       follow this media query in source order. */
+    #food-panel.tab-panel .fitem-name{font-size:14px;}
+    #food-panel.tab-panel .fitem-desc{font-size:12.5px;}
+    #food-panel.tab-panel .fitem-order{font-size:12.5px;}
+    #food-panel.tab-panel .fitem-price{font-size:12.5px;}
+    #food-panel.tab-panel .food-note{font-size:12.5px;}
+    #food-panel.tab-panel .food-intro{font-size:13.5px;}
+  }
+
+  @media(max-width:480px){
+    .cal-day{height:56px;padding:2px 3px;}
+    .cal-day-num{font-size:9px;}
+    .cal-event{font-size:8px;}
+    .stop-city{font-size:20px;}
+    #food-panel.tab-panel .food-city-name,#stays-panel.tab-panel .stay-city,#booking-panel.tab-panel .leg-card-city{font-size:20px;}
+    .stop-header{gap:8px;}
+    /* Match the Itinerary's tighter city→nav gap on the other tabs. */
+    #food-panel.tab-panel .food-city-head,#stays-panel.tab-panel .stay-head,#booking-panel.tab-panel .leg-card-head{gap:8px;}
+    :where(#booking-panel,#stays-panel,#food-panel) .hero-stats{grid-template-columns:1fr 1fr;}
+    :where(#booking-panel,#stays-panel,#food-panel) .stat-val{font-size:18px;}
+    #booking-panel.tab-panel .leg{grid-template-columns:minmax(0,1fr) auto!important;gap:2px 10px!important;padding:11px 12px!important;}
+    #booking-panel.tab-panel .leg-route{font-size:14px;}
+    #booking-panel.tab-panel .leg-note{padding:7px 12px!important;font-size:12.5px;}
+    .route-bar{font-size:10px;}
+  }
+
+  /* ---- Booking tab (scoped) ---- */
+  :where(#booking-panel,#stays-panel,#food-panel){--green:#4a6741;--green-light:#e8f0e6;--rust-light:#faece7;--amber:#8a6a00;--amber-light:#fff8ec;--red:#8b1a1a;--red-light:#fde8e8;}
+  :where(#booking-panel,#stays-panel,#food-panel) .conflict-banner{background:var(--red-light);border-left:4px solid var(--red);padding:14px 18px;margin-bottom:28px;font-size:12.5px;color:#5a1010;line-height:1.6;}
+  :where(#booking-panel,#stays-panel,#food-panel) .conflict-banner strong{font-weight:600;display:block;margin-bottom:3px;text-transform:uppercase;letter-spacing:0.08em;font-size:10px;color:var(--red);}
+
+  /* Hero numbers */
+  :where(#booking-panel,#stays-panel,#food-panel) .hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:32px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat{background:var(--paper);padding:14px 16px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat-label{font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:4px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat-val{font-family:Georgia,serif;font-size:22px;font-weight:700;line-height:1.1;}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+
+  /* Booking timeline */
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline{margin-bottom:21px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-title{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:12px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--rule);align-items:baseline;}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-row:last-child{border-bottom:1px solid var(--rule);}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-when{font-family:Georgia,serif;font-size:13px;font-weight:700;font-style:italic;}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-when.now{color:var(--red);}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-when.soon{color:var(--amber);}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-when.later{color:var(--green);}
+  :where(#booking-panel,#stays-panel,#food-panel) .timeline-what{font-size:13px;color:#3a3530;}
+
+  /* Region section — base rules moved up above the media queries (search "Region section — base") */
+
+  /* Leg row — table-like, all info inline */
+  :where(#booking-panel,#stays-panel,#food-panel) .leg{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:11px 14px;border:1px solid var(--rule);border-top:none;background:white;font-size:12.5px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg:first-of-type{border-top:1px solid var(--rule);}
+  /* Mode glyph (plane/train) sits inline at the head of the route line. */
+  #booking-panel .leg-route .leg-modei{display:inline-flex;align-items:center;vertical-align:-2px;margin-right:5px;color:var(--muted);}
+  #booking-panel .leg-route .leg-modei svg{width:15px;height:15px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-route{font-family:Georgia,serif;font-size:15px;font-weight:700;line-height:1.2;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-meta{font-size:11px;color:var(--muted);margin-top:2px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-fee{font-family:Georgia,serif;font-size:14px;font-weight:700;text-align:right;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-fee-sub{font-size:10px;color:var(--muted);font-weight:400;font-family:'DM Sans',sans-serif;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-when{font-size:11px;color:var(--ink);text-align:right;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-when-via{font-size:10px;color:var(--muted);margin-top:2px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-urgency{text-align:right;}
+  :where(#booking-panel,#stays-panel,#food-panel) .pill{display:inline-block;font-size:10px;font-weight:500;padding:3px 8px;letter-spacing:0.04em;border-radius:2px;white-space:nowrap;}
+  :where(#booking-panel,#stays-panel,#food-panel) .pill.now{background:var(--red-light);color:var(--red);}
+  :where(#booking-panel,#stays-panel,#food-panel) .pill.soon{background:var(--amber-light);color:var(--amber);}
+  :where(#booking-panel,#stays-panel,#food-panel) .pill.later{background:var(--green-light);color:var(--green);}
+  :where(#booking-panel,#stays-panel,#food-panel) .pill.booked{background:var(--green);color:#fff;}
+
+  /* Critical-note row spans full width below a leg */
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-note{padding:8px 14px 10px 52px;background:var(--amber-light);border:1px solid var(--rule);border-top:none;font-size:11.5px;color:#5a4000;line-height:1.5;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-note.danger{background:var(--red-light);color:#5a1010;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-note strong{font-weight:600;}
+
+  /* Booked-confirmation row spans full width below a leg */
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-booked{padding:8px 14px 10px 52px;background:var(--green-light);border:1px solid var(--rule);border-top:none;font-size:11.5px;color:#2f4429;line-height:1.5;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-booked .leg-booked-label{font-weight:600;color:var(--green);text-transform:uppercase;letter-spacing:0.06em;font-size:10px;margin-right:8px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .leg-booked strong{font-weight:600;}
+
+  /* Each transport leg is wrapped in a card so a city header + cross-tab nav row can sit
+     above the row, matching the other tabs. The card owns the outer border; the inner row
+     and sub-rows go borderless to avoid doubling, and stay transparent so the jump-flash
+     (which animates background) shows through the whole card. */
+  /* Flat like the Itinerary/Food tabs: page background, no card border, full-width content. */
+  #booking-panel .leg-card{background:transparent;padding-bottom:8px;scroll-margin-top:84px;}
+  /* Thin divider before each new city (skips the unanchored flight-home card). */
+  #booking-panel .leg-card + .leg-card[data-city]{border-top:1px solid var(--rule);padding-top:8px;}
+  #booking-panel .leg-card .leg{border:none!important;background:transparent;padding-top:0;}
+  /* Booked / critical sub-rows become subtle inset accent blocks (like the Food note). */
+  #booking-panel .leg-card .leg-note{border:none;border-left:2px solid var(--gold);padding:7px 12px;margin-top:3px;}
+  #booking-panel .leg-card .leg-booked{border:none;border-left:2px solid var(--green);padding:7px 12px;margin-top:3px;}
+  /* Header matches the Food spec: serif city + uppercase country, nav right, date on the line below.
+     Pins at the top while scrolling that leg (mirrors .food-city-head / .stop-header). */
+  #booking-panel .leg-card-head{position:sticky;top:84px;z-index:40;background:var(--paper);display:flex;align-items:baseline;gap:14px;padding:8px 0 4px;flex-wrap:wrap;}
+  #booking-panel .leg-card-city{font-family:Georgia,serif;font-size:26px;font-weight:700;line-height:1;}
+  #booking-panel .leg-card-country{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+  #booking-panel .leg-card-meta{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  /* Transport duration badge — same location/style as the "N nights" badge on the other tabs. */
+  #booking-panel .leg-card-dur{background:var(--cream);padding:2px 8px;border-radius:2px;font-weight:500;font-size:11px;color:var(--ink);}
+  #booking-panel .leg-card .leg-route{font-family:'DM Sans',sans-serif;font-size:13.5px;font-weight:500;color:var(--ink);}
+
+
+  /* Final reminders strip */
+  :where(#booking-panel,#stays-panel,#food-panel) .reminders{margin-left:0px;padding:16px 18px;background:var(--cream);border-left:3px solid var(--gold);}
+  :where(#booking-panel,#stays-panel,#food-panel) .reminders-title{font-family:Georgia,serif;font-size:14px;font-style:italic;margin-bottom:10px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .reminders ul{list-style:none;font-size:12px;color:#3a3530;line-height:1.75;columns:2;column-gap:32px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .reminders ul li::before{content:'— ';color:var(--muted);}
+
+  /* Booked checkboxes */
+  :where(#booking-panel,#stays-panel,#food-panel) .check{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none;margin-top:4px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .check input{appearance:none;-webkit-appearance:none;width:15px;height:15px;border:1.5px solid var(--muted);border-radius:3px;cursor:pointer;background:white;margin:0;flex-shrink:0;position:relative;transition:all 0.15s;}
+  :where(#booking-panel,#stays-panel,#food-panel) .check input:hover{border-color:var(--ink);}
+  :where(#booking-panel,#stays-panel,#food-panel) .check input:checked{background-color:var(--green);border-color:var(--green);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><polyline points='3,8.5 6.5,12 13,4.5' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>");background-repeat:no-repeat;background-position:center;background-size:11px 11px;}
+  :where(#booking-panel,#stays-panel,#food-panel) .check-label{font-size:9.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+  /* Strikeout/dim for booked TRAIN legs only — stays use a colored ✓ banner instead */
+  #booking-panel .is-booked{background:#f4f1e6;}
+  #booking-panel .is-booked .leg-route{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(138,131,122,0.6);}
+  #booking-panel .is-booked .leg-meta,
+  #booking-panel .is-booked .leg-fee,
+  #booking-panel .is-booked .leg-when{opacity:0.5;}
+  #booking-panel .is-booked .pill{background:var(--green-light)!important;color:var(--green)!important;}
+  :where(#booking-panel,#stays-panel,#food-panel) .is-booked .check-label{color:var(--green);font-weight:600;}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat.progress-stat{background:var(--green-light);}
+  :where(#booking-panel,#stays-panel,#food-panel) .stat.progress-stat .stat-val{color:var(--green);}
+  :where(#itinerary-panel,#booking-panel,#stays-panel,#food-panel) .reset-link{font-size:10px;color:var(--muted);text-decoration:underline;cursor:pointer;background:none;border:none;padding:0;font-family:inherit;letter-spacing:0.04em;margin-top:4px;display:inline-block;}
+  :where(#itinerary-panel,#booking-panel,#stays-panel,#food-panel) .reset-link:hover{color:var(--red);}
+
+  /* Stays-specific — flat like the Itinerary/Food tabs: page background, no border, full-width. */
+  #stays-panel .stay{background:transparent;padding:0 0 16px;font-size:12.5px;scroll-margin-top:84px;}
+  /* Thin divider between consecutive cities within a region. */
+  #stays-panel .stay + .stay{border-top:1px solid var(--rule);padding-top:8px;}
+  /* Header matches the Itinerary/Food/Transport tabs: big serif city + uppercase country, nav right.
+     Pins at the top while scrolling that city's stay (mirrors .food-city-head / .stop-header). */
+  #stays-panel .stay-head{position:sticky;top:84px;z-index:40;background:var(--paper);display:flex;align-items:baseline;gap:14px;margin-bottom:6px;flex-wrap:wrap;}
+  #stays-panel .stay-city{font-family:Georgia,serif;font-size:26px;font-weight:700;line-height:1;}
+  #stays-panel .stay-country{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+  /* Secondary line under the city name (matches Food): dates · nights badge · neighbourhood. */
+  #stays-panel .stay-meta{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  #stays-panel .stay-nights{background:var(--cream);padding:2px 8px;border-radius:2px;font-weight:500;font-size:11px;color:var(--ink);}
+  #stays-panel .stay-dates{color:var(--muted);}
+  #stays-panel .stay-sidetrip{color:var(--muted);font-style:italic;}
+  #stays-panel .stay-hood{color:var(--muted);font-style:italic;}
+  #stays-panel .pick{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding:7px 0;border-top:1px dashed var(--rule);font-size:12px;}
+  #stays-panel .pick-price{justify-self:end;}
+  #stays-panel .pick:first-of-type{border-top:none;padding-top:4px;}
+  #stays-panel .pick-name{color:var(--ink);}
+  #stays-panel .pick-name strong{font-weight:500;}
+  #stays-panel .pick-name-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  #stays-panel .pick-name-link:hover{color:var(--rust);border-bottom-color:var(--rust);}
+  #stays-panel .pick-name span{color:var(--muted);font-size:11px;margin-left:6px;}
+  #stays-panel .pick-price{font-family:Georgia,serif;font-weight:700;font-size:13px;text-align:right;white-space:nowrap;}
+  #stays-panel .pick-price span{font-size:10px;color:var(--muted);font-weight:400;font-family:'DM Sans',sans-serif;display:block;margin-top:1px;}
+  #stays-panel .pick-address{grid-column:1/-1;display:inline-flex;align-items:center;gap:4px;font-size:11px;color:var(--muted);text-decoration:none;margin-top:1px;padding:1px 0;border-bottom:1px solid transparent;width:fit-content;line-height:1.3;}
+  #stays-panel .pick-address:hover{color:var(--rust);border-bottom-color:var(--rust);}
+  #stays-panel .pick-address::before{content:'📍';font-size:10px;}
+  #stays-panel .stay-booked{margin:8px 0 0;padding:7px 12px;background:var(--green-light);border-left:2px solid var(--green);font-size:11.5px;color:#2f4429;line-height:1.5;}
+  #stays-panel .stay-booked .stay-booked-label{font-weight:600;color:var(--green);text-transform:uppercase;letter-spacing:0.06em;font-size:10px;margin-right:8px;}
+  /* No amounts follow the label any more, so drop its trailing gap when it stands alone. */
+  #stays-panel .stay-booked .stay-booked-label:last-child{margin-right:0;}
+  #stays-panel .stay-booked .sb-sep{color:rgba(82,104,74,0.5);margin:0 4px;}
+  #stays-panel .stay-note{margin-top:8px;padding:7px 10px;background:var(--amber-light);border-left:2px solid var(--gold);font-size:11.5px;color:#5a4000;line-height:1.5;}
+
+  /* ---- Food tab ---- */
+  /* Flat like the Itinerary tab: page background, no card border, full-width content. */
+  /* scroll-margin-top lands food-icon jumps under the sticky tabs bar + section label, so the city
+     header (sticky at top:84px) sits at the top and the first entries aren't cut off. */
+  #food-panel .food-city{background:transparent;padding:0 0 18px;font-size:12.5px;scroll-margin-top:84px;}
+  /* City header — congruent with the Itinerary header (big serif name + uppercase country),
+     pinned at the top while scrolling that city's picks. */
+  #food-panel .food-city-head{position:sticky;top:84px;z-index:40;background:var(--paper);padding:8px 0 4px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+  #food-panel .food-city-name{font-family:Georgia,serif;font-size:26px;font-weight:700;line-height:1;}
+  #food-panel .food-city-country{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+  #food-panel .food-city-dates{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  #food-panel .food-city-nights{background:var(--cream);padding:2px 8px;border-radius:2px;font-weight:500;font-size:11px;color:var(--ink);}
+  /* Food-culture intro — a short orientation paragraph before the picks. */
+  #food-panel .food-intro{font-size:12.5px;color:var(--ink);line-height:1.6;margin-bottom:14px;}
+  #food-panel .food-intro p{margin:0 0 8px;}
+  #food-panel .food-intro p:last-child{margin-bottom:0;}
+  #food-panel .food-intro strong{font-weight:600;}
+  /* Picks grouped by region-localized venue type (Bouchon, Trattoria, Biergarten…). */
+  #food-panel .fgroup{margin-top:7px;}
+  #food-panel .fgroup:first-of-type{margin-top:3px;}
+  #food-panel .fgroup-label{font-size:10px;font-weight:600;letter-spacing:0.11em;text-transform:uppercase;color:var(--muted);padding-bottom:2px;border-bottom:1px solid var(--rule);margin-bottom:3px;}
+  #food-panel .fgroup-label.cat-eat{color:#8e3d1f;}
+  #food-panel .fgroup-label.cat-casual{color:#52684a;}
+  #food-panel .fgroup-label.cat-beer{color:#9a6a14;}
+  #food-panel .fgroup-label.cat-cocktail{color:#544370;}
+  #food-panel .fgroup-label.cat-wine{color:#7a3047;}
+  #food-panel .fgroup-label.cat-coffee{color:#544f4a;}
+  #food-panel .fgroup-label.cat-sweet{color:#8a6f1f;}
+  #food-panel .fitem{padding:2px 0;}
+  #food-panel .fitem-top{display:flex;align-items:baseline;gap:8px;}
+  #food-panel .fitem-name{font-size:13.5px;line-height:1.25;flex:1;min-width:0;}
+  #food-panel .fitem-name strong{font-weight:500;}
+  #food-panel .fitem-venue{font-size:11px;font-weight:400;color:var(--muted);font-style:italic;}
+  #food-panel .meal-name-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  #food-panel .meal-name-link:hover{color:var(--rust);border-bottom-color:var(--rust);}
+  #food-panel .fitem-pin{text-decoration:none;font-size:10px;margin-left:5px;opacity:0.55;}
+  #food-panel .fitem-pin:hover{opacity:1;}
+  #food-panel .fitem-meta{display:flex;align-items:center;gap:7px;white-space:nowrap;flex-shrink:0;}
+  #food-panel .fitem-price{font-family:'DM Sans',sans-serif;font-weight:500;font-size:11.5px;color:var(--ink);}
+  #food-panel .fitem-order{font-size:11px;color:#6f5d3a;line-height:1.3;}
+  #food-panel .fitem-order::before{content:'▸ ';color:var(--gold);font-size:9px;}
+  #food-panel .fitem-desc{font-size:10.5px;color:var(--muted);line-height:1.35;margin-top:1px;}
+  #food-panel .meal-flag{display:inline-block;font-size:8.5px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;padding:1px 6px;border-radius:2px;vertical-align:middle;white-space:nowrap;}
+  #food-panel .flag-book{background:var(--rust-light);color:#8e3d1f;}
+  #food-panel .flag-walkin{background:rgba(122,140,110,0.20);color:#52684a;}
+  #food-panel .flag-booked{background:rgba(122,140,110,0.20);color:var(--green);}
+  #food-panel .food-note{margin-top:7px;padding:5px 9px;background:var(--amber-light);border-left:2px solid var(--gold);font-size:11px;color:#5a4000;line-height:1.5;}
+
+  /* Restaurant Booking Guide — pinned at the bottom of the Food tab. */
+  #food-panel .food-booking-guide{margin-top:22px;padding:18px 22px 20px;border:1px solid var(--rule);background:var(--cream);}
+  #food-panel .fbg-title{font-family:Georgia,serif;font-size:20px;font-weight:700;line-height:1.1;}
+  #food-panel .fbg-intro{font-size:12px;color:var(--muted);line-height:1.45;margin-top:5px;max-width:62ch;}
+  #food-panel .fbg-tier{margin-top:15px;}
+  #food-panel .fbg-when{font-size:10px;font-weight:600;letter-spacing:0.11em;text-transform:uppercase;color:var(--rust);padding-bottom:3px;border-bottom:1px solid var(--rule);margin-bottom:6px;}
+  #food-panel .fbg-item{padding:3px 0;}
+  #food-panel .fbg-item-head{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;}
+  #food-panel .fbg-name{font-size:13px;font-weight:500;line-height:1.25;}
+  #food-panel .fbg-city{font-size:9.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:var(--paper);padding:1px 6px;border-radius:2px;}
+  #food-panel .fbg-action{font-size:11px;color:#6f5d3a;line-height:1.4;margin-top:1px;}
+  #food-panel .fbg-footer{margin-top:16px;padding-top:9px;border-top:1px solid var(--rule);font-size:11px;font-weight:500;color:var(--green);}
+
+  /* Simplified card (aggressive) */
+  #stays-panel .stay{padding:0 0 8px;}
+  #stays-panel .stay-head{margin-bottom:0;gap:14px;padding:8px 0 4px;}
+  #stays-panel .stay-nights{font-size:11px;}
+  #stays-panel .stay-dates{font-size:12px;}
+  #stays-panel .pick{grid-template-columns:1fr auto;padding:0px 0;border-top:none!important;font-size:13.5px;}
+  #stays-panel .pick + .pick{padding-top:3px;}
+  #stays-panel .pick-name strong{font-weight:500;}
+  #stays-panel .pick-price{font-family:'DM Sans',sans-serif!important;font-weight:500!important;font-size:12px!important;}
+  #stays-panel .pick-price span{display:none!important;}
+  #stays-panel .pick-price:not(:empty)::after{content:' /night';color:var(--muted);font-weight:400;font-size:10px;}
+  #stays-panel .check-label{display:none!important;}
+
+  /* Tighter Trains rows — drop noisy sub-labels and BOOKED text */
+  #booking-panel .check-label{display:none!important;}
+  #booking-panel .leg-fee-sub{display:none!important;}
+  #booking-panel .leg-when-via{display:none!important;}
+  #booking-panel .leg{padding:0px 0;grid-template-columns:minmax(0,1fr) auto!important;overflow:hidden;}
+  #booking-panel .leg > *{min-width:0;}
+  #booking-panel .leg-fee{font-size:13px;}
+  #booking-panel .leg-when{font-size:11px;}
+  #booking-panel .leg-urgency{display:flex;align-items:center;justify-content:flex-end;gap:8px;}
+  #booking-panel .leg-urgency .check{margin:0;}
+  #stays-panel .stay-note{margin-top:4px;padding:4px 9px;font-size:11px;}
+
+  @media(max-width:480px){
+    /* Name + price share the top row; address spans full width beneath. */
+    #stays-panel .pick{grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;}
+    #stays-panel .pick-price{justify-self:end;text-align:right;}
+    #stays-panel .pick-name span{display:none!important;}
+  }
+
+
+  @media(max-width:800px){
+    :where(#booking-panel,#stays-panel,#food-panel) .leg{grid-template-columns:1fr auto;gap:10px;}
+    :where(#booking-panel,#stays-panel,#food-panel) .leg-fee{display:none;}
+    :where(#booking-panel,#stays-panel,#food-panel) .leg-note{padding-left:14px;}
+    :where(#booking-panel,#stays-panel,#food-panel) .reminders ul{columns:1;}
+    :where(#booking-panel,#stays-panel,#food-panel) .timeline-row{grid-template-columns:90px 1fr;}
+  }
+

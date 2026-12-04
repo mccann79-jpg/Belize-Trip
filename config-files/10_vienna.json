@@ -1,0 +1,307 @@
+{
+  "_city": "VIENNA",
+  "photos": [
+    "vienna_photo1.webp",
+    "vienna_photo2.webp",
+    "vienna_photo3.webp",
+    "vienna_photo4.webp",
+    "vienna_photo5.webp",
+    "vienna_photo6.webp",
+    "vienna_photo7.webp",
+    "vienna_photo8.webp"
+  ],
+  "transportApps": {
+    "local": "Wiener Linien discontinued 48h/72h passes as of Jan 1, 2026 — it's now singles (buy them in the WienMobil app), a 24h pass, or a 7-day (not worth it for 3 nights). Most of the list here (Hofburg, Belvedere, Café Landtmann, Loos Bar) is walkable within the Ring — singles in the app cover you; a 24h pass only pays off on a day you stack several rides. Uber or Taxi (all Ubers are taxis). City bikes on Nextbike app.",
+    "rail": "ÖBB for trains."
+  },
+  "souvenirs": [
+    "Original Sacher-Torte (wooden box)",
+    "Mühlbauer felt hat"
+  ],
+  "guides": [
+    {
+      "label": "NYT Guide ↗",
+      "url": "https://www.nytimes.com/interactive/2023/12/07/travel/things-to-do-vienna-austria.html"
+    }
+  ],
+  "act": 2,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "Vienna",
+  "country": "at",
+  "start": "2026-09-07",
+  "nights": 3,
+  "lat": 48.2082,
+  "lng": 16.3738,
+  "arrival": "🚆 →Vienna",
+  "weather": {
+    "tempRange": "53–70°F",
+    "type": "Mostly sunny",
+    "sunrise": "6:22am",
+    "sunset": "7:23pm"
+  },
+  "language": {
+    "native": "German",
+    "nativePct": 68,
+    "englishPct": 50
+  },
+  "description": "Vienna began as the Roman frontier fort of Vindobona on the Danube, but its real story is imperial: for some 640 years it was the Habsburg capital — seat of the Holy Roman Empire and then the Austro-Hungarian Empire, ruled from the Hofburg in winter and Schönbrunn in summer, imperial grandeur on a scale nothing else in Central Europe touches. It twice held off Ottoman sieges; the failed siege of 1683 marked the furthest the Ottomans ever reached into Europe and the turning point that began their long retreat. The grand Ringstrasse was laid out in the 1860s on the leveled medieval walls, lined with the palatial Belvedere, the Kunsthistorisches Museum, and the great civic buildings of the empire's last flowering. Around 1900 fin-de-siècle Vienna — Klimt, Freud, Mahler, Wittgenstein — became one of the great crucibles of modern thought, and even its coffeehouse culture is now UNESCO-listed.",
+  "highlights": [
+    "Schönbrunn Palace",
+    "Kunsthistorisches Museum",
+    "Belvedere",
+    "Hofburg — Treasury & Imperial Apartments",
+    "Ringstrasse",
+    "Viennese coffeehouses"
+  ],
+  "specialHighlights": [
+    "Opera House"
+  ],
+  "leg": {
+    "mode": "🚆",
+    "route": "Salzburg → Vienna",
+    "detail": "ÖBB railjet RJ 63, direct",
+    "duration": "~2h20",
+    "fee": "$0",
+    "feeSub": "Eurail",
+    "when": "11:07–13:30",
+    "urgency": "later",
+    "note": "Direct ÖBB railjet RJ 63 out of Salzburg Hbf into Wien Hbf, via Linz and St. Pölten — Eurail valid, no reservation needed on a domestic railjet.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "Spittelberg, 7th District",
+    "bookedTotal": "630",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Miiro Spittelberg",
+        "desc": "",
+        "price": "",
+        "address": "Kirchberggasse 6, 1070, Vienna, Austria, Vienna, Austria, 1070",
+        "links": [
+          {
+            "url": "https://www.miirohotels.com/spittelberg"
+          }
+        ]
+      }
+    ],
+    "note": "<strong>Laundry — Putzerei Gottschalk</strong><br>Ungargasse 28, 1030 Wien · +43 1 712 42 07 · laundry-vienna.at<br>~20 min by tram (line 71) or U3 + walk. Full-service drop-off laundry — wash, dry, and fold, priced by weight; shirts cleaned and ironed too. Same-day turnaround within 3–6 hours if dropped early. Hours: Mon–Fri 9am–6pm, Sat closed. Confirmed by multiple travelers as the go-to for visitors avoiding hotel pricing. Cash and card accepted."
+  },
+  "plan": [
+    {
+      "date": "2026-09-07",
+      "activities": [
+        {
+          "name": "Arrive Vienna · RJ 63 from Salzburg",
+          "time": "11:07",
+          "endTime": "13:30",
+          "cost": "0",
+          "desc": "Railjet RJ 63 from Salzburg into Wien Hbf ~13:30 — U-Bahn or a short walk into the 1st district, drop bags and ease into the city, no museum before the Treasury."
+        },
+        {
+          "name": "Imperial Treasury-Schatzkammer (booked)",
+          "time": "15:00",
+          "endTime": "16:00",
+          "cost": "14",
+          "desc": "Holds the actual Crown of the Holy Roman Empire, the Habsburg crown jewels, and the regalia of the Order of the Golden Fleece. (booked time entry) Enter through the Schweizertor into the Schweizerhof courtyard, a 10-minute walk from the Wien Hbf side of the Ring or straight from your Spittelberg drop-off."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "activities": [
+        {
+          "name": "Espresso in the MuseumsQuartier",
+          "time": "09:15",
+          "endTime": "09:55",
+          "cost": "4",
+          "desc": "Went — a coffee in the MuseumsQuartier courtyards, five minutes downhill from Spittelberg, before crossing the Ring to the museum."
+        },
+        {
+          "name": "Kunsthistorisches Museum",
+          "time": "10:00",
+          "endTime": "13:30",
+          "cost": "25",
+          "desc": "Went — booked time entry, used in full. One of the greatest museums in Europe, built for the Habsburg collection. The Bruegel room is the largest in the world (the Hunters in the Snow); also Vermeer, Velázquez, Caravaggio, Rubens."
+        },
+        {
+          "name": "Ringstrasse by bike",
+          "time": "13:30",
+          "endTime": "14:15",
+          "cost": "2",
+          "desc": "Went — part of the Ring on a Nextbike, on the separated cycle track that runs the whole circuit. Not the full loop."
+        },
+        {
+          "name": "Naschmarkt — döner wrap",
+          "time": "14:15",
+          "endTime": "15:00",
+          "cost": "8",
+          "desc": "Went — walked the length of the Naschmarkt and ate a döner wrap from one of the stalls. Otto Wagner's Linke Wienzeile houses at no. 38–40 sit at the far end; unclear whether those got looked at."
+        },
+        {
+          "name": "Laundry + haircut",
+          "time": "15:00",
+          "endTime": "17:00",
+          "cost": "45",
+          "desc": "Went — drop-off laundry and a haircut. Admin day, and it clears the rest of the trip."
+        },
+        {
+          "name": "Lagerwiese Romaplatz — sunbathing",
+          "time": "17:30",
+          "endTime": "18:30",
+          "cost": "0",
+          "desc": "Went — an hour on the grass at the Lagerwiese Romaplatz, the free bathing meadow on the Alte Donau in the 21st district. Trees, water access, toilets, a snack stand. U6 or U1 plus bus 20A/20B."
+        },
+        {
+          "name": "(TBD) Dinner",
+          "time": "18:45",
+          "endTime": "20:15",
+          "cost": "25",
+          "desc": "Not decided. Walk-in options near the jazz: Zum Schwarzen Kameel on Bognergasse for Brötchen and a Grüner Veltliner at the counter, or a Beisl in the 1st district. Porgy & Bess is on Riemergasse, doors 19:00."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "activities": [
+        {
+          "name": "(TBD) Belvedere (Upper palace + gardens, Klimt)",
+          "time": "09:00",
+          "endTime": "11:30",
+          "cost": "17",
+          "desc": "Book the 09:00 slot. The Upper Belvedere — Prince Eugene's baroque summer palace — holds the world's largest Klimt collection, including The Kiss, plus Schiele and Vienna 1900. Walk down through the tiered formal gardens to the Lower palace."
+        },
+        {
+          "name": "Out to Neustift am Walde",
+          "time": "17:45",
+          "endTime": "18:30",
+          "cost": "3",
+          "desc": "U3 from Neubaugasse to Westbahnhof, U6 north to Nussdorfer Straße, then bus 35A to Neustift am Walde — about 40 minutes door to door. The Heuriger is a few minutes' walk from the stop."
+        },
+        {
+          "name": "Heuriger dinner — Weinhof Zimmermann",
+          "time": "18:30",
+          "endTime": "22:00",
+          "cost": "35",
+          "desc": "Mitterwurzergasse 20, 1190 Wien · +43 1 440 12 07 · weinhof-zimmermann.at. Open Wed 15:00–24:00. Family estate Heuriger on the edge of the Vienna Woods, terraced up the hillside with the vineyards and the city below — the reason to be there for sunset, which is 19:23. Estate wine by the Viertel or the Achtel (ask for the Gemischter Satz), and the buffet is the ordering system: queue at the counter, point at what you want, pay by weight. Walk-in; the terrace fills on a warm evening, so earlier is better for a view seat."
+        },
+        {
+          "name": "Back into town",
+          "time": "22:00",
+          "endTime": "22:45",
+          "cost": "3",
+          "desc": "35A back down to Nussdorfer Straße and the U6 — the 35A runs until roughly midnight, and there are night buses after. Check the last departure on the WienMobil app before the second Viertel."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "activities": [
+        {
+          "name": "Depart Vienna → Prague · train",
+          "time": "11:10",
+          "endTime": "15:23",
+          "cost": "0",
+          "desc": "RJ 252 from Wien Hbf 11:10, arrives Praha hl.n. 15:23 (~4h). Reserved seat R2026541766, booked ~60 days out. Dining car aboard, or grab provisions at the station."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Vienna's defining institution is the <strong>Kaffeehaus</strong> — a UNESCO-recognised tradition where a single coffee buys you a marble table, the newspapers, and the right to linger for hours. Order a <strong>Melange</strong> with a slice of <strong>Sachertorte</strong> or warm <strong>Apfelstrudel</strong>; the waiter (Herr Ober) is unhurried by design.</p><p>The savoury canon is imperial and rich: <strong>Wiener Schnitzel</strong> (true veal, pounded thin and golden), <strong>Tafelspitz</strong> (boiled beef with horseradish, the Emperor's favourite), and goulash. For something livelier, head to a <strong>Heuriger</strong> — a wine tavern on the city's edge pouring the new vintage with cold cuts — or a cosy <strong>Beisl</strong> (neighbourhood bistro). No dinners are booked in Vienna; all three evenings are walk-in. Sep 9 is the Heuriger — Weinhof Zimmermann in Neustift am Walde, out for sunset. Service is usually included; round up to thank the waiter.</p>",
+    "picks": [
+      {
+        "type": "Coffee",
+        "name": "Café Central",
+        "venue": "Kaffeehaus",
+        "order": "A Melange + Apfelstrudel",
+        "desc": "Grand 19th-c. coffeehouse · vaulted arches · once frequented by Freud and Trotsky · Melange and Apfelstrudel · touristy but genuinely magnificent",
+        "price": "$$",
+        "address": "Herrengasse 14, 1010 Wien, Austria",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Naschmarkt",
+        "venue": "Markt",
+        "reserve": "walkin",
+        "order": "Graze the stalls — Balkan, Levantine, Viennese",
+        "desc": "Vienna's great open-air market · Middle Eastern, Balkan, and Viennese stalls · walk through and graze · Saturday flea market alongside",
+        "price": "$$",
+        "address": "Naschmarkt, 1060 Wien, Austria",
+        "links": []
+      },
+      {
+        "type": "Snack",
+        "name": "Würstelstand",
+        "venue": "Würstelstand",
+        "reserve": "walkin",
+        "order": "A Käsekrainer, standing at the counter",
+        "desc": "Vienna's iconic street food institution · try the Käsekrainer (cheese-stuffed sausage) · open late · locals eat standing up",
+        "price": "$",
+        "address": "Various locations citywide",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Zum Schwarzen Kameel",
+        "venue": "Beisl",
+        "order": "Open-face Brötchen + a Grüner Veltliner",
+        "desc": "Historic deli-wine bar · open-face sandwiches (Brötchen) · excellent Austrian wines by the glass · standing room at the counter",
+        "price": "$$",
+        "address": "Bognergasse 5, 1010 Wien, Austria",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "Demel",
+        "venue": "Konditorei",
+        "reserve": "walkin",
+        "order": "The Anna Torte + a hot chocolate",
+        "desc": "Former imperial court confectioner on the Kohlmarkt · glass-walled patisserie kitchen · the other great Sachertorte contender",
+        "price": "$$$",
+        "address": "Kohlmarkt 14, 1010 Wien, Austria",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "Weinhof Zimmermann",
+        "venue": "Heuriger",
+        "reserve": "walkin",
+        "order": "Gemischter Satz by the Viertel + the buffet, on the terrace",
+        "desc": "Sep 9, for sunset · family estate Heuriger in Neustift am Walde on the edge of the Vienna Woods · terraces above the vineyards with the city below · buffet by weight, estate wine by the glass · Tue–Sat 15:00–24:00, Sun 13:00–22:00, closed Mon · 35A from U6 Nussdorfer Straße",
+        "price": "$$",
+        "address": "Mitterwurzergasse 20, 1190 Wien, Austria",
+        "links": [
+          {
+            "url": "https://www.weinhof-zimmermann.at/en/"
+          }
+        ]
+      },
+      {
+        "type": "Cocktails",
+        "name": "Loos American Bar",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "A Martini, slowly",
+        "desc": "Adolf Loos's 1908 jewel box of marble, mahogany and mirrors — Vienna's smallest bar, architecture and a flawless drink in one; daily ~12:00–04:00 (to 05:00 Thu–Sat); tiny, so go off-peak.",
+        "price": "$$$",
+        "address": "Kärntner Durchgang 10, 1010 Wien, Austria",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Café Sperl",
+        "venue": "Kaffeehaus",
+        "reserve": "walkin",
+        "order": "Melange + a slice, over a newspaper",
+        "desc": "An 1880 Ringstrassen-era coffee house with parquet, Thonet chairs and billiard tables, a short walk from Spittelberg and far less touristed than Central.",
+        "price": "$$",
+        "address": "Gumpendorfer Straße 11, 1060 Wien (Mariahilf), Austria",
+        "links": []
+      }
+    ],
+    "note": "Vienna's coffeehouse culture is a UNESCO intangible heritage — you're expected to linger. Order a <strong>Melange</strong> (espresso with steamed milk) not a cappuccino. The Würstelstand is a serious late-night institution; don't skip it."
+  }
+}

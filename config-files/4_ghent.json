@@ -1,0 +1,191 @@
+{
+  "_city": "GHENT",
+  "photos": [
+    "ghent_photo1.webp",
+    "ghent_photo2.webp",
+    "ghent_photo3.webp",
+    "ghent_photo4.webp",
+    "ghent_photo5.webp"
+  ],
+  "transportApps": {
+    "local": "Gent-Sint-Pieters is not walkable to the centre with bags — tram 1 from the station forecourt, ~10 min to Korenmarkt. Contactless card tap on board, or the De Lijn app.",
+    "rail": "NMBS/SNCB app for Belgian trains."
+  },
+  "souvenirs": [
+    "Tierenteyn mustard",
+    "Cuberdons (neuzekes)"
+  ],
+  "act": 1,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "Ghent",
+  "country": "be",
+  "start": "2026-09-02",
+  "nights": 0,
+  "_fillDatesNote": "Sep 2 is the only day of the trip with no overnight stop — Ghent and Köln are both 0-night, and the night itself is on the train. Without this the calendar cell renders unfilled; Ghent claims it, so the day takes the Belgium colour.",
+  "fillDates": [
+    "2026-09-02"
+  ],
+  "lat": 51.0543,
+  "lng": 3.7174,
+  "arrival": "🚆 →Ghent",
+  "weather": {
+    "tempRange": "55–71°F",
+    "type": "Mild, chance of showers",
+    "sunrise": "6:59am",
+    "sunset": "8:23pm"
+  },
+  "language": {
+    "native": "Dutch",
+    "nativePct": 75,
+    "englishPct": 62,
+    "third": "French",
+    "thirdPct": 57
+  },
+  "description": "Ghent has Bruges' medieval density with a fraction of its tourist volume — it stayed a working university and port city instead of becoming a museum piece. It also has the one thing Bruges doesn't: the Ghent Altarpiece, Jan and Hubert van Eyck's Adoration of the Mystic Lamb, finished 1432, now restored and shown behind glass in Saint Bavo's Cathedral.",
+  "highlights": [
+    "Saint Bavo's Cathedral — the Ghent Altarpiece",
+    "Graslei / Korenlei waterfront",
+    "The city by bike"
+  ],
+  "specialHighlights": [
+    "Van Eyck's Adoration of the Mystic Lamb"
+  ],
+  "leg": {
+    "mode": "🚆",
+    "route": "Bruges → Ghent",
+    "detail": "IC direct, Brugge → Gent-Sint-Pieters",
+    "duration": "~25 min",
+    "fee": "$0",
+    "feeSub": "Eurail",
+    "when": "09:35–10:00",
+    "urgency": "later",
+    "note": "Direct IC every 20 minutes, Eurail valid, no reservation — confirm the exact departure on the NMBS app. Brugge station is 25–30 minutes on foot from Hotel Ter Brughe, or ~10 minutes on the De Lijn bus from the Markt — leave the hotel by ~09:00 with bags. Lockers at Gent-Sint-Pieters on arrival: leave everything there, the centre was a rental bike from the forecourt (~10 min) rather than tram 1, and you're back through the station at 13:10 for Brussels.",
+    "booked": ""
+  },
+  "hotel": null,
+  "plan": [
+    {
+      "date": "2026-09-02",
+      "activities": [
+        {
+          "name": "Arrive Ghent · train from Bruges",
+          "time": "09:35",
+          "endTime": "10:00",
+          "cost": "0",
+          "desc": "Confirm the exact departure on the NMBS app; they run every 20 minutes and take ~25. Bags into the Gent-Sint-Pieters lockers immediately on arrival, then tram 1 from the station forecourt."
+        },
+        {
+          "name": "Bike into town",
+          "time": "10:00",
+          "endTime": "10:20",
+          "cost": "5",
+          "desc": "Went — a rental bike from the station forecourt rather than tram 1, ~10 minutes into the centre and the run of the day afterwards. Bags into the Gent-Sint-Pieters lockers first; the cathedral is two minutes from where you leave the bike."
+        },
+        {
+          "name": "Saint Bavo's Cathedral — Ghent Altarpiece",
+          "time": "10:30",
+          "endTime": "11:30",
+          "cost": "14",
+          "desc": "Van Eyck's Adoration of the Mystic Lamb, restored and shown behind glass in its own climate-controlled room off the nave. Slot booked for 10:30. Sint-Baafsplein."
+        },
+        {
+          "name": "Brunch at Nesto",
+          "time": "11:30",
+          "endTime": "12:10",
+          "cost": "20",
+          "desc": "Went — brunch at Nesto (Zwartezustersstraat 32), a small breakfast-and-brunch room off Sint-Jacobs, five minutes from the cathedral, instead of a Patershol lunch at 12:15."
+        },
+        {
+          "name": "Explore Ghent by bike",
+          "time": "12:10",
+          "endTime": "12:50",
+          "cost": "0",
+          "desc": "Went — the rest of the stop on the bike rather than the Graslei–Patershol walk: the guild-house frontage along both banks of the Leie, the Grasbrug, and the old tanners' quarter behind Gravensteen, covered at a ride's pace."
+        },
+        {
+          "name": "Ride back + collect bags",
+          "time": "12:50",
+          "endTime": "13:10",
+          "cost": "0",
+          "desc": "Went — bike back to Gent-Sint-Pieters, returned, and the lockers emptied. On the platform by 13:15 — the afternoon runs on a 32-minute change at Bruxelles-Midi and the Köln ICE is booked."
+        },
+        {
+          "name": "Train to Bruxelles-Midi",
+          "time": "13:25",
+          "endTime": "13:53",
+          "cost": "17",
+          "desc": "SNCB IC from Gent-Sint-Pieters (not Dampoort), direct, 28 minutes, no changes. Bruxelles-Midi and Brussel-Zuid are the same station — \"Midi\" is French for <em>south</em>, not middle — and it is the first Brussels stop coming from Ghent, so there's no risk of riding past it. Eurail-valid with no reservation if you'd rather spend the pass day than buy the ticket."
+        },
+        {
+          "name": "Change at Bruxelles-Midi",
+          "time": "13:53",
+          "endTime": "14:25",
+          "cost": "0",
+          "desc": "32 minutes, same station, no transfer between buildings. Check the Köln ICE's platform on the board rather than assuming — international departures move around at Midi. If the Ghent train runs late and you watch the ICE leave, it calls at Bruxelles-Nord about six minutes later and your Ghent train continues Zuid → Centraal → Noord in around ten, so staying aboard to Noord is the recovery."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Ghent's own dish is <strong>waterzooi</strong> — chicken or fish in a cream-and-vegetable broth — alongside the same Flemish repertoire as Bruges: <strong>stoofvlees</strong> braised in dark beer, mussels, grey shrimp croquettes. The city is also unusually strong on vegetarian food for Belgium; Thursday is officially meat-free here.</p><p>Two things are specifically Ghent: <strong>Tierenteyn</strong> mustard, ground and sold from the same Groentenmarkt shop since 1790, and <strong>cuberdons</strong> (locally <em>neuzekes</em>, 'little noses') — purple cone-shaped sweets, hard-shelled with a syrup centre, sold from carts on the market squares.</p>",
+    "picks": [
+      {
+        "type": "Brunch",
+        "name": "Nesto",
+        "venue": "Brunch bar",
+        "reserve": "walkin",
+        "order": "Brunch plate + coffee",
+        "desc": "Small breakfast, brunch and lunch room off Sint-Jacobs, five minutes from Saint Bavo's · went Sep 2 after the Altarpiece, in place of a Patershol lunch · walk-in",
+        "price": "$$",
+        "address": "Zwartezustersstraat 32, 9000 Gent, Belgium",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Groot Vleeshuis",
+        "venue": "Markthalle",
+        "reserve": "walkin",
+        "order": "Waterzooi, or a plate of East Flanders cheese and ham",
+        "desc": "The 15th-century Great Butchers' Hall on the Leie, now a tasting house for East Flanders producers · hams hanging from the timber roof · walk-in, and right on the route between the cathedral and Gravensteen",
+        "price": "$$",
+        "address": "Groentenmarkt 7, 9000 Gent, Belgium",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Het Waterhuis aan de Bierkant",
+        "venue": "Biercafé",
+        "reserve": "walkin",
+        "order": "A Gruut, brewed in the city",
+        "desc": "Canal-side beer café on the Groentenmarkt with a terrace over the Leie · long Belgian list including their own house beers",
+        "price": "$$",
+        "address": "Groentenmarkt 9, 9000 Gent, Belgium",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Dulle Griet",
+        "venue": "Biercafé",
+        "reserve": "walkin",
+        "order": "The Max — 1.2L in the tall glass",
+        "desc": "Vrijdagmarkt institution, ~500 beers · order the Max and you hand over a shoe as deposit for the glass, which comes down from the ceiling on a pulley · touristy and worth it once",
+        "price": "$$",
+        "address": "Vrijdagmarkt 50, 9000 Gent, Belgium",
+        "links": []
+      },
+      {
+        "type": "Shop",
+        "name": "Tierenteyn-Verlent",
+        "venue": "Mosterdwinkel",
+        "reserve": "walkin",
+        "order": "A stoneware pot of mustard, ladled from the barrel",
+        "desc": "Mustard shop on the Groentenmarkt since 1790 · still ground on site and scooped from a wooden cask into your pot · the one thing to carry out of Ghent",
+        "price": "$",
+        "address": "Groentenmarkt 3, 9000 Gent, Belgium",
+        "links": []
+      }
+    ],
+    "note": "A day stop with bags in a locker, done on a rental bike rather than the tram. It came out as one meal — brunch at Nesto after the Altarpiece — and the Graslei and Patershol seen from the saddle; Groot Vleeshuis and the beer cafés went unused. Dinner was Kölsch in Köln that evening."
+  }
+}

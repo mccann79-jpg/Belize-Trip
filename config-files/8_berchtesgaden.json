@@ -1,0 +1,226 @@
+{
+  "_city": "BERCHTESGADEN",
+  "photos": [],
+  "transportApps": {
+    "local": "Ask for the free Berchtesgadener Land Gästekarte (Guest Card) at hotel check-in — covers nearly all RVO bus lines, including bus 838 to Obersalzberg/Documentation Center, for the length of your stay, no day ticket needed. Exception: the Kehlsteinbus shuttle up to Eagle's Nest itself is separate, bundled into the Kehlsteinhaus admission. No contactless tap on RVO buses — pay the driver directly if something isn't covered.",
+    "rail": "BRB 'Tickets & Infos' app for onward trains; the Guest Card also covers the regional train as far as Salzburg."
+  },
+  "souvenirs": [
+    "Berchtesgadener salt",
+    "Carved-wood Schnitzkunst"
+  ],
+  "act": 2,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "Berchtesgaden",
+  "country": "de",
+  "start": "2026-09-05",
+  "nights": 1,
+  "sideTrip": "Salzburg",
+  "lat": 47.6306,
+  "lng": 13.0038,
+  "arrival": "🚌 →Berchtesgaden",
+  "weather": {
+    "tempRange": "46–66°F",
+    "type": "Alpine sun with showers",
+    "sunrise": "6:37am",
+    "sunset": "7:35pm"
+  },
+  "language": {
+    "native": "German",
+    "nativePct": 95,
+    "englishPct": 38
+  },
+  "description": "Berchtesgaden sits in a deep Alpine basin ringed by the Watzmann and Hochkalter massifs, a former prince-provostship whose wealth, like Salzburg's, came from salt — its mine has been worked since 1517. In the 20th century the mountain shelf above the town, the Obersalzberg, became the Third Reich's second seat of government: Hitler's Berghof and a compound of Nazi leaders' homes and bunkers, of which the Kehlsteinhaus — the 'Eagle's Nest', a diplomatic reception house perched on a ridge at 1,834m and reached by a 1938 mountain road and a brass elevator bored through the rock — still stands intact. The Dokumentation Obersalzberg museum now sits over the original bunker system. Beyond the history, the valley holds the emerald Königssee and some of the finest scenery in the Bavarian Alps.",
+  "highlights": [
+    "Eagle's Nest (Kehlsteinhaus)",
+    "Dokumentation Obersalzberg",
+    "Königssee & St. Bartholomä",
+    "Watzmann massif",
+    "Berchtesgaden salt mine",
+    "Schlossplatz & old town"
+  ],
+  "specialHighlights": [
+    "Eagle's Nest — self-guided (Kehlstein bus + elevator)"
+  ],
+  "consider": {
+    "label": "Underground · pairs in-valley",
+    "title": "Berchtesgaden salt mine",
+    "verdict": "maybe",
+    "verdictText": "Good rainy-day add",
+    "text": "Wooden miners' slides, an underground salt lake crossed by boat, and a mine train into the source of the region's old wealth. In the same valley as Königssee and the Eagle's Nest, so it pairs naturally with either on a single Berchtesgaden day."
+  },
+  "leg": {
+    "mode": "🚌",
+    "route": "Salzburg → Berchtesgaden",
+    "detail": "RVO bus 840 'Watzmann-Express' from Salzburg Hbf (stall J)",
+    "duration": "~49 min",
+    "fee": "€12",
+    "feeSub": "BGL day ticket",
+    "when": "11:30–12:20",
+    "urgency": "later",
+    "note": "<strong>Bus, not rail.</strong> RVO 'Watzmann-Express' (bus 840) from Salzburg Hbf, stall J — confirm the exact Saturday departure at rvo-bus.de the day before; weekend summer service runs roughly hourly from 8:15am, ~49 min to Berchtesgaden.",
+    "booked": ""
+  },
+  "hotel": {
+    "neighborhood": "Town centre",
+    "bookedTotal": "270",
+    "currency": "",
+    "picks": [
+      {
+        "name": "Hotel Edelweiss Berchtesgaden Superior",
+        "desc": "Luxury in the Alps",
+        "price": "",
+        "address": "Maximilianstraße 2, 83471 Berchtesgaden, Germany",
+        "links": []
+      }
+    ],
+    "note": ""
+  },
+  "plan": [
+    {
+      "date": "2026-09-05",
+      "activities": [
+        {
+          "name": "Arrive Berchtesgaden · Bus 840 from Salzburg",
+          "time": "11:30",
+          "endTime": "12:20",
+          "cost": "0",
+          "desc": "Went — RVO Bus 840 from Salzburg Hbf, ~50 min through the Berchtesgadener Land. No reservation; Eurail doesn't cover it, pay the driver."
+        },
+        {
+          "name": "Check in at Hotel Edelweiss.",
+          "time": "12:20",
+          "endTime": "13:00",
+          "cost": "0",
+          "desc": "Went — the bus drops you in the town centre, a few minutes' walk from Maximilianstraße. Rooms aren't ready until 15:00, so bags at reception, and the free Berchtesgadener Land Gästekarte comes with check-in — it covers the RVO buses for the stay, including the 841/842 down to Königssee."
+        },
+        {
+          "name": "Lunch at PANORAMA",
+          "time": "13:00",
+          "endTime": "14:15",
+          "cost": "",
+          "desc": "Went — the Edelweiss's top-floor restaurant and bar, the same roof as the hot tub, looking straight down the valley at the Watzmann."
+        },
+        {
+          "name": "Königssee — Jennerbahn gondola",
+          "time": "14:45",
+          "endTime": "17:45",
+          "cost": "",
+          "desc": "Went — down to Schönau am Königssee on the RVO bus (~10 min, covered by the Gästekarte) and up the Jenner on the gondola from the valley station at Jennerbahnstraße 18. Two sections to about 1,800m, with the lake, the Watzmann massif and the whole basin from the top. This took the slot the gym and the sauna had, so neither happened."
+        },
+        {
+          "name": "Rooftop hot tub + sunset cocktail",
+          "time": "18:45",
+          "endTime": "20:00",
+          "cost": "",
+          "desc": "Went — in the water for the 19:35 sunset with the last light on the Watzmann. Rooftop wet area is textile, so swimsuit on, and the PANORAMA bar is on the same roof. Open daily 07:00–22:00."
+        },
+        {
+          "name": "Dinner: Gasthof Neuhaus",
+          "time": "20:15",
+          "endTime": "21:45",
+          "cost": "",
+          "desc": "Went — Gasthof Neuhaus on the Marktplatz (Marktplatz 1), the traditional inn in the old town, rather than Bankhammer's Bräustüberl. Bavarian cooking and a beer garden on the square; the late kitchen held fine after the sunset soak."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "activities": [
+        {
+          "name": "Check out + bus up to Obersalzberg.",
+          "time": "09:45",
+          "endTime": "10:00",
+          "cost": "8",
+          "desc": "Went — checked out by 09:45, luggage stored free at reception for the day, then up to the Kehlstein bus terminal / Dokumentation Obersalzberg by taxi or bus 838 (~10–15 min), in time for the reserved 10:35 Kehlstein bus."
+        },
+        {
+          "name": "Dokumentation Obersalzberg museum",
+          "time": "10:00",
+          "endTime": "10:30",
+          "cost": "3",
+          "desc": "Went — before the Kehlstein bus rather than after it, in the half-hour the 10:35 departure left. Right at the bus terminal: the self-guided history of the Obersalzberg compound — the Berghof, the Nazi leaders' homes, and the bunkers — built over the original bunker system and expanded in 2023."
+        },
+        {
+          "name": "Eagle's Nest (Kehlsteinhaus)",
+          "time": "10:35",
+          "endTime": "13:07",
+          "cost": "30",
+          "desc": "Went — reserved Kehlstein bus up at 10:35, back down at 13:07. The 1938 diplomatic reception house standing intact, with a ridge terrace at 1,834m over the Berchtesgaden Alps and the Salzburg basin. These buses are the only way up, and a brass elevator bored through the rock runs the last stretch from the top stop to the house."
+        },
+        {
+          "name": "The bunkers, briefly",
+          "time": "13:10",
+          "endTime": "13:25",
+          "cost": "0",
+          "desc": "Went — fifteen minutes in the bunker system under the Dokumentation on the way back down, the tunnelled shelters the compound was honeycombed with. Same ticket as the museum."
+        },
+        {
+          "name": "Lunch: EINKEHR at the Edelweiss",
+          "time": "13:45",
+          "endTime": "14:10",
+          "cost": "20",
+          "desc": "Went — back down to town and pizza at EINKEHR, the Edelweiss's Italian restaurant on the ground floor, where the bags were waiting anyway. Tight against the 14:17 bus, and it held."
+        },
+        {
+          "name": "Depart Berchtesgaden → Salzburg · Bus 840",
+          "time": "14:17",
+          "endTime": "15:10",
+          "cost": "0",
+          "desc": "Went — RVO Bus 840 back to Salzburg Hbf, ~50 min, the early departure rather than the 15:30. Bags collected from the Edelweiss over lunch; the stop is a few minutes' walk from Maximilianstraße."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Berchtesgaden's cooking is straight Bavarian-Alpine: <strong>Schweinsbraten</strong> with dumplings and dark-beer gravy, <strong>Kasspatzn</strong>, Weißwurst with sweet mustard and a pretzel before noon, and local Hofbräuhaus Berchtesgaden beer.</p><p>One overnight, and it ate simply — and mostly at the hotel: a late lunch on the Edelweiss roof after the bus in, a proper tavern dinner in town after the sunset soak, then pizza downstairs at the Edelweiss's EINKEHR before the bus out.</p>",
+    "picks": [
+      {
+        "type": "Lunch",
+        "name": "EINKEHR",
+        "venue": "Hotel Edelweiss",
+        "reserve": "walkin",
+        "order": "Pizza from the stone oven",
+        "desc": "The Edelweiss's Italian restaurant and café on the ground floor, pizza, pasta and steaks · went Sep 6 before the bus back to Salzburg · walk-in",
+        "price": "$$",
+        "address": "Maximilianstraße 2, 83471 Berchtesgaden, Germany",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "PANORAMA rooftop bar",
+        "venue": "Hotel Edelweiss",
+        "reserve": "walkin",
+        "order": "An Alpine gin & tonic or a Hofbräuhaus Berchtesgaden Helles",
+        "desc": "The Edelweiss's top-floor restaurant, bar and terrace, same roof as the hot tub · full-on view of the Watzmann massif · went Sep 5 for a late lunch, then back up for the sunset soak · walk-in",
+        "price": "$$",
+        "address": "Maximilianstraße 2, 83471 Berchtesgaden, Germany",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Bankhammer's Bräustüberl",
+        "venue": "Bräustüberl",
+        "reserve": "walkin",
+        "order": "Bavarian roast + a Hofbräuhaus Berchtesgaden beer",
+        "desc": "The Hofbräuhaus Berchtesgaden's own tavern on Bräuhausstraße · locals' courtyard biergarten with proper Bavarian cooking · was the default for Sep 5, not used — dinner went to Gasthof Neuhaus · walk-in",
+        "price": "$$",
+        "address": "Bräuhausstraße 13, 83471 Berchtesgaden, Germany",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Gasthof Neuhaus",
+        "venue": "Gasthof",
+        "reserve": "walkin",
+        "order": "Bavarian roast + a local beer",
+        "desc": "Traditional inn on the Marktplatz in the old town, beer garden on the square · went Sep 5, the 20:15 kitchen held · walk-in",
+        "price": "$$",
+        "address": "Marktplatz 1, 83471 Berchtesgaden, Germany",
+        "links": []
+      }
+    ],
+    "note": "One overnight, and the evening turned on the 19:35 sunset: lunch at PANORAMA, the Jenner gondola over Königssee, then the rooftop hot tub with the light on the Watzmann and a late dinner at Gasthof Neuhaus on the Marktplatz. The next morning ran the Obersalzberg in one go — museum, Eagle's Nest, bunkers — then pizza at EINKEHR and out on the 14:17 bus."
+  }
+}

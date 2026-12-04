@@ -1,0 +1,573 @@
+{
+  "_city": "PARIS",
+  "photos": [
+    "paris_photo1.webp",
+    "paris_photo2.webp",
+    "paris_photo3.webp",
+    "paris_photo4.webp",
+    "paris_photo5.webp",
+    "paris_photo6.webp",
+    "paris_photo7.webp",
+    "paris_photo8.webp",
+    "paris_photo9.webp",
+    "paris_photo10.webp",
+    "paris_photo11.webp",
+    "paris_photo12.webp"
+  ],
+  "transportApps": {
+    "local": "No bank-card tap at the metro turnstiles — set this up in advance. Easiest path on iPhone: add a Navigo card directly in Apple Wallet (+ → Transit Card → France → Navigo) — this now supports the weekly Navigo Découverte pass natively, no physical card or photo needed. Arrive Sunday on singles/contactless, then buy the weekly pass Monday morning once it's active — it covers you through Friday's departure. Android: use the Île-de-France Mobilités app instead.",
+    "rail": "SNCF Connect for the TGV.",
+    "flag": "prep",
+    "flagText": "Setup required"
+  },
+  "souvenirs": [
+    "Breton striped shirt (marinière)",
+    "Repetto Zizi loafers",
+    "Vintage Watch (Marché aux Puces)"
+  ],
+  "guides": [
+    {
+      "label": "NYT Guide ↗",
+      "url": "https://www.nytimes.com/interactive/2026/travel/paris-france-guide.html"
+    },
+    {
+      "label": "Things to do ↗",
+      "url": "https://www.nytimes.com/interactive/2023/06/22/travel/things-to-do-paris.html"
+    }
+  ],
+  "act": 6,
+  "trainRegion": 2,
+  "staysRegion": 2,
+  "name": "Paris",
+  "country": "fr",
+  "start": "2026-09-20",
+  "nights": 5,
+  "lat": 48.8566,
+  "lng": 2.3522,
+  "arrival": "🚄 Eurostar→Paris",
+  "weather": {
+    "tempRange": "53–68°F",
+    "type": "Partly cloudy, occasional showers",
+    "sunrise": "7:37am",
+    "sunset": "7:49pm"
+  },
+  "language": {
+    "native": "French",
+    "nativePct": 82,
+    "englishPct": 40
+  },
+  "description": "Paris began as a settlement of the Celtic Parisii on an island in the Seine — the Île de la Cité — and was built up by the Romans as Lutetia. By the High Middle Ages it was the largest city in Christendom, home to one of Europe's first universities (the Sorbonne, founded around 1150) and the Gothic Notre-Dame, and it has been the capital of France for over a thousand years. It went on to stage much of modern history — the 1789 Revolution that toppled the monarchy and gave the world 'liberté, égalité, fraternité,' Napoleon's empire (he lies entombed under the dome at Invalides), and Haussmann's sweeping 1850s–60s rebuild that gave the city its grand boulevards. It was a center of the Enlightenment and, around 1900, of the Belle Époque that made it the capital of Western art. The Canal Saint-Martin was cut on Napoleon's orders in the 1820s to bring clean water into the city.",
+  "highlights": [
+    "Sacré-Cœur (early AM)",
+    "Musée d'Orsay",
+    "Sainte-Chapelle",
+    "Rodin Museum",
+    "Napoleon's Tomb",
+    "Le Marais"
+  ],
+  "specialHighlights": [
+    "Versailles by bike",
+    "BnF Richelieu Salle Ovale",
+    "Clos Montmartre vineyard",
+    "Marché aux Puces (Largest Antique Market)"
+  ],
+  "leg": {
+    "mode": "🚄",
+    "route": "St Pancras → Gare du Nord",
+    "detail": "Eurostar",
+    "duration": "2h 16m",
+    "fee": "$37",
+    "feeSub": "pass reservation",
+    "when": "09:31–12:59",
+    "urgency": "now",
+    "note": "",
+    "noteDanger": true,
+    "booked": "Train #: ES 9014, Coach 13, Seat 75. Ticket in apple wallet."
+  },
+  "hotel": {
+    "neighborhood": "North Marais",
+    "bookedTotal": "960",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Hotel Moris",
+        "desc": "Boutique · 10th arr.",
+        "price": "",
+        "address": "13 Rue René Boulanger, 75010 Paris, France",
+        "links": [
+          {
+            "url": "http://www.hotelmoris.com/"
+          }
+        ]
+      }
+    ],
+    "note": "<strong>Laundry — Koala Pressing</strong><br>197 Rue du Faubourg Saint-Martin, 75010 Paris · koalapressing.com<br>~7 min walk from the hotel (straight up Faubourg Saint-Martin toward Gare de l'Est). Full-service pressing and blanchisserie — drop off your clothes, they wash, dry, and fold. No self-service. Standard turnaround 48 hours; 24-hour express option available. Hours: Mon–Sat 8am–8pm, closed Sunday. Priced by item. Part of a Paris chain with 10+ locations, established since 2011. Also has a second 10th-arrondissement location at 100 Rue de Maubeuge (~12 min walk) if the Faubourg Saint-Martin branch is closed."
+  },
+  "plan": [
+    {
+      "date": "2026-09-20",
+      "activities": [
+        {
+          "name": "Arrive Paris · train from London",
+          "time": "09:31",
+          "endTime": "12:59",
+          "cost": "",
+          "desc": "ES 9014 out of St Pancras 09:31, into Gare du Nord 12:59. Walk south toward Hotel Moris (13 Rue René Boulanger, ~12 min) — drop bags for early check-in (room may not be ready, but luggage drop is standard)."
+        },
+        {
+          "name": "Louvre — strategic half-day (booked)",
+          "time": "14:00",
+          "endTime": "18:00",
+          "cost": "125",
+          "desc": "Booked a 14:00 timed entry. Strategic route: Richelieu wing (French sculpture, decorative arts — uncrowded) → Denon wing → Winged Victory on the Daru staircase as the anchor."
+        },
+        {
+          "name": "Canal Saint-Martin walk",
+          "time": "18:00",
+          "endTime": "19:00",
+          "cost": "",
+          "desc": "Metro back toward the hotel, then walk the canal at Rue des Récollets, following the iron footbridges and locks south toward République. Sunday is the canal's best day — Quai de Valmy is pedestrianized. Note Hôtel du Nord (102 Quai de Jemmapes), the 1938 film location."
+        },
+        {
+          "name": "Dinner — L'Archimède",
+          "time": "20:30",
+          "endTime": "22:00",
+          "cost": "",
+          "desc": "Dinner at L'Archimède."
+        },
+        {
+          "name": "Night walk — Le Marais & Canal Saint-Martin",
+          "time": "22:00",
+          "endTime": "23:30",
+          "cost": "",
+          "desc": "From dinner on foot — the Marais starts across the boulevard. Drop south on Rue de Turenne to Place des Vosges: the arcades are lit and the square is near-empty after 22:00, which is the only way it's worth seeing. Back north through the Village Saint-Paul lanes and Rue des Rosiers, then Rue de Bretagne past the shuttered Marché des Enfants Rouges and up Rue du Temple to République. Finish along Quai de Valmy — the locks and iron footbridges under the streetlights, five minutes from the hotel door. Sunday night the canal quays are quiet and the bars on Jemmapes are winding down. ~3 km, all flat."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "activities": [
+        {
+          "name": "Hitoric Paris Walk - Île de la Cité",
+          "time": "08:45",
+          "endTime": "09:00",
+          "cost": "2",
+          "desc": "Metro 4 to Cité (or Saint-Michel) or walk to start of the Rick Steves historic Paris walk."
+        },
+        {
+          "name": "Sainte-Chapelle (booked)",
+          "time": "09:00",
+          "endTime": "09:45",
+          "cost": "",
+          "desc": "Booked the 09:00 slot online — first entry of the day means morning light through the upper chapel's stained glass and the thinnest crowds. 45 min is enough."
+        },
+        {
+          "name": "Conciergerie",
+          "time": "09:45",
+          "endTime": "10:30",
+          "cost": "",
+          "desc": "Right next door, same complex. The Gothic hall and Marie Antoinette's cell — 30-45 min covers it well."
+        },
+        {
+          "name": "Notre-Dame interior (booked)",
+          "time": "10:30",
+          "endTime": "12:00",
+          "cost": "",
+          "desc": "Booked a 10:30 slot. The restored interior — blond stone brighter than it's been in centuries. Then continue the Rick Steves route through the Latin Quarter's medieval streets — Rue de la Huchette, Shakespeare and Company, Saint-Séverin."
+        },
+        {
+          "name": "Lunch — Otto",
+          "time": "12:15",
+          "endTime": "13:30",
+          "cost": "",
+          "desc": "The three-plate lunch special."
+        },
+        {
+          "name": "Luxembourg Park",
+          "time": "13:30",
+          "endTime": "15:00",
+          "cost": "",
+          "desc": "Walked the gardens after lunch."
+        },
+        {
+          "name": "Dinner — Ze Kitchen Galerie (booked)",
+          "time": "20:00",
+          "endTime": "22:30",
+          "cost": "130",
+          "desc": "✓ Booked — table for 1 at 20:00, confirmed after a credit-card hold. Ze Kitchen Galerie (4 Rue des Grands Augustins, 75006), William Ledeuil's one-Michelin-star room just off the Seine by Pont Neuf — French technique run through Southeast Asian herbs, galangal, lemongrass and citrus; the condiment-and-broth plates are the signature. Free cancellation until 19:15 on Sun 20 Sept. Restaurant phone +33 1 44 32 00 32."
+        },
+        {
+          "name": "Seine quays after dinner",
+          "time": "22:30",
+          "endTime": "23:45",
+          "cost": "",
+          "desc": "Ze Kitchen Galerie lets out 100 m from the river. Walk west along Quai des Grands Augustins to Pont Neuf and down the steps to Square du Vert-Galant — the tip of the Île de la Cité at water level, the best free spot in Paris at night. Cross to the right bank and go east on the lower quay (Parc Rives de Seine, car-free) past the Hôtel de Ville, with Notre-Dame lit across the water, to Pont Marie. Up to street level there and either keep walking north through the Marais to the hotel (~25 min) or take M7 Pont Marie → République. Quays are lit and busy until midnight; the lower level has no exits between stairs, so come up at Pont Marie rather than pressing on."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "activities": [
+        {
+          "name": "Musée d'Orsay (booked)",
+          "time": "10:00",
+          "endTime": "12:30",
+          "cost": "",
+          "desc": "✓ BOOKED — timed entry 10:00, Tuesday Sept 22. Closed Mondays, so Tuesday is busy — being first in matters. Go straight up to Level 5 (Impressionists) before the crowds, then work down. Don't skip the building itself — the 1900 train station clock hall. The Van Gogh rooms and Courbet's L'Origine are on lower levels."
+        },
+        {
+          "name": "(TBD) Lunch: Saint-Germain / 7th",
+          "time": "13:00",
+          "endTime": "14:30",
+          "cost": "25",
+          "desc": "Les Parisiens by Thibault Sombardier was cancelled — needs a replacement. Anywhere between Orsay and Rodin works: Rue du Bac, Rue de Grenelle, or Rue Cler. Rodin is a 15-min walk from the Orsay, so keep lunch in that corridor."
+        },
+        {
+          "name": "Rodin Museum + sculpture garden",
+          "time": "14:30",
+          "endTime": "16:15",
+          "cost": "",
+          "desc": "No pre-booking necessary. The Hôtel Biron mansion plus a 3-hectare garden — The Thinker, Gates of Hell, and Burghers of Calais are all outdoors. The Camille Claudel room inside is the underrated one."
+        },
+        {
+          "name": "Les Invalides + Napoleon's Tomb",
+          "time": "16:15",
+          "endTime": "17:30",
+          "cost": "",
+          "desc": "Next door to Rodin — no transit, no pre-booking. The Dôme church holds Napoleon's porphyry sarcophagus. 45–60 min."
+        },
+        {
+          "name": "(TBD) Saint-Germain-des-Prés evening",
+          "time": "18:00",
+          "endTime": "21:30",
+          "cost": "",
+          "desc": "Walk east via Boulevard Saint-Germain. The abbey church is the oldest in Paris (1000s, free). Skip the Café de Flore tourist tax and stop at Terres de Café (5 Rue Lobineau, by the Saint-Germain market) for a proper single-origin coffee. Dinner in the quarter — book something or wander Rue de Buci / Rue Saint-André des Arts."
+        },
+        {
+          "name": "Caveau de la Huchette",
+          "time": "21:30",
+          "endTime": "23:30",
+          "cost": "20",
+          "desc": "5 rue de la Huchette, 75005 — a medieval cellar off the Petit Pont that opened as a jazz club in 1946 and is the oldest still running in Paris, with a sprung dance floor and a swing orchestra nightly. Ten minutes east from Saint-Germain along the river; Métro Saint-Michel. Sun–Thu 21:00–02:00, cover €15–18 at the door, cash or card, and the floor opens after the first set around 22:30. For a more serious modern bill: Le Duc des Lombards, 42 rue des Lombards, 1er, runs sets at 19:30 and 21:30 — the early one is the easier walk-in."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "activities": [
+        {
+          "name": "Breakfast + picnic supplies: Le Pain des Copains",
+          "time": "06:55",
+          "endTime": "07:15",
+          "cost": "12",
+          "desc": "96 Rue du Faubourg Saint-Martin, 75010 — neighbourhood boulangerie-pâtisserie, opens 06:30 weekdays. ~6 min walk north from Hotel Moris up the Faubourg. Coffee and a croissant for the road, plus a baguette tradition and a sandwich or quiche for the Grand Canal picnic. Château d'Eau (M4) is 3 min away, so go straight to the Métro from here."
+        },
+        {
+          "name": "Head to Versailles — Métro 4 + RER C",
+          "time": "07:15",
+          "endTime": "08:45",
+          "cost": "10",
+          "desc": "Leave Le Pain des Copains by 07:15 to be through security for the 09:00 entry. Walk 3 min to Château d'Eau (M4), M4 south ~14 min to Saint-Michel–Notre-Dame, transfer to RER C (allow 8 min underground) and take any train marked VICK to Versailles Château–Rive Gauche — ~40 min, terminus, so you can't miss it — then 10 min up Avenue de Sceaux to the gates, arriving ~08:40. TICKET IS THE Île-de-France single; the Paris t+ does NOT cover zone 4, so buy a return at the machine or load two on Navigo Easy."
+        },
+        {
+          "name": "Palace at opening — Hall of Mirrors first",
+          "time": "09:00",
+          "endTime": "11:15",
+          "cost": "",
+          "desc": "✓ Booked — passport ticket (covers palace + Trianon estate), 09:00 entry. Go directly to the King's Grand Apartments and Hall of Mirrors before the Paris tour buses land ~11:00. The Royal Chapel and Opera are at the start — don't linger, hit them on the way out if needed."
+        },
+        {
+          "name": "Bike rental at the Grand Canal",
+          "time": "11:30",
+          "endTime": "12:15",
+          "cost": "10",
+          "desc": "Walk down through the gardens to the head of the Grand Canal — bike rental kiosk there (by the hour or the half day). The estate is 800 hectares and the outer reaches are unwalkable on a day trip."
+        },
+        {
+          "name": "Picnic lunch on the Grand Canal",
+          "time": "12:15",
+          "endTime": "13:00",
+          "cost": "10",
+          "desc": "Eat what you picked up at Le Pain des Copains this morning, or grab something from La Flottille by the canal. Lawns along the canal arms are fair game."
+        },
+        {
+          "name": "Petit Trianon + Marie Antoinette's Hamlet",
+          "time": "13:00",
+          "endTime": "15:30",
+          "cost": "",
+          "desc": "Bike NE to the Trianon estate (included in the Passport). Petit Trianon is neoclassical; the Hameau de la Reine beyond it is the strange one — a fully built fake Norman peasant village with a working farm, made for a queen to play shepherdess. Most palace visitors never make it out here."
+        },
+        {
+          "name": "Gardens loop + return bikes",
+          "time": "15:30",
+          "endTime": "16:30",
+          "cost": "",
+          "desc": "Loop back via the Grand Trianon (pink marble, Napoleon's preferred residence) and the groves (bosquets) nearest the palace. Return bikes by 16:30."
+        },
+        {
+          "name": "(TBD) Salle du Jeu de Paume",
+          "time": "16:45",
+          "endTime": "17:15",
+          "cost": "",
+          "desc": "The real tennis court where the Third Estate swore the Tennis Court Oath on 20 June 1789, refusing to disband until France had a constitution — one large empty hall with a statue and David's sketch of the scene, 20–30 min. 1 Rue du Jeu de Paume, ~10 min from the palace gates and roughly on the way to the station. Included in the Passport ticket. CHECK HOURS BEFORE GOING — typically afternoons only, often weekends and high season only; confirm on chateauversailles.fr for Wed 23 Sept, and if it's shut go straight to the station."
+        },
+        {
+          "name": "Return to Paris — RER C + Métro 4",
+          "time": "17:20",
+          "endTime": "18:30",
+          "cost": "5",
+          "desc": "RER C toward Paris every ~15 min, ~40 min to Saint-Michel–Notre-Dame, then M4 north to Strasbourg–Saint-Denis and 5 min to the hotel. ~8 min downhill from the Jeu de Paume to Versailles Château–Rive Gauche. Back by ~18:30, enough to shower; Métro 8/9 or a 20-min walk east to the 11th for dinner."
+        },
+        {
+          "name": "Dinner: Ober Mamma (booked)",
+          "time": "20:00",
+          "endTime": "21:45",
+          "cost": "35",
+          "desc": "CONFIRMED — counter seat for 1, Wednesday 20:00, réservation 8HNJ6Y3FWEA9 under Brendan McCann. Big Mamma group trattoria at 107 Boulevard Richard-Lenoir in the 11th, five minutes from Oberkampf. Counter seating means the pass, not a table — good solo. M5 Richard-Lenoir or M9 Saint-Ambroise; ~20 min from Hotel Moris."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "activities": [
+        {
+          "name": "(TBD) Sacré-Cœur at dawn",
+          "time": "07:00",
+          "endTime": "07:45",
+          "cost": "",
+          "desc": "Metro 4/12 to Pigalle/Abbesses or taxi (~15 min from hotel). Basilica opens 06:30 — at 07:00 you have the steps and the view to yourself. Interior free; skip the dome climb (it doesn't open until 10:00 and you'll be back on this hill at lunch anyway)."
+        },
+        {
+          "name": "(TBD) Place du Tertre + Clos Montmartre vineyard",
+          "time": "07:45",
+          "endTime": "08:30",
+          "cost": "",
+          "desc": "Place du Tertre ONLY works before ~09:00, before the portrait artists and crowds — at 07:45 it's an empty village square. Then 2-min detour down Rue des Saules to the Clos Montmartre vineyard on Rue Saint-Vincent — a working vineyard inside Paris that nearly everyone walks past. Au Lapin Agile cabaret is on the same corner."
+        },
+        {
+          "name": "Café breakfast in Montmartre",
+          "time": "08:30",
+          "endTime": "09:15",
+          "cost": "10",
+          "desc": "Café terrace on Rue des Abbesses — Le Vrai Paris or any of them. Keep it light: lunch today is the booked table at Chantoiseau."
+        },
+        {
+          "name": "(TBD) Montmartre Cemetery",
+          "time": "09:15",
+          "endTime": "10:15",
+          "cost": "",
+          "desc": "Walk down Rue Lepic to Place Blanche, then the entrance on Avenue Rachel (under the Rue Caulaincourt viaduct). Free, opens 08:00 on weekdays, and almost empty — a sunken quarry full of cats and 19th-century Paris: Degas, Zola's original tomb, Berlioz, Nijinsky, Offenbach, Truffaut. Grab a plan at the gate. Skip it if the morning's running long — everything after this is uphill again."
+        },
+        {
+          "name": "(TBD) Musée de Montmartre + Renoir Gardens",
+          "time": "10:30",
+          "endTime": "11:45",
+          "cost": "15",
+          "desc": "12 Rue Cortot, ~15 min back up the hill (Rue Lepic → Rue des Abbesses → Rue Ravignan). Opens 10:00. The oldest house on the butte, where Renoir, Suzanne Valadon and Utrillo all worked — Valadon's restored studio-apartment is the reason to go, and the terraced gardens look straight down over the Clos Montmartre vineyard."
+        },
+        {
+          "name": "Lunch — Chantoiseau (booked)",
+          "time": "12:30",
+          "endTime": "13:45",
+          "cost": "35",
+          "desc": "✓ Booked — table for 1 at 12:30, Thursday 24 Sept. Chantoiseau (63 Rue Lepic, 75018), a small bistronomic room run by brothers Nicolas Durand (ex-Le Servan) in the kitchen and Julien (ex-Gagnaire) on the floor and the wine list, which is almost entirely grower/natural bottles. Named for Mathurin Roze de Chantoiseau, who opened what's generally credited as the first modern restaurant in 1765. Weekday lunch is the value play — a short no-choice set menu against the à la carte dinner. Lunch service is 12:00–13:30 only, Tue–Fri, so don't be late; phone +33 1 42 51 39 95. Walk down from the museum via Rue Girardon to the two surviving windmills at the top of Rue Lepic (Moulin Radet at n°83, Moulin de la Galette at n°75), then a few doors further to n°63 — ~10 min. Van Gogh's apartment with his brother Theo (1886–88) is at n°54, just below the restaurant."
+        },
+        {
+          "name": "(TBD) Opéra Garnier",
+          "time": "14:30",
+          "endTime": "15:45",
+          "cost": "15",
+          "desc": "From 63 Rue Lepic walk down to Blanche (M2), M2 west to Villiers, change to M3 to Opéra — ~25 min door to door. Self-guided visit, no booking required for general admission, but LAST ADMISSION IS 16:00 and the auditorium closes without notice for rehearsals — check operadeparis.fr the morning of. Second Empire excess: the Grand Staircase, the auditorium, Chagall's ceiling. 75 min covers it."
+        },
+        {
+          "name": "(TBD) BnF Richelieu — Salle Ovale",
+          "time": "16:00",
+          "endTime": "16:45",
+          "cost": "",
+          "desc": "10-min walk south. The Oval Room (Salle Ovale) is FREE and walk-in — Labrouste's cast-iron and ceramic dome reading room, fully restored 2022, almost no tourists. Closed Mondays; open late (to 20:00) the rest of the week, so a late-afternoon slot is fine."
+        },
+        {
+          "name": "(TBD) Île Saint-Louis + Berthillon",
+          "time": "17:15",
+          "endTime": "18:30",
+          "cost": "8",
+          "desc": "M7 from Pyramides to Pont Marie, or walk south through the Palais Royal and across the river. Île Saint-Louis is quieter than the Cité. Berthillon (the original, n°31 Rue Saint-Louis en l'Île) is open Wed–Sun to 20:00 — Thursday is fine. Slow wander down the island, then it's a 15-min walk north into the Marais if you want a last apéro at Le Mary Celeste or Aux Deux Amis before the train tomorrow."
+        },
+        {
+          "name": "Sacré-Cœur at night + the streets behind it",
+          "time": "20:30",
+          "endTime": "22:15",
+          "cost": "",
+          "desc": "The other half of the morning visit — same hill, no crowds, all lit. M4 to Barbès-Rochechouart, M2 one stop to Anvers (~20 min from the hotel), then up through Square Louise-Michel; take the funicular if the legs are done (one Métro ticket). The basilica stays open to 22:30 and the interior at night with the apse mosaic lit is a different building from the 07:00 version. Then go BEHIND it, which almost nobody does: Rue du Chevalier de la Barre around the apse, down Rue Saint-Vincent past the Clos Montmartre vineyard and Au Lapin Agile, up Rue des Saules to Place Dalida and Rue de l'Abreuvoir — the prettiest street on the butte, empty after dark. Loop back via Rue Cortot and Place du Tertre (the portrait artists pack up ~22:00). Down to Abbesses for the last Métro, or M2 from Anvers; both run past 00:30. The main steps draw crowds and the friendship-bracelet hustle after dark — keep to the north side and your phone in a pocket."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "activities": [
+        {
+          "name": "(TBD) Du Pain et des Idées — last breakfast",
+          "time": "07:30",
+          "endTime": "08:15",
+          "cost": "6",
+          "desc": "34 Rue Yves Toudic, 2 min from hotel, opens 07:00. CLOSED weekends — Friday is your last shot. Get the escargot pistache-chocolat and a croissant, plus something for the TGV."
+        },
+        {
+          "name": "(TBD) Canal Saint-Martin morning walk",
+          "time": "08:15",
+          "endTime": "09:00",
+          "cost": "",
+          "desc": "Loop north up Quai de Valmy past the locks and iron footbridges and back down Quai de Jemmapes — the canal at its quietest, before the neighbourhood is up. Ten Belles (10 Rue de la Grange aux Belles) opens 08:00 if you want a proper coffee on the way back."
+        },
+        {
+          "name": "Check out of Hotel Moris",
+          "time": "09:00",
+          "endTime": "10:00",
+          "cost": "",
+          "desc": "Pack, check out, settle the bill. No rush — the Metro to Gare de Lyon is 15 min and you only need to leave by 10:30."
+        },
+        {
+          "name": "Depart Paris → Lyon · train",
+          "time": "11:00",
+          "endTime": "12:56",
+          "cost": "",
+          "desc": "TGV 6611, Gare de Lyon 11:00 → Lyon Part-Dieu 12:56. Leave the hotel ~10:30: Metro 5 from République/Jacques Bonsergent direct to Gare de Lyon (~15 min) or taxi, and be on the platform by 10:45. Reservation already booked."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Paris runs on the rhythm of the <strong>bistro</strong>, the <strong>brasserie</strong> and the café terrace, all fed by the neighbourhood <strong>boulangerie</strong>, <strong>fromagerie</strong> and market. Meals keep to their hours: lunch roughly 12:00–14:00, dinner from 19:30, with kitchens closed between services — arrive off-schedule and you're limited to cafés. The good tables book up, so reserve.</p><p>For solo dining, Paris rewards you. Pull up a stool at a <strong>comptoir</strong> — the zinc-topped bar counter — and you're immediately part of the room rather than apart from it. The city's natural-wine bars (<strong>bar à vin</strong>) are built around this format: a chalkboard list of grower bottles, small plates chalked up beside them, strangers sharing a narrow plank and a good Jura pét-nat. <strong>Aux Deux Amis</strong> and <strong>Le Mary Celeste</strong> (both in your picks) are the right model — arrive at 18:30, take whatever's free at the bar, point at the bottle a neighbour is drinking. Brasseries handle solo diners well too: ask for a <em>place au comptoir</em> or a small table near the kitchen. At a traditional bistro, the chalkboard <em>ardoise</em> and a single glass of house red require no explanation to anyone.</p><p>Service is <em>compris</em> (included by law), so tipping is just rounding up or leaving a euro or two for good service. Bread and tap water (<em>une carafe d'eau</em>) are free for the asking. Coffee is cheaper standing at the bar than seated on the terrace — the price list legally shows both.</p>",
+    "picks": [
+      {
+        "type": "Lunch",
+        "name": "L'As du Fallafel",
+        "venue": "Traiteur",
+        "reserve": "walkin",
+        "order": "The falafel special, with eggplant",
+        "desc": "The legendary falafel of the Marais Jewish quarter · Rue des Rosiers · line out the door · worth it · closed Saturdays, open Sundays",
+        "price": "$",
+        "address": "34 Rue des Rosiers, 75004 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Ober Mamma",
+        "venue": "Trattoria",
+        "reserve": "booked",
+        "order": "Whatever's on the counter menu — pasta and a Negroni",
+        "desc": "Big Mamma group trattoria in Oberkampf, loud and busy · ✓ counter seat for 1, Sep 23 at 20:00, réservation 8HNJ6Y3FWEA9",
+        "price": "$$",
+        "address": "107 Boulevard Richard-Lenoir, 75011 Paris, France",
+        "links": [
+          {
+            "url": "https://www.bigmammagroup.com/italian-restaurants/ober-mamma"
+          }
+        ]
+      },
+      {
+        "type": "Lunch",
+        "name": "Chantoiseau",
+        "venue": "Bistronomique",
+        "reserve": "booked",
+        "order": "The weekday set lunch + a glass off the grower list",
+        "desc": "Small Montmartre room on the upper stretch of Rue Lepic from brothers Nicolas (ex-Le Servan) and Julien (ex-Gagnaire) Durand · modern cooking built off French classics, near-all natural wine list · named for Mathurin Roze de Chantoiseau, who opened the first modern restaurant in 1765 · lunch is the bargain (short set menu vs à la carte at dinner) · lunch served Tue–Fri 12:00–13:30 only · reservation confirmed Thursday Sept 24 at 12:30, table for 1.",
+        "price": "$$",
+        "address": "63 Rue Lepic, 75018 Paris, France",
+        "links": [
+          {
+            "label": "Site ↗",
+            "url": "https://www.chantoiseau-paris.fr/en/"
+          }
+        ]
+      },
+      {
+        "type": "Coffee",
+        "name": "Terres de Café",
+        "venue": "Specialty Coffee",
+        "order": "A single-origin filter or a café crème",
+        "desc": "Serious single-origin roaster by the Saint-Germain covered market · calm, small, praised by Paris coffee writers · a fraction of the tourist-café tax nearby",
+        "price": "$",
+        "address": "5 Rue Lobineau, 75006 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "Du Pain et des Idées",
+        "venue": "Boulangerie",
+        "reserve": "walkin",
+        "order": "Escargot pistache-chocolat + a croissant",
+        "desc": "Canal Saint-Martin bakery · 2 min from your hotel · the best croissant in Paris (genuinely contested but widely agreed) · escargot pastries are the thing · CLOSED weekends — go Monday",
+        "price": "$",
+        "address": "34 Rue Yves Toudic, 75010 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Le Mary Celeste",
+        "venue": "Bar à Vin",
+        "order": "Natural wine + oysters at the counter",
+        "desc": "Natural wine and cocktail bar in Le Marais · excellent small plates · the best kind of Paris evening",
+        "price": "$$",
+        "address": "1 Rue Commines, 75003 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "Boulangerie Utopie",
+        "venue": "Boulangerie",
+        "reserve": "walkin",
+        "order": "The charcoal baguette + a pain au chocolat",
+        "desc": "Cult 11th-arr. bakery · the squid-ink charcoal baguette and an award-winning pain au chocolat · also matcha escargot · 10 min from base",
+        "price": "$",
+        "address": "20 Rue Jean-Pierre Timbaud, 75011 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "Le Syndicat",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "The \"Chemin Éducatif\" flight if offered",
+        "desc": "Behind a graffiti-papered shopfront a 10-min walk from Hotel Moris: an \"Organisation for the Defence of French Spirits\" turning Cognac, Calvados and forgotten eaux-de-vie into inventive cocktails; open nightly.",
+        "price": "$$",
+        "address": "51 rue du Faubourg Saint-Denis, 75010 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "Candelaria",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "Tacos out front, then the Gimlet Candelaria in back",
+        "desc": "Five-seat taquería hiding one of Paris's original and best cocktail rooms through the back door; bar nightly from 19:00.",
+        "price": "$$",
+        "address": "52 rue de Saintonge, 75003 Paris (Marais), France",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Ten Belles",
+        "venue": "Specialty Coffee",
+        "reserve": "walkin",
+        "order": "Flat white + a pastry, canal-side",
+        "desc": "The Canal Saint-Martin specialty benchmark, an easy walk from your hotel; tight space, excellent coffee.",
+        "price": "$",
+        "address": "10 rue de la Grange aux Belles, 75010 Paris, France",
+        "links": []
+      },
+      {
+        "type": "Aperitivo",
+        "name": "Aux Deux Amis",
+        "venue": "Bar à Vin",
+        "reserve": "walkin",
+        "order": "A grower's bottle + charcuterie at the bar",
+        "desc": "Loud, joyful Oberkampf natural-wine institution for the apéro hour; bottles direct from growers chalked on mirrors, cold tapas from 16:30; no reservations — a great way to start the evening.",
+        "price": "$$",
+        "address": "45 rue Oberkampf, 75011 Paris, France",
+        "links": []
+      }
+    ],
+    "note": "Paris brasseries have a <strong>prix fixe menu</strong> (formule) at lunch that's typically 30–40% cheaper than dinner. Bread is free and unlimited. <strong>Don't ask for butter</strong> — it's not done. Skip any restaurant with an English menu posted outside."
+  }
+}

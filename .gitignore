@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & scratch
+*.log
+node_modules/
+
+# Generated snapshot (rebuild with: npm --prefix scripts run build-config)
+combined-config.json

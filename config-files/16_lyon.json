@@ -1,0 +1,297 @@
+{
+  "_city": "LYON",
+  "photos": [
+    "lyon_photo1.webp",
+    "lyon_photo2.webp",
+    "lyon_photo3.webp",
+    "lyon_photo4.webp",
+    "lyon_photo5.webp"
+  ],
+  "transportApps": {
+    "local": "Tap a contactless bank card or phone directly on metro/tram/bus/funicular — TCL's Open Payment system auto-calculates the best fare across the day, capping after ~3 rides, same trick as London. No app or ticket needed.",
+    "rail": "SNCF Connect for trains."
+  },
+  "souvenirs": [
+    "Croix-Rousse silk scarf"
+  ],
+  "guides": [
+    {
+      "label": "Rick S. ↗",
+      "url": "https://www.ricksteves.com/watch-read-listen/read/articles/sightseeing-in-hilly-lyon"
+    }
+  ],
+  "act": 6,
+  "trainRegion": 2,
+  "staysRegion": 2,
+  "name": "Lyon",
+  "country": "fr",
+  "start": "2026-09-25",
+  "nights": 2,
+  "lat": 45.764,
+  "lng": 4.8357,
+  "arrival": "🚄 Paris→Lyon",
+  "weather": {
+    "tempRange": "54–71°F",
+    "type": "Partly cloudy, occasional showers",
+    "sunrise": "7:31am",
+    "sunset": "7:33pm"
+  },
+  "language": {
+    "native": "French",
+    "nativePct": 86,
+    "englishPct": 32
+  },
+  "description": "Lyon began in 43 BC as Lugdunum, the Roman capital of Gaul and birthplace of two Roman emperors; its Roman theaters still stand on the Fourvière hill above the city. It later grew rich as a Renaissance banking and silk-weaving capital, leaving the largest intact Renaissance quarter in Europe in Vieux-Lyon, threaded with traboules — covered passageways that let silk workers carry bolts of cloth between workshops under cover. In WWII that same maze of hidden passages made Lyon the 'Capital of the Resistance.' The Saône and the Rhône meet at its feet, and it remains one of France's great cities for art and food, with the Musée des Beaux-Arts among the finest collections outside Paris.",
+  "highlights": [
+    "Vieux-Lyon & Les Traboules",
+    "Les Halles Paul Bocuse",
+    "Fourvière Basilica",
+    "Roman amphitheater",
+    "Musée des Beaux-Arts",
+    "Presqu'île & Place Bellecour",
+    "Confluence district"
+  ],
+  "specialHighlights": [
+    "Traboules — Renaissance covered passageways",
+    "Roman ruins above the city"
+  ],
+  "leg": {
+    "mode": "🚄",
+    "route": "Paris Gare De Lyon → Lyon Part Dieu",
+    "detail": "TGV inOui",
+    "duration": "1h56m",
+    "fee": "$16",
+    "feeSub": "booked in advance on Eurail pass",
+    "when": "11:00–12:56",
+    "urgency": "soon",
+    "note": "",
+    "booked": "Train #: TGV 6611"
+  },
+  "hotel": {
+    "neighborhood": "Vieux-Lyon",
+    "bookedTotal": "319",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Le Phénix Hôtel",
+        "desc": "Boutique 4-star",
+        "price": "",
+        "address": "7 Quai de Bondy, Lyon 69005",
+        "links": [
+          {
+            "url": "https://www.hotel-phenix-lyon.fr/en/"
+          }
+        ]
+      }
+    ],
+    "note": ""
+  },
+  "plan": [
+    {
+      "date": "2026-09-25",
+      "activities": [
+        {
+          "name": "Arrive Lyon · train from Paris",
+          "time": "11:00",
+          "endTime": "12:56",
+          "cost": "",
+          "desc": "TGV 6611 out of Paris Gare de Lyon 11:00, into Part-Dieu 12:56. Metro B→D or tram+walk to Vieux-Lyon; Le Phénix is on the Saône quay — CONFIRM THE RIVER-VIEW ROOM at check-in, front-facing Saône, non-negotiable."
+        },
+        {
+          "name": "(TBD) Funicular up to Fourvière — basilica + confluence panorama",
+          "time": "14:00",
+          "endTime": "15:45",
+          "cost": "2",
+          "desc": "The 'ficelle' funicular up from Vieux-Lyon (a single TCL ticket covers it). The basilica is polychrome Byzantine-Gothic — go inside for the mosaics — and the esplanade gives you the whole city with the Saône and Rhône converging below. The Gallo-Roman museum burrowed into the hillside is worth a look if it grabs you."
+        },
+        {
+          "name": "(TBD) Walk down through the Roman theaters into Vieux-Lyon & traboules",
+          "time": "15:45",
+          "endTime": "17:30",
+          "cost": "",
+          "desc": "Descend on foot through the two Roman theaters of Lugdunum (free, open site — you can sit in the seats) and the Rosary Gardens into Vieux-Lyon, the largest intact Renaissance quarter in Europe. Then the traboules, covered passageways tunneling through whole blocks: push the doors, free, and be quiet — people live there. Hit 54 Rue Saint-Jean → 27 Rue du Bœuf and the pink tower courtyard at 16 Rue du Bœuf. Save Cour des Voraces for tomorrow."
+        },
+        {
+          "name": "(TBD) Saint-Jean Cathedral + astronomical clock",
+          "time": "17:30",
+          "endTime": "18:15",
+          "cost": "",
+          "desc": "At the foot of the hill: the 14th-c. astronomical clock and the Bourbon chapel. The clock runs a mechanical figure show at noon, 14:00, 15:00 and 16:00 — catch one if the timing lines up. Then the quayside back to the hotel."
+        },
+        {
+          "name": "(TBD) Apéro at La Balonge",
+          "time": "19:00",
+          "endTime": "20:00",
+          "cost": "20",
+          "desc": "Métro D out to Vaise (Vieux-Lyon → Valmy, ~10 min) for apéro: La Balonge, 19 Rue du Mont d'Or, a Burgundy-leaning bar à vins with charcuterie-and-cheese planches, a short walk from Racine. Confirm current hours; Pélo Bar Valmy at the métro exit is the casual fallback."
+        },
+        {
+          "name": "Dinner: Racine (booked)",
+          "time": "20:15",
+          "endTime": "21:45",
+          "cost": "40",
+          "desc": "Chef Gabriel Delhomme's Bib Gourmand farm-to-table card changes daily — creative, seasonal, no bouchon clichés. Table for 1 confirmed Friday Sept 25 at 20:15. 1 Rue du Chapeau-Rouge, in the impasse Charavay, two minutes from La Balonge — the cul-de-sac where the 1992 \"Treasure of Vaise\" Gallo-Roman silver was dug up."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-26",
+      "activities": [
+        {
+          "name": "(TBD) Les Halles Paul Bocuse — relaxed graze",
+          "time": "08:30",
+          "endTime": "10:00",
+          "cost": "20",
+          "desc": "Saturday morning at the Halles, in place of breakfast. Mère Richard's Saint-Marcellin, charcuterie (rosette, Jésus de Lyon), oysters and Mâcon blanc. Several counters have stools — the cheese counter and the oyster/charcuterie bars — so you can sit with a plate and a glass rather than eat on the move."
+        },
+        {
+          "name": "(TBD) Presqu'île: Place Bellecour → Musée des Beaux-Arts",
+          "time": "10:15",
+          "endTime": "12:30",
+          "cost": "12",
+          "desc": "The Musée des Beaux-Arts, in a former abbey on Place des Terreaux, is France's best fine-arts museum outside Paris and the day's centerpiece — two hours for the cloister garden, the 17th–19th-c. French rooms and the antiquities. Cross the peninsula to it via Bellecour's red gravel and Rue de la République."
+        },
+        {
+          "name": "(TBD) Lunch + Confluence walk",
+          "time": "12:30",
+          "endTime": "14:45",
+          "cost": "18",
+          "desc": "Light lunch on the Presqu'île, then south to the Confluence, where the Saône meets the Rhône at the tip of the peninsula."
+        },
+        {
+          "name": "(TBD) Quayside hour back to Vieux-Lyon",
+          "time": "14:45",
+          "endTime": "16:00",
+          "cost": "",
+          "desc": "A slow walk back along the Saône to Vieux-Lyon. If there's energy left, climb up to Croix-Rousse for the Cour des Voraces (8 Place Colbert) — a six-story open staircase courtyard, the most dramatic traboule in the city and completely unlike the Vieux-Lyon passages."
+        },
+        {
+          "name": "La Meunière (booked)",
+          "time": "19:00",
+          "endTime": "20:30",
+          "cost": "38",
+          "desc": "CONFIRMED — Saturday 19:00, 11 Rue Neuve. Certified authentic bouchon lyonnais since 1921 (chef Olivier Canal): quenelle de brochet in crayfish cream, tablier de sapeur, andouillette, cervelle de canut to finish. Going with the set menu. Tomorrow: tram T1→Rhônexpress from Part-Dieu to LYS for the 14:35 flight (fast track bought) — leave the hotel ~11:30."
+        },
+        {
+          "name": "Hot Club de Lyon — set + jam",
+          "time": "21:00",
+          "endTime": "23:30",
+          "cost": "18",
+          "desc": "26 rue Lanterne, 69001 — a courtyard and a staircase down into a vaulted stone cellar, founded by Beaux-Arts students in 1948 and the oldest continuously running jazz club in Europe: 90 seats, 200-plus concerts a year across New Orleans, bebop, manouche and modern. Six minutes on foot from La Meunière across the Presqu'île; Métro A/C Hôtel de Ville. Saturday concert at 20:30 with the open jam from 22:30 — walk in for the back half of the set. Tickets €12–18 at hotclubjazzlyon.com, cheap beer at the bar."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "activities": [
+        {
+          "name": "(TBD) Croix-Rousse wander — the silk-weavers' hill",
+          "time": "09:00",
+          "endTime": "11:00",
+          "cost": "5",
+          "desc": "Last Lyon morning on the Croix-Rousse, the old canut (silk-weavers') quarter and the city's third hill. Browse the Boulevard de la Croix-Rousse market, drop through a traboule or two and the Cour des Voraces, and take a coffee with a praline tart at the slope-top view. Back down in time for the airport tram."
+        },
+        {
+          "name": "Depart Lyon → Venice · flight",
+          "time": "14:35",
+          "endTime": "15:55",
+          "cost": "",
+          "desc": "Flight LYS → VCE, 14:35–15:55 — leave the hotel ~11:30. Tram T1 to the Rhônexpress at Part-Dieu, ~30 min out to the airport. ✓ FAST TRACK BOUGHT at LYS — priority security lane in Terminal 1; EasyJet bag drop is separate and closes 40 min before departure. A slow coffee on the Saône quay first if there's time."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Lyon is widely called the <strong>gastronomic capital of France</strong>, and its soul is the <strong>bouchon</strong> — a small, convivial tavern serving the rib-sticking, offal-friendly cooking of the city's <em>mères</em> (mothers). Expect <strong>quenelles</strong> (pike dumplings in a creamy sauce), <strong>andouillette</strong>, charcuterie like rosette and saucisson, and salads dressed with bacon and a poached egg. Portions are generous; subtlety isn't the point.</p><p>It's bracketed by two great wine regions — Beaujolais to the north, the Rhône to the south — so the house <em>pot</em> (a 46cl bottle) flows freely. Look for the 'Authentique Bouchon Lyonnais' certification to dodge tourist imitations, and don't miss <strong>Les Halles de Lyon-Paul Bocuse</strong>, the covered market that's a shrine to the city's late master chef.</p>",
+    "picks": [
+      {
+        "type": "Dinner",
+        "name": "La Meunière",
+        "venue": "Bouchon Lyonnais",
+        "reserve": "booked",
+        "order": "Quenelle de brochet (pike dumpling in crayfish cream) + cervelle de canut to finish",
+        "desc": "Certified authentic bouchon lyonnais since 1921 · chef Olivier Canal · full set menu · the real deal for Lyon classics including tablier de sapeur, quenelle de brochet, andouillette · reservation confirmed Saturday Sept 26 at 19:00",
+        "price": "$$",
+        "address": "11 Rue Neuve, 69001 Lyon",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Les Halles Paul Bocuse",
+        "venue": "Marché",
+        "reserve": "walkin",
+        "order": "Mère Richard's Saint-Marcellin + a Mâcon blanc",
+        "desc": "Lyon's great covered market · graze between charcuterie, cheese, and wine stalls · also has sit-down counters · go mid-morning",
+        "price": "$$",
+        "address": "102 Cours Lafayette, 69003 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Racine",
+        "venue": "Néo-bistrot",
+        "reserve": "booked",
+        "order": "Whatever's on the daily card — trust the chef",
+        "desc": "Bib Gourmand néo-bistrot in Vaise · chef Gabriel Delhomme · farm-to-table, daily-changing, creative seasonal plates · hidden gem in the impasse where the Gallo-Roman 'Treasure of Vaise' was unearthed · reservation confirmed Friday Sept 25 at 20:15.",
+        "price": "$$",
+        "address": "1 Rue du Chapeau-Rouge, 69009 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Café des Fédérations",
+        "venue": "Bouchon",
+        "reserve": "book",
+        "order": "A pot of Beaujolais + the andouillette",
+        "desc": "Archetypal Lyon bouchon · red-checked tablecloths · Beaujolais by the pot (46cl) · loud, convivial, zero pretension",
+        "price": "$$",
+        "address": "8 Rue du Major Martin, 69001 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Le Garet",
+        "venue": "Bouchon",
+        "reserve": "book",
+        "order": "Tablier de sapeur + a quenelle",
+        "desc": "Archetypal Presqu'île bouchon · tablier de sapeur, andouillette, tête de veau, quenelle · checked cloths, zero pretense · book ahead",
+        "price": "$$",
+        "address": "7 Rue du Garet, 69001 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "La Balonge",
+        "venue": "Bar à Vin",
+        "reserve": "walkin",
+        "order": "A glass of Burgundy + a charcuterie/cheese planche",
+        "desc": "Valmy bar à vins, Burgundy-leaning · local charcuterie and cheese boards · the apéro stop before Racine, two minutes away.",
+        "price": "$$",
+        "address": "19 Rue du Mont d'Or, 69009 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Café Mokxa",
+        "venue": "Café",
+        "order": "A pour-over from a Lyon roaster",
+        "desc": "Lyon's pioneering specialty roaster-café · pour-overs and proper espresso · an actual good flat white in a city of bad coffee",
+        "price": "$",
+        "address": "3 Rue de l'Abbé Rozier, 69001 Lyon, France",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "L'Antiquaire",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "A seasonal signature",
+        "desc": "Lyon's pioneering craft cocktail bar, ~10–15 min across the Saône from Vieux-Lyon: dark vintage-apothecary room, serious classics and originals; walk-in, evenings.",
+        "price": "$$",
+        "address": "20 rue Hippolyte Flandrin, 69001 Lyon, France",
+        "links": []
+      }
+    ],
+    "note": "A <strong>bouchon</strong> is Lyon's local institution — traditional bistros serving offal-forward Lyonnaise cuisine. The quenelle de brochet (pike dumpling in Nantua sauce) is the dish to try. Wine comes in a <strong>pot lyonnais</strong> (46cl bottle) — the local measure. Beaujolais is the house wine. <strong>Saturday dinner is locked in: La Meunière, confirmed for Sept 26 at 19:00.</strong> Friday dinner: Racine in Vaise, a modern change of pace from the bouchons, confirmed Sept 25 at 20:15 — with apéro at La Balonge beforehand."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "_city": "BOLOGNA",
+  "photos": [
+    "bologna_photo1.webp",
+    "bologna_photo2.webp",
+    "bologna_photo4.webp",
+    "bologna_photo5.webp"
+  ],
+  "transportApps": {
+    "local": "Walkable centro storico under the porticoes — Due Torri and Piazza Maggiore are ~20 min on foot from the station. If you need TPER buses, tap a contactless card on board; it auto-caps at a daily maximum, no app or ticket needed.",
+    "rail": "Trenitalia and Italo apps for the fast trains."
+  },
+  "souvenirs": [
+    "Mortadella & Parmigiano-Reggiano"
+  ],
+  "act": 7,
+  "trainRegion": 3,
+  "staysRegion": 3,
+  "name": "Bologna",
+  "country": "it",
+  "start": "2026-09-29",
+  "nights": 0,
+  "lat": 44.4949,
+  "lng": 11.3426,
+  "arrival": "🚆 →Bologna",
+  "weather": {
+    "tempRange": "56–74°F",
+    "type": "Partly sunny, mild early autumn",
+    "sunrise": "7:10am",
+    "sunset": "6:57pm"
+  },
+  "language": {
+    "native": "Italian",
+    "nativePct": 83,
+    "englishPct": 35
+  },
+  "description": "Bologna is Europe's oldest university city (founded 1088) and Italy's culinary capital, nicknamed la Rossa for its terracotta rooftops and la Grassa for its food — 38km of covered porticoes (UNESCO World Heritage) let you cross the whole centro without an umbrella. Its skyline icon, the leaning Asinelli Tower, has been closed since 2023 for structural work on its shorter twin, Garisenda — so the view today comes from the Palazzo d'Accursio's Clock Tower instead. The 1563 Archiginnasio, once the seat of the university, holds the extraordinary 1637 Anatomical Theatre, carved entirely from spruce and cedar and rebuilt after Allied bombing destroyed it in January 1944. On the wall of the Palazzo d'Accursio facing Piazza del Nettuno, permanent photographs of the roughly 2,000 partisans and civilians executed here in WWII form one of Italy's most direct wartime memorials.",
+  "highlights": [
+    "Piazza Maggiore + Basilica di San Petronio",
+    "Archiginnasio & Anatomical Theatre",
+    "Palazzo d'Accursio Clock Tower",
+    "Sacrario dei Partigiani (WWII memorial wall)",
+    "Porticoes & Quadrilatero market"
+  ],
+  "specialHighlights": [
+    "1637 Anatomical Theatre (Archiginnasio)",
+    "38km of UNESCO porticoes"
+  ],
+  "leg": {
+    "mode": "🚆",
+    "route": "Venice → Bologna",
+    "detail": "Frecciarossa/Italo, direct",
+    "duration": "1h33m",
+    "fee": "$17",
+    "feeSub": "reservation",
+    "when": "09:26–10:59",
+    "urgency": "later",
+    "note": "A full stopover day in Bologna slotted into the Venice→Florence transfer — bags in the Centrale lockers, the centro a 15-min walk under the porticoes.",
+    "booked": "✓ Venezia S. Lucia → Bologna Centrale, 09:26→10:59 (1h33)"
+  },
+  "plan": [
+    {
+      "date": "2026-09-29",
+      "activities": [
+        {
+          "name": "Arrive Bologna · train from Venice",
+          "time": "09:26",
+          "endTime": "10:59",
+          "cost": "17",
+          "desc": "Direct Frecciarossa/Italo from Venezia Santa Lucia, ~1h33 — ✓ booked, arr Bologna Centrale 10:59. Leave luggage at the self-service lockers in the Bologna Centrale concourse — the centro storico is a 15-min walk under the porticoes, no need to haul bags. In the centro by ~11:20."
+        },
+        {
+          "name": "Piazza Maggiore + Basilica di San Petronio",
+          "time": "11:30",
+          "endTime": "12:15",
+          "cost": "0",
+          "desc": "Free entry to the sixth-largest church in Italy — Gothic brick vaulting, an unfinished marble facade (funds were diverted to the university instead), and Europe's largest sundial set into the floor (1655, by astronomer Cassini)."
+        },
+        {
+          "name": "Sacrario dei Partigiani",
+          "time": "12:15",
+          "endTime": "12:30",
+          "cost": "0",
+          "desc": "On the wall of Palazzo d'Accursio facing Piazza del Nettuno: rows of photographs of the partisans and civilians executed in Bologna during the WWII resistance, kept as a permanent memorial. Two minutes, no ticket, worth the stop."
+        },
+        {
+          "name": "Palazzo d'Accursio Clock Tower",
+          "time": "12:30",
+          "endTime": "13:15",
+          "cost": "7",
+          "desc": "Elevator-accessible panoramic climb over Piazza Maggiore — the correct substitute now that Asinelli is closed. Verify current hours/booking at bolognawelcome.it; a same-day timed slot is typically available."
+        },
+        {
+          "name": "(TBD) Lunch: Osteria dell'Orsa",
+          "time": "13:15",
+          "endTime": "14:15",
+          "cost": "15",
+          "desc": "Via Mentana 1, in the university quarter. A loud, communal-table student-and-professor haunt since the '90s — walk-in only, no reservations, tortelloni al ragù is what regulars order. Cash preferred."
+        },
+        {
+          "name": "Archiginnasio & Anatomical Theatre (booked)",
+          "time": "14:30",
+          "endTime": "15:30",
+          "cost": "12",
+          "desc": "Piazza Galvani 1. The former university's 1637 anatomy theatre, carved wholly from wood, destroyed in a January 1944 bombing raid and painstakingly rebuilt from surviving fragments. The courtyard — walls covered in centuries of student heraldic crests — is free and worth lingering in."
+        },
+        {
+          "name": "Depart Bologna → Florence",
+          "time": "17:02",
+          "endTime": "17:39",
+          "cost": "17",
+          "desc": "Frecciarossa, ~37 min — ✓ booked, Bologna Centrale 17:02 → Firenze S.M.N. 17:39. Grab your bags from the lockers with time to spare and be on the platform by ~16:50."
+        }
+      ]
+    }
+  ],
+  "food": {
+    "intro": "<p>Bologna is <strong>la Grassa</strong>, the gastronomic capital of Italy — the birthplace of <strong>tagliatelle al ragù</strong> (the real 'bolognese', always fresh egg pasta, never spaghetti), <strong>tortellini in brodo</strong>, <strong>lasagne verdi</strong>, and pink <strong>mortadella</strong>. The city sits at the center of the Emilia-Romagna larder: Parmigiano-Reggiano, prosciutto di Parma, and balsamico from just up the Via Emilia.</p><p>Eat in the <strong>Quadrilatero</strong>, the tangle of medieval market lanes east of Piazza Maggiore, where salumerie and fresh-pasta windows spill into the street. Drink the local sparkling white <strong>Pignoletto</strong> or a chilled <strong>Lambrusco</strong>, and treat a standing <em>tagliere</em> of cured meats as lunch, aperitivo, or both.</p>",
+    "picks": [
+      {
+        "type": "Lunch",
+        "name": "Osteria dell'Orsa",
+        "venue": "Osteria",
+        "reserve": "walkin",
+        "order": "Tortelloni al ragù at a communal table",
+        "desc": "A loud, communal-table student-and-professor haunt in the university quarter since the '90s — walk-in only, no reservations, tortelloni al ragù is what regulars order · cash preferred",
+        "price": "$",
+        "address": "Via Mentana 1, 40126 Bologna, Italy",
+        "links": []
+      },
+      {
+        "type": "Aperitivo",
+        "name": "Salumeria Simoni",
+        "venue": "Salumeria",
+        "reserve": "walkin",
+        "order": "A standing tagliere of mortadella + a glass of Pignoletto",
+        "desc": "The Quadrilatero's beloved cured-meats house · a warm tagliere of mortadella, prosciutto, and squacquerone with a glass of local sparkling white · graze standing among the market lanes",
+        "price": "$$",
+        "address": "Via Drapperie 5/2A, 40124 Bologna, Italy",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Osteria del Sole",
+        "venue": "Osteria storica",
+        "reserve": "walkin",
+        "order": "A glass of Sangiovese — bring your own food",
+        "desc": "Open since 1465, Bologna's oldest osteria: wine only, no kitchen · locals carry in tigelle and salumi from the Quadrilatero next door and share the long tables · cash only",
+        "price": "$",
+        "address": "Vicolo Ranocchi 1/D, 40124 Bologna, Italy",
+        "links": []
+      }
+    ],
+    "note": "Bologna is <strong>la Grassa</strong>, 'the fat one.' The dish the world calls 'bolognese' is really <strong>tagliatelle al ragù</strong> — never spaghetti here; also seek out <strong>tortellini in brodo</strong> and a slab of pink <strong>mortadella</strong>. Graze the <strong>Quadrilatero</strong> market lanes east of Piazza Maggiore, and drink the local sparkling <strong>Pignoletto</strong> or a chilled <strong>Lambrusco</strong>."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "Amsterdam": [
+    "amsterdam_photo1.svg",
+    "amsterdam_photo2.svg",
+    "amsterdam_photo3.svg",
+    "amsterdam_photo4.svg",
+    "amsterdam_photo5.svg",
+    "amsterdam_photo6.svg"
+  ],
+  "Ghent": [
+    "ghent_photo1.jpg",
+    "ghent_photo2.jpg",
+    "ghent_photo3.jpg"
+  ],
+  "Bruges": [
+    "bruges_photo1.svg",
+    "bruges_photo2.svg",
+    "bruges_photo3.svg",
+    "bruges_photo4.svg",
+    "bruges_photo5.svg"
+  ],
+  "Cologne": [
+    "cologne_photo1.jpg",
+    "cologne_photo2.jpeg"
+  ],
+  "Bacharach": [
+    "bacharach_photo1.jpeg",
+    "bacharach_photo2.jpg",
+    "bacharach_photo3.jpg",
+    "bacharach_photo4.jpg",
+    "bacharach_photo5.jpg",
+    "bacharach_photo6.jpg",
+    "bacharach_photo7.jpg"
+  ],
+  "Munich": [
+    "munich_photo1.jpeg",
+    "munich_photo2.jpeg",
+    "munich_photo3.jpeg",
+    "munich_photo4.jpeg",
+    "munich_photo5.webp"
+  ],
+  "Würzburg": [
+    "wurzburg_photo1.jpg",
+    "wurzburg_photo2.jpg",
+    "wurzburg_photo3.jpg",
+    "wurzburg_photo4.jpg",
+    "wurzburg_photo5.jpg"
+  ],
+  "Nuremberg": [
+    "nuremberg_photo1.jpg",
+    "nuremberg_photo2.jpg",
+    "nuremberg_photo3.jpg",
+    "nuremberg_photo4.jpg",
+    "nuremberg_photo5.jpg"
+  ],
+  "Salzburg": [
+    "salzburg_photo1.jpeg",
+    "salzburg_photo2.jpeg",
+    "salzburg_photo3.jpeg",
+    "salzburg_photo4.jpg",
+    "salzburg_photo5.jpg"
+  ],
+  "Berchtesgaden": [
+    "berchtesgaden_photo1.jpg",
+    "berchtesgaden_photo2.jpg",
+    "berchtesgaden_photo3.jpg",
+    "berchtesgaden_photo4.jpg",
+    "berchtesgaden_photo5.jpg"
+  ],
+  "Vienna": [
+    "vienna_photo1.jpg",
+    "vienna_photo2.jpg",
+    "vienna_photo3.jpg",
+    "vienna_photo4.jpg",
+    "vienna_photo5.jpg",
+    "vienna_photo6.jpg",
+    "vienna_photo7.jpg",
+    "vienna_photo8.jpg"
+  ],
+  "Prague": [
+    "prague_photo1.jpg",
+    "prague_photo2.jpg",
+    "prague_photo3.jpg",
+    "prague_photo4.jpg",
+    "prague_photo5.jpg",
+    "prague_photo6.jpg",
+    "prague_photo7.jpg",
+    "prague_photo8.jpg"
+  ],
+  "Dresden": [
+    "dresden_photo1.jpg",
+    "dresden_photo2.jpg",
+    "dresden_photo3.jpg"
+  ],
+  "Berlin": [
+    "berlin_photo1.jpg",
+    "berlin_photo2.jpg",
+    "berlin_photo3.jpg",
+    "berlin_photo4.jpg",
+    "berlin_photo5.jpg",
+    "berlin_photo6.jpg",
+    "berlin_photo7.jpg",
+    "berlin_photo8.jpg"
+  ],
+  "London": [
+    "london_photo1.jpg",
+    "london_photo2.jpg",
+    "london_photo3.jpg",
+    "london_photo4.jpg",
+    "london_photo5.jpg",
+    "london_photo6.jpg",
+    "london_photo7.jpg",
+    "london_photo8.jpg",
+    "london_photo9.jpg",
+    "london_photo10.jpg"
+  ],
+  "Paris": [
+    "paris_photo1.jpg",
+    "paris_photo2.jpg",
+    "paris_photo3.jpg",
+    "paris_photo4.jpg",
+    "paris_photo5.jpg",
+    "paris_photo6.jpg",
+    "paris_photo7.jpg",
+    "paris_photo8.jpg",
+    "paris_photo9.jpg",
+    "paris_photo10.jpg",
+    "paris_photo11.jpg",
+    "paris_photo12.jpg"
+  ],
+  "Lyon": [
+    "lyon_photo1.jpg",
+    "lyon_photo2.jpg",
+    "lyon_photo3.jpg",
+    "lyon_photo4.jpg",
+    "lyon_photo5.jpg"
+  ],
+  "Venice": [
+    "venice_photo1.jpg",
+    "venice_photo2.jpg",
+    "venice_photo3.jpg",
+    "venice_photo4.jpg",
+    "venice_photo5.jpg",
+    "venice_photo6.jpg"
+  ],
+  "Padua": [
+    "padua_photo1.jpg",
+    "padua_photo2.jpg",
+    "padua_photo3.jpg",
+    "padua_photo4.jpg",
+    "padua_photo5.jpg"
+  ],
+  "Florence": [
+    "florence_photo1.jpg",
+    "florence_photo2.jpg",
+    "florence_photo3.jpg",
+    "florence_photo4.jpg",
+    "florence_photo5.jpg",
+    "florence_photo6.jpg",
+    "florence_photo7.jpg"
+  ],
+  "Rome": [
+    "rome_photo1.jpg",
+    "rome_photo2.jpg",
+    "rome_photo3.jpg",
+    "rome_photo4.jpg",
+    "rome_photo5.jpg",
+    "rome_photo6.jpg",
+    "rome_photo7.jpg",
+    "rome_photo8.jpg",
+    "rome_photo9.jpg",
+    "rome_photo10.jpg",
+    "rome_photo11.jpg",
+    "rome_photo12.jpg"
+  ],
+  "Antwerp": [
+    "antwerp_photo1.webp",
+    "antwerp_photo2.webp",
+    "antwerp_photo3.webp",
+    "antwerp_photo4.webp",
+    "antwerp_photo5.webp"
+  ]
+}

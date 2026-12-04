@@ -1,0 +1,555 @@
+{
+  "_city": "ROME",
+  "photos": [
+    "rome_photo1.webp",
+    "rome_photo2.webp",
+    "rome_photo3.webp",
+    "rome_photo4.webp",
+    "rome_photo5.webp",
+    "rome_photo6.webp",
+    "rome_photo7.webp",
+    "rome_photo8.webp",
+    "rome_photo9.webp",
+    "rome_photo10.webp",
+    "rome_photo11.webp",
+    "rome_photo12.webp"
+  ],
+  "transportApps": {
+    "local": "Moovit for routing (the ATAC app is weak); tap a contactless card at the metro and on buses. FREE NOW + itTaxi for taxis.",
+    "rail": "Trenitalia for the Leonardo Express."
+  },
+  "souvenirs": [
+    "Antique print or engraving of Rome",
+    "Leather gloves (Sermoneta)"
+  ],
+  "guides": [
+    {
+      "label": "NYT Guide ↗",
+      "url": "https://www.nytimes.com/interactive/2026/travel/rome-italy-guide.html"
+    },
+    {
+      "label": "Things to do ↗",
+      "url": "https://www.nytimes.com/interactive/2022/12/01/travel/things-to-do-rome.html"
+    }
+  ],
+  "act": 7,
+  "trainRegion": 3,
+  "staysRegion": 3,
+  "name": "Rome",
+  "country": "it",
+  "start": "2026-10-03",
+  "nights": 5,
+  "lat": 41.9028,
+  "lng": 12.4964,
+  "arrival": "🚄 →Rome",
+  "weather": {
+    "tempRange": "53–74°F",
+    "type": "Mostly sunny, occasional showers",
+    "sunrise": "7:11am",
+    "sunset": "6:46pm"
+  },
+  "language": {
+    "native": "Italian",
+    "nativePct": 85,
+    "englishPct": 38
+  },
+  "hub": true,
+  "description": "Rome began, by tradition, in 753 BC as a cluster of villages on the hills above the Tiber, and has been continuously inhabited ever since — some 2,700 years, first as the capital of an empire that ruled the Mediterranean world for five centuries, then as the seat of Western Christianity for fifteen more. You walk through all of it at once: the Forum, the Colosseum, and the Pantheon from antiquity; St. Peter's, the Vatican, and the Sistine Chapel from the papacy that made Rome the center of Renaissance and Baroque art; and three thousand years of layers in between. No other city on earth stacks its history quite so densely. <br><br>General Rome advice: this is a city where the best stuff is often unplanned. Rome has hundreds of churches, and a huge number of them are free, almost always open (roughly 7am–7pm, often closed for a few hours at midday), and contain genuine masterpieces — a Caravaggio in a side chapel, a Cosmatesque floor, a gilded ceiling — with nobody else inside. Whenever you're walking between two 'real' stops and pass an interesting facade, just push the door open and look. A few worth actively detouring for beyond the ones already scheduled: Santa Maria sopra Minerva (Gothic interior, Bernini's elephant obelisk outside, near the Pantheon), San Luigi dei Francesi (three Caravaggios, free, near Navona), and Sant'Ignazio (a fake painted dome, lie down on the marble disc in the floor and look up). Carry small coins for the light boxes that illuminate the art. Don't over-schedule — Rome rewards getting pleasantly lost in the centro storico more than almost any other city on this trip.",
+  "highlights": [
+    "Colosseum + Forum",
+    "Vatican Museums",
+    "Sistine Chapel",
+    "Borghese Gallery",
+    "Pantheon",
+    "Trastevere",
+    "Trajan's Markets & Forum",
+    "Baths of Caracalla",
+    "Largo di Torre Argentina",
+    "Theatre of Marcellus & Forum Boarium",
+    "Aventine Hill (Sant'Alessio terrace, orange garden)",
+    "San Clemente",
+    "Tempietto del Bramante"
+  ],
+  "specialHighlights": [
+    "Day trip: Orvieto",
+    "Day trip: Ostia Antica",
+    "Domus Aurea (weekend, advance booking)",
+    "Centrale Montemartini",
+    "Appian Way & catacombs",
+    "Pyramid of Cestius & Protestant Cemetery",
+    "Stadium of Domitian (under Piazza Navona)",
+    "Palazzo Altemps",
+    "Domus Romane di Palazzo Valentini",
+    "Quartiere Coppedè",
+    "EUR & Palazzo della Civiltà Italiana",
+    "Galleria Doria Pamphilj",
+    "Villa Farnesina"
+  ],
+  "leg": {
+    "mode": "🚄",
+    "route": "Florence → Rome",
+    "detail": "Firenze Campo Marte",
+    "duration": "1h30m",
+    "fee": "$18",
+    "feeSub": "reservation",
+    "when": "10:06–11:36",
+    "urgency": "later",
+    "note": "",
+    "booked": "Train #: FA 8551"
+  },
+  "hotel": {
+    "neighborhood": "Trastevere",
+    "bookedTotal": "940",
+    "currency": "$",
+    "picks": [
+      {
+        "name": "Arco del Lauro",
+        "desc": "Bed & Breakfast",
+        "price": "",
+        "address": "Via dell'Arco De' Tolomei, 29, 00153 Roma RM, Italy",
+        "links": [
+          {
+            "url": "https://www.arcodellauro.it"
+          }
+        ]
+      }
+    ],
+    "note": "<strong>Laundry — on-site at the B&B</strong><br>Flat rate per load<br>Washing machine and dryer in-house — the best deal of the trip. Lorenza confirmed they'll help. Just ask at check-in to arrange a time. No need to go anywhere."
+  },
+  "plan": [
+    {
+      "date": "2026-10-03",
+      "activities": [
+        {
+          "name": "Arrive Rome · train from Florence",
+          "time": "10:06",
+          "endTime": "11:36",
+          "cost": "",
+          "desc": "FA 8551 out of Firenze Campo di Marte 10:06, into Termini 11:36. Taxi to Arco del Lauro (or the FREE NOW app). The B&B is on a silent lane behind Piazza in Piscinula."
+        },
+        {
+          "name": "(TBD) Centro storico first walk: Navona → Campo de' Fiori",
+          "time": "14:00",
+          "endTime": "17:15",
+          "cost": "",
+          "desc": "Sant'Eustachio il Caffè for a gran caffè, then Piazza Navona and Campo de' Fiori. Walk past the Pantheon's portico but don't go in — it's booked for 09:00 on Oct 6. Cross Ponte Sisto on foot. Trevi is a 5-minute detour if the legs allow, otherwise catch it later in the week. Back across the river by 17:15 for the Gianicolo climb."
+        },
+        {
+          "name": "(TBD) Gianicolo sunset — Tempietto, Acqua Paola, Garibaldi monument",
+          "time": "17:15",
+          "endTime": "19:15",
+          "cost": "",
+          "desc": "Three stops climbing Via Garibaldi out of Trastevere: the Tempietto del Bramante in the courtyard of San Pietro in Montorio (1502, free, 10 min), the Fontana dell'Acqua Paola terrace, then Piazzale Garibaldi for the full-city panorama. ~25 min on foot from Piazza Sant'Egidio, or bus 115. Sunset 18:46. CHECK TEMPIETTO HOURS FIRST — shorter in the off-season, possibly shut by ~18:00 in October; do it earlier in the week if so. Leave the top by ~19:05 for the 19:30 table."
+        },
+        {
+          "name": "Dinner: Antica Osteria Rugantino (booked)",
+          "time": "19:30",
+          "endTime": "21:00",
+          "cost": "40",
+          "desc": "✓ Booked — 19:30, Via della Lungaretta 54, Trastevere. Straight down off the Gianicolo, ~10 min from the bottom of Via Garibaldi and a few minutes from the B&B. Roman trattoria standards — the four pastas, fried starters. Early by Roman standards, which is what the sunset climb buys you."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-04",
+      "activities": [
+        {
+          "name": "Day trip: Ostia Antica — free Sunday",
+          "time": "08:15",
+          "endTime": "13:45",
+          "cost": "0",
+          "desc": "The intact port city of ancient Rome — warehouses, apartment blocks, baths and a standing theatre, with a fraction of Pompeii's crowds. Roma-Lido train from Piramide (Metro B, normal metro tap), ~30 min, every ~15 min. Walk the Decumanus Maximus to the theatre, the Piazzale delle Corporazioni mosaics, the Baths of Neptune, the Thermopolium and the Capitolium. DOWNLOAD A GEOLOCATED AUDIO TOUR BEFORE YOU GO, while you still have wifi — the site is enormous and almost entirely unlabeled; get one keyed to Ostia's numbered markers. FREE TODAY under Domenica al Museo — no ticket, no booking, walk straight in — but be at the gate for the 08:30 opening, because it's the busiest Sunday of the month. The site closes 18:30 through Oct 24. The Ostiense Museum inside the park is closed on free Sundays. Real shoes, water, sun cover; uneven ground, little shade."
+        },
+        {
+          "name": "Lunch in Testaccio",
+          "time": "14:15",
+          "endTime": "15:15",
+          "cost": "18",
+          "desc": "Roma-Lido back to Piramide puts you at the edge of Testaccio. Mercato Testaccio (Via Beniamino Franklin, open till ~15:00 on Sundays) for a Mordi e Vai panino, or Trapizzino at Via Giovanni Branca 88. The one genuinely working-class Roman food neighbourhood on the itinerary, and it's a five-minute walk from the station."
+        },
+        {
+          "name": "Baths of Caracalla — free Sunday",
+          "time": "15:30",
+          "endTime": "17:00",
+          "cost": "0",
+          "desc": "Viale delle Terme di Caracalla 52, ~12 min on foot from Testaccio. The 3rd-c. imperial bath complex at near-full height — vaults, mosaic floors, and the scale that makes the Forum's ruins look modest. Free today under the same state-museum scheme; walk-in, no booking. Leave by 17:00 for the bus 118 or the ~25-min walk to Trastevere."
+        },
+        {
+          "name": "Mass at Santa Maria in Trastevere",
+          "time": "17:30",
+          "endTime": "18:30",
+          "cost": "",
+          "desc": "Sunday evening Mass (17:30) at Santa Maria in Trastevere, one of Rome's oldest churches, lit by its 12th-c. golden apse mosaics. Right on the piazza at the heart of the neighbourhood, a 2-min walk from the B&B and on the way to the Gianicolo climb."
+        },
+        {
+          "name": "Aventine dusk — Sant'Alessio",
+          "time": "18:30",
+          "endTime": "19:45",
+          "cost": "",
+          "desc": "The terrace beside Santi Bonifacio e Alessio, a couple of hundred metres along the Aventine crest from the orange garden — the same westward view over the Tiber, Trastevere and St. Peter's, without the sunset crowd that garden collects. Timed for blue hour just after the 18:44 sunset. Straight from Mass, ~25 min: downriver through Trastevere, over Ponte Palatino or Isola Tiberina, up Clivo dei Publicii. Free. Santa Sabina is on this same street but needs daylight and shuts at 18:00 — save it for Oct 7. 10-min downhill walk into Testaccio if you'd rather eat there. IF THE TERRACE IS GATED or the view has grown in, Parco Savello's orange garden is 3 min further along Via di Santa Sabina and open till ~20:00."
+        },
+        {
+          "name": "Dinner: Salumeria con Cucina Roscioli (booked)",
+          "time": "21:30",
+          "endTime": "23:00",
+          "cost": "",
+          "desc": "✓ Booked — 21:30, Via dei Giubbonari 21, near Campo de' Fiori. Carbonara plus a cured-meat plate from the case. NOTE: the food picks list Roscioli as closed Sundays — confirm the booking day with the restaurant."
+        },
+        {
+          "name": "Centro storico night wander",
+          "time": "23:00",
+          "endTime": "00:00",
+          "cost": "",
+          "desc": "Walk off dinner through the lit-up historic center. From Roscioli it's a few minutes to Campo de' Fiori, then Piazza Navona (Bernini's fountains, far quieter late), the Pantheon's portico, and if the legs allow, Trevi at its emptiest. Finish with the ~25-min walk back across Ponte Sisto to Trastevere. Nothing to book."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "activities": [
+        {
+          "name": "Vatican Museums + Sistine Chapel (booked)",
+          "time": "08:00",
+          "endTime": "12:30",
+          "cost": "29",
+          "desc": "Booked the 08:00 entry, on a MONDAY — open (closed Sundays) and without Wednesday's audience crowds. Route discipline: Pinacoteca (Raphael's Transfiguration, Caravaggio's Deposition) → Raphael Rooms → Sistine, where you take a wall seat and give it 30 minutes. Exit via the Bramante staircase. Order #: 2L2NFLC419XTF1WGT1"
+        },
+        {
+          "name": "(TBD) Late lunch Borgo + Castel Sant'Angelo exterior",
+          "time": "12:45",
+          "endTime": "13:45",
+          "cost": "15",
+          "desc": "Pizza al taglio at Bonci's Pizzarium (15-min walk) or a Borgo Pio trattoria, then the river past Castel Sant'Angelo and the Bernini angels. Eat fast — the Scavi meeting point wants you by 14:00. SCAVI PREP, BEFORE LEAVING THE B&B: no backpacks, large bags or cameras in the necropolis, and no left-luggage on the Vatican side — small bag or pockets only. Carry ID. Dress code enforced: knee-length trousers, shoulders covered."
+        },
+        {
+          "name": "Scavi tour — Vatican Necropolis (booked)",
+          "time": "14:30",
+          "endTime": "15:30",
+          "cost": "20",
+          "desc": "Guided hour through the pagan street of tombs excavated under the basilica in the 1940s, ending at the Red Wall and the niche the Vatican identifies as Peter's, directly under the baldacchino. Confirmed by the Fabbrica di San Pietro: 14:30–15:30, ~12 people. QR on the phone, printed backup. BE AT THE MEETING POINT BY 14:00 — Via Paolo VI entrance, left side of the colonnade facing the basilica, through the State Police check to the Swiss Guard gate; latecomers refused, no refund. Narrow, humid, no photography. Exits into the Grottoes, inside the security perimeter, two minutes from the dome entrance."
+        },
+        {
+          "name": "Dome climb — stairs (booked)",
+          "time": "15:45",
+          "endTime": "16:45",
+          "cost": "17",
+          "desc": "551 steps up, past an interior gallery that looks straight down into the nave with the mosaics at arm's length. Cupola con Scale, booking code TIE-888667, Blue Sobieski route. TIMING CONFLICT: booked 15:30, but the Scavi doesn't release you until 15:30, so you'll arrive ~15:45 — the queue is flow-managed rather than a hard clock-in, so 15 minutes late is usually fine; email TIE to move it to 16:00 if you want it airtight. Coming up out of the Grottoes means no second security queue. (Cost is an estimate — confirm what you paid.)"
+        },
+        {
+          "name": "St. Peter's Basilica — roam (booked entry)",
+          "time": "16:45",
+          "endTime": "17:30",
+          "cost": "0",
+          "desc": "Michelangelo's Pietà, Bernini's baldacchino over the confessio that opens down toward the tomb you stood beside at 15:00, the Cathedra Petri, and the nave floor markers comparing other cathedrals. Same booking code TIE-888667 (Sobieski light blue) — flow-managed, so using it after the dome is fine. The descent puts you back at the atrium; lines are short late afternoon. Out by ~17:30 to leave the castle its block, or stretch this and drop the castle."
+        },
+        {
+          "name": "(TBD) Castel Sant'Angelo — inside",
+          "time": "17:45",
+          "endTime": "18:25",
+          "cost": "16",
+          "desc": "Hadrian's mausoleum turned papal fortress — the spiral ramp up through the tomb, the papal apartments, the Passetto escape corridor, and the best rooftop terrace in Rome. 10-min walk down Via della Conciliazione. Tickets at the door. Give it 40 min: the ramp and the terrace, skipping the papal apartments. Be out by 18:25 for the 19:00 table in Trastevere. Last entry is ~1h before the 19:30 close, so if the basilica runs long, come straight here. Cross Ponte Sant'Angelo after for the angels, then taxi (~10 min) or walk (~30 min) to Trastevere. Skip it if the necropolis plus 551 steps have finished you."
+        },
+        {
+          "name": "Vista Trastevere Roof Bar & Restaurant (booked)",
+          "time": "19:00",
+          "endTime": "21:00",
+          "cost": "",
+          "desc": "✓ BOOKED 19:00, Monday. Rooftop bar and restaurant in Trastevere."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "activities": [
+        {
+          "name": "Pantheon (booked)",
+          "time": "09:00",
+          "endTime": "09:45",
+          "cost": "5",
+          "desc": "✓ BOOKED 09:00 timed entry. Hadrian's rebuild, c. 125 AD, and still the largest unreinforced concrete dome on earth. Stand under the oculus, then find Raphael's tomb on the left. Bring ID. Sant'Eustachio il Caffè is two blocks away if you get there early. Santa Maria sopra Minerva (Bernini's elephant out front) is right behind, 5 minutes if you're ahead of the clock."
+        },
+        {
+          "name": "Roman Forum + Palatine",
+          "time": "10:00",
+          "endTime": "11:30",
+          "cost": "0",
+          "desc": "~15 min on foot down Via del Corso and past the Vittoriano to the Largo della Salara Vecchia entrance on Via dei Fori Imperiali. Uses the Forum/Palatine entry on ticket SPCO4ZKB5BJL7W37. Walk the Sacred Way to the Arch of Titus, then go up the Palatine. Its southwest corner looks down on the Circus Maximus. Leave by 11:30 and walk to Trajan's Markets, about 10 min. The Full Experience ticket comes with a second Forum/Palatine entry, valid Oct 5–7, if you want another go another day."
+        },
+        {
+          "name": "Trajan's Markets & Museo dei Fori Imperiali",
+          "time": "11:40",
+          "endTime": "12:30",
+          "cost": "14",
+          "desc": "Via Quattro Novembre 94, ~10 min from the Forum exit. It's a multi-level brick complex with terraces looking straight down onto the Imperial Fora, and the best-preserved piece of Roman commercial architecture anywhere. Open till 19:30. ~€13. It's a civic museum, not a state one, and isn't covered by the Colosseum tickets. The terrace views over the Fora are free from Via Alessandrina."
+        },
+        {
+          "name": "Lunch on the go",
+          "time": "12:30",
+          "endTime": "13:30",
+          "cost": "12",
+          "desc": "A panino or pizza al taglio from the Monti edge, up Via Cavour or Via del Colosseo, eaten on the walk to the Colosseum. Skip the tourist cafés facing the amphitheatre. You need to be at the gate by 13:45."
+        },
+        {
+          "name": "Colosseum Full Experience — underground + arena (booked)",
+          "time": "14:15",
+          "endTime": "15:45",
+          "cost": "24",
+          "desc": "✓ BOOKED 14:15, ticket SPCO7LVD5ZJPBLAA, booking GPCOQBYX67KQAZ5D, Full Experience with Sotterranei (underground), €24. BE AT THE ENTRANCE BY 13:45. The ticket asks for 30 min early, ID is checked and it's one entry only. Once inside, GO STRAIGHT TO THE UNDERGROUND MEETING POINT, because that part runs at the booked time. You get 90 min in total: the hypogeum where the animals and gladiators waited, then out onto the reconstructed arena floor, looking up at the levels above. No backpacks."
+        },
+        {
+          "name": "San Clemente + San Pietro in Vincoli",
+          "time": "15:55",
+          "endTime": "16:40",
+          "cost": "10",
+          "desc": "San Clemente is 5 minutes east of the Colosseum. A 12th-c. basilica sits on a 4th-c. church, which sits on a Roman house and a Mithraic temple. It's ~€10 for the lower levels and open Tuesdays till 18:00. Give it 30 min, then 10 min uphill to San Pietro in Vincoli for Michelangelo's Moses (free, a quick look)."
+        },
+        {
+          "name": "Taxi to hotel, shower and change",
+          "time": "16:40",
+          "endTime": "17:35",
+          "cost": "",
+          "desc": "Taxi from San Pietro in Vincoli to Arco del Lauro, ~15–20 min (FREE NOW or itTaxi). Shower and change from about 17:00. Taxi back to Monti at 17:35 for the 18:15 rooftop."
+        },
+        {
+          "name": "Casa Monti Rooftop (booked)",
+          "time": "18:15",
+          "endTime": "19:45",
+          "cost": "",
+          "desc": "✓ BOOKED 18:15, Tuesday. Rooftop reservation in Monti."
+        },
+        {
+          "name": "Walk to dinner via Largo Argentina",
+          "time": "19:45",
+          "endTime": "20:00",
+          "cost": "0",
+          "desc": "Fifteen minutes downhill to Largo di Torre Argentina: Caesar's assassination site, now a cat sanctuary. Look down on the temples from street level, free. Grano is a 5-minute walk from there."
+        },
+        {
+          "name": "(TBD) Dinner: Grano Trattoria",
+          "time": "20:00",
+          "endTime": "21:45",
+          "cost": "40",
+          "desc": "Roman cooking and pizza on a side street off Piazza del Gesù, and the carbonara is the reason to go. Via Celsa 7/B. BOOKING OPENS 1 MONTH AHEAD — SET A REMINDER FOR SEP 6, 2026; +39 06 8595 9152 or granotrattoria.com. 5-min walk from Largo di Torre Argentina."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "activities": [
+        {
+          "name": "(TBD) Ara Pacis + Mausoleum of Augustus",
+          "time": "09:30",
+          "endTime": "11:00",
+          "cost": "18",
+          "desc": "Start north of the centro — bus or a 30-min walk from Trastevere. Meier's glass pavilion over Augustus's Altar of Peace: Roman relief carving at its peak, 9 BC, in the city's best modern building. The restored Mausoleum of Augustus is next door on the same piazza."
+        },
+        {
+          "name": "(TBD) Spanish Steps + lunch near the Corso",
+          "time": "11:15",
+          "endTime": "12:30",
+          "cost": "20",
+          "desc": "Ten minutes east from the Ara Pacis. Up the Spanish Steps (quieter on a Wednesday midday than at dusk), then lunch around the Corso or Via della Croce. Leave by 12:30 — it's a 25-min walk from the top of the Steps through the Pincio and Villa Borghese park to the gallery, and the entry slot is hard."
+        },
+        {
+          "name": "Galleria Borghese (booked)",
+          "time": "13:00",
+          "endTime": "15:00",
+          "cost": "18",
+          "desc": "The greatest Bernini room on earth — Apollo and Daphne, the Rape of Proserpina, David — plus six Caravaggios. ✓ BOOKED Wed Oct 7, IN 13:00 / OUT 15:00. TicketOne stampa@casa, order #1302179923, code WHAFL53N, ticket ID 0563912935. Valid on the phone (brightness up) or as an A4 print; single entry, dead after the first scan. Piazzale Scipione Borghese 5. Arrive ~15 min early — print-at-home holders skip the ticket office for the entrance check — and expect to be cleared out at 15:00. Ground-floor sculpture first, Pinacoteca second."
+        },
+        {
+          "name": "(TBD) Villa Borghese gardens → Pincio → Piazza del Popolo",
+          "time": "15:00",
+          "endTime": "16:30",
+          "cost": "",
+          "desc": "Walk the park west and downhill past the Casina Valadier to the Pincio terrace, then down the ramps into Piazza del Popolo. Santa Maria del Popolo on the piazza has two free Caravaggios (Cerasi Chapel, left of the altar). The Via del Corso shopping block starts right from the piazza."
+        },
+        {
+          "name": "(TBD) Clothes shopping — Via del Corso + Tridente",
+          "time": "16:30",
+          "endTime": "17:45",
+          "cost": "200",
+          "desc": "New menswear, starting where the Pincio walk ends. VIA DEL CORSO runs south from Piazza del Popolo with mid-range Italian and European labels. VIA DEL BABUINO and the side streets toward Piazza di Spagna go upmarket. RINASCENTE (Via del Tritone 61) is 10 minutes off the Corso. Ask for TAX-FREE FORMS (over €70) and stamp them at FCO on Oct 8 BEFORE bag drop. Wrap up by 17:45 for the rooftop drink at Cielo, then the 20:00 dinner at Alla Rampa."
+        },
+        {
+          "name": "Cielo Rooftop Bar",
+          "time": "18:00",
+          "endTime": "19:30",
+          "cost": "",
+          "desc": "Aperitivo above the city before the final dinner, timed for the golden hour. Leave by ~19:30 for the 20:00 table at Alla Rampa. Check opening hours and whether they take reservations before heading over."
+        },
+        {
+          "name": "Dinner: Alla Rampa (booked)",
+          "time": "20:00",
+          "endTime": "21:30",
+          "cost": "45",
+          "desc": "✓ Booked — 20:00, Wednesday. Final dinner in Rome, after the rooftop drink. Pack tonight — a ~06:35 Leonardo Express to FCO for the 10:00 departure, and fast track covers security but not bag drop, so the early start stands."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "activities": [
+        {
+          "name": "Depart Rome → Chicago · flight",
+          "time": "10:00",
+          "endTime": "",
+          "cost": "16",
+          "desc": "AA 111 FCO → ORD, wheels up 10:00, ~10h30 in the air, landing Chicago 13:30 local — seven time zones, so it has no single-clock window. Take an earlier Leonardo Express — ~06:35 from Roma Termini (32 min, every 15 min) → FCO by ~07:10. That leaves ~2h50 before the 10:00 AA 111 (FCO/AA advise ~3h; check-in closes 60–90 min prior). ✓ FAST TRACK BOUGHT at FCO — it's the priority security lane only, not AA check-in or bag drop, so a checked bag still sets the arrival time. The 07:20 train now works as a fallback instead of a risk, but keep the 06:35 if you're checking a bag."
+        }
+      ]
+    }
+  ],
+  "consider3": {
+    "label": "Castle · upgrade the exterior visit",
+    "title": "Castel Sant'Angelo — go inside",
+    "verdict": "yes",
+    "verdictText": "Now in the plan",
+    "text": "Taken: the interior is now scheduled for 17:45–19:15 on Oct 5, straight off the Basilica (pushed later to make room for the Scavi tour — last entry is ~18:30, so it's tight but it fits). Hadrian's mausoleum turned papal fortress — the spiral ramp, papal apartments, the Passetto escape corridor to the Vatican, ending on a terrace with the best rooftop view in Rome. Central, quick, manageable queues, and no advance booking needed (tickets at the door)."
+  },
+  "consider4": {
+    "label": "Castle · day trip from Rome",
+    "title": "Castello Orsini-Odescalchi, Bracciano",
+    "verdict": "maybe",
+    "verdictText": "If a day opens",
+    "text": "A fairy-tale lakeside medieval castle ~40 min by regional train northwest of Rome — fully furnished, privately owned, dramatically intact, far quieter than anything in the city. A half-day escape from the city crowds. Your Rome days are tightly booked with timed entries, so this only fits if a slot frees up."
+  },
+  "food": {
+    "intro": "<p>Roman cooking is bold, simple and pasta-centric, built on the famous four: <strong>carbonara</strong>, <strong>cacio e pepe</strong>, <strong>amatriciana</strong> and <strong>gricia</strong> — all guanciale, pecorino and technique, no cream in sight. Around them: fried starters like <strong>supplì</strong> (rice croquettes) and <strong>carciofi</strong> (artichokes, done Roman or Jewish-style), and pizza <strong>al taglio</strong> sold by weight for a cheap lunch.</p><p>The traditional <strong>trattoria</strong> is the place to eat, often with a handwritten daily menu and a per-person <em>coperto</em>. Romans dine late — kitchens get going around 20:00–20:30 — and build a meal across courses, though no one minds if you just have a pasta. Cap the night with gelato from a place that keeps it in covered metal tins, a sign it's made fresh rather than pumped full of air.</p>",
+    "picks": [
+      {
+        "type": "Dinner",
+        "name": "Salumeria Roscioli",
+        "venue": "Salumeria/Restaurant",
+        "reserve": "book",
+        "order": "Carbonara + a cured-meat plate from the case",
+        "desc": "Ask for the counter seats facing the deli case: the solo seat in Rome, lively, great carbonara and salumi. 12:30–16:00 & 19:00–23:30, closed Sun. Books up, so reserve the moment the window opens (sister Rimessa Roscioli if full).",
+        "price": "$$$",
+        "address": "Via dei Giubbonari 21, 00186 Roma (near Campo de' Fiori), Italy",
+        "links": []
+      },
+      {
+        "type": "Dinner",
+        "name": "Pianostrada",
+        "venue": "Restaurant",
+        "reserve": "book",
+        "order": "Sit at the counter and order off the day's board",
+        "desc": "Counter seats face a busy open kitchen. Modern Roman food and one of the more fun rooms in the city; easy to eat alone at the bar. Book the counter.",
+        "price": "$$",
+        "address": "Via delle Zoccolette 22, 00186 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Pizzarium Bonci",
+        "venue": "Pizzeria al Taglio",
+        "reserve": "walkin",
+        "order": "Pizza al taglio, cut and sold by weight",
+        "desc": "Gabriele Bonci's standing-room pizza al taglio near the Vatican. Chaotic in a good way, and nobody's at a table anyway. Pair it with the Vatican morning.",
+        "price": "$",
+        "address": "Via della Meloria 43, 00136 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Lunch",
+        "name": "Mordi e Vai (Mercato di Testaccio)",
+        "venue": "Mercato",
+        "reserve": "walkin",
+        "order": "Allesso di scottona (boiled beef) panino",
+        "desc": "The Roman-offal-and-braise panino stall in the Testaccio market; eat standing among locals at lunch. Market stalls wind down by mid-afternoon; check Sunday hours before the Oct 4 Testaccio lunch.",
+        "price": "$",
+        "address": "Mercato di Testaccio, Via Beniamino Franklin, 00153 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Wine",
+        "name": "Il Goccetto",
+        "venue": "Enoteca",
+        "reserve": "walkin",
+        "order": "A glass off the chalkboard + a salumi plate",
+        "desc": "A tiny, packed \"vino e olio\" wine bar near Campo de' Fiori with a frescoed ceiling; regulars three-deep at the bar. Good for an early-evening glass on your own before dinner.",
+        "price": "$$",
+        "address": "Via dei Banchi Vecchi 14, 00186 Roma (near Campo de' Fiori), Italy",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Sant'Eustachio il Caffè",
+        "venue": "Caffè",
+        "reserve": "walkin",
+        "order": "Gran caffè, at the bar",
+        "desc": "Arguably the best espresso in Rome · near the Pantheon · stand at the bar · order gran caffè",
+        "price": "$",
+        "address": "Piazza di Sant'Eustachio 82, 00186 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Drinks",
+        "name": "Freni e Frizioni",
+        "venue": "Bar",
+        "order": "A cocktail + the free aperitivo spread (7–9pm)",
+        "desc": "Trastevere aperitivo institution · former mechanic's workshop · enormous spread of free snacks with every drink at aperitivo hour (7–9pm)",
+        "price": "$$",
+        "address": "Via del Politeama 4-6, 00153 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Treat",
+        "name": "Otaleg",
+        "venue": "Gelateria",
+        "reserve": "walkin",
+        "order": "Artisanal gelato — go for the pistachio",
+        "desc": "'Gelato' spelled backwards · Trastevere lab-gelateria · seasonal, inventive flavours and a flawless pistachio · a real cut above",
+        "price": "$",
+        "address": "Via di San Cosimato 14a, 00153 Roma, Italy",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "The Jerry Thomas Speakeasy",
+        "venue": "Speakeasy",
+        "reserve": "book",
+        "order": "A historic gin or rum classic",
+        "desc": "Rome's craft-cocktail godfather behind an unmarked door: reservation + daily password from their website, a small membership fee, no vodka, cash only; Tue–Sat from 22:00. (Their Trastevere \"Bar Room\" at Via del Moro 10 is the closer-to-base sibling.)",
+        "price": "$$$",
+        "address": "Vicolo Cellini 30, 00186 Roma (near Campo de' Fiori), Italy",
+        "links": []
+      },
+      {
+        "type": "Cocktails",
+        "name": "Drink Kong",
+        "venue": "Cocktail Bar",
+        "reserve": "walkin",
+        "order": "Tell them bitter/dry/sweet and let them run",
+        "desc": "Rome's most acclaimed modern bar, a Blade-Runner-lit Monti space with a Japanese lean and live music in the Jungle Room; go earlier on weekends.",
+        "price": "$$$",
+        "address": "Piazza di San Martino ai Monti 8, 00184 Roma (Monti), Italy",
+        "links": []
+      },
+      {
+        "type": "Coffee",
+        "name": "Tazza d'Oro",
+        "venue": "Caffè",
+        "reserve": "walkin",
+        "order": "Gran caffè at the bar, or granita di caffè con panna",
+        "desc": "The great espresso house beside the Pantheon and the classic counterpoint to your Sant'Eustachio; no seating, no fuss.",
+        "price": "$",
+        "address": "Via degli Orfani 84, 00186 Roma (Pantheon), Italy",
+        "links": []
+      }
+    ],
+    "note": "Romans eat late — dinner before 8pm marks you as a tourist. The four canonical pastas are <strong>carbonara, cacio e pepe, amatriciana, and gricia</strong> — if a Roman restaurant can't do these well, walk out. Aperitivo hour (7–9pm) with free snacks is the move before dinner. <strong>Gelato</strong>: look for 'artigianale' and avoid places with towering, brightly-colored mounds."
+  },
+  "legOut": {
+    "mode": "✈",
+    "route": "Rome → Chicago (ORD)",
+    "detail": "FCO→ORD",
+    "duration": "10h40m",
+    "fee": "$663",
+    "feeSub": "return",
+    "when": "10:00–13:30",
+    "urgency": "soon",
+    "note": "<strong>Leonardo Express from Roma Termini → FCO: 32 min,</strong> runs every 15 min. Fast track bought for FCO security.",
+    "booked": "Flight#: AA 111"
+  }
+}

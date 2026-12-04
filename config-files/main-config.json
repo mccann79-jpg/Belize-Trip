@@ -1,0 +1,277 @@
+{
+  "_note": "SINGLE SOURCE OF TRUTH, split across files in config-files/: shared trip-wide blocks live here in main-config.json; each stop is its own file in config-files/NN_<slug>.json; trip-manifest.json lists those files in itinerary order. loadTripConfig() fetches and merges them at runtime — no build step. Edit a stop's date or nights and every tab updates. Placeholders {date:CityName}, {tripStart}, {tripEnd}, {totalNights}, {totalStops} work in any text field. Push to GitHub to go live.",
+  "_authoring": {
+    "_": "Conventions for anyone (human or AI) editing the config. Keys prefixed with _ are notes the renderer ignores. Make surgical edits — do not reflow or reformat a whole file. To add/remove a stop: add/remove its config-files/NN_<slug>.json file AND its entry in trip-manifest.json (the manifest's order, matching the NN_ prefixes, is what defines itinerary sequence).",
+    "stop": "Each stop (city) is one file in config-files/ (e.g. config-files/10_vienna.json) and has: `_city` (UPPERCASE label, find stops by this), `name`, `country`, `start` (YYYY-MM-DD), `nights`, a prose `description`, `highlights[]`, the inbound travel `leg`, `hotel`, day-by-day `plan[]`, `food` picks, and optional `consider`/`consider2`/`consider3` side-trip blocks (all three render). The `act`/`trainRegion`/`staysRegion` keys index into the shared arrays in main-config.json.",
+    "plan": "`plan[]` entries are grouped by date: {date, activities:[...]}. Each activity = {name, time (24h HH:MM), endTime, cost, desc}. Keep this shape — a name with no time/desc renders sparse next to the rest of the site. Days sort by date, activities by time. For a travel day, add a short departure-morning entry on the DEPARTING city dated to the next city's arrival (Paris→Lyon, Rome are examples). NAMING DRIVES THE CALENDAR: an entry matching `Depart …→…` or `Arrive …·…` is deliberately HIDDEN from the calendar, because the destination stop's own leg chip already draws that journey. Use that form ONLY for a hop between two actual stops. An intermediate hop with no stop of its own — Ghent→Brussels to reach the Köln train, or a day-trip train — must be named some other way (`Train to Bruxelles-Midi`), or it disappears from the day and leaves an unexplained free gap.",
+    "cost": "Per-person USD estimate feeding the live Activities total (the UI renders the number with a $ prefix). Plain number or numeric string; 0 or blank = free (no badge shown). Don't use placeholders — give a real estimate. Note: activity descriptions may still cite local euro prices for on-the-ground reference — that's fine; only this rollup figure is USD.",
+    "desc": "ONE SENTENCE saying what the thing is, then logistics only — and only the logistics that are actually needed. Street addresses, opening hours, prices, booking refs, transit tips (which side of the train), hard deadlines and closure warnings all belong. Atmospheric prose, art-history background and scene-setting do not: no second and third sentences of description. Put warnings and deadlines in CAPS so they stand out. Aim under ~400 characters; a desc runs longer only when it's genuinely all logistics (a booking with refs and a meeting point, a multi-leg transit route, a rules list).",
+    "food": "`food.picks[]` entries = {type (Dinner/Lunch/Wine/Coffee...), name, venue, reserve, order, desc, price ($-$$$), address, links[]}. `reserve`: 'book' (Reserve-ahead badge), 'walkin' (Walk-in badge), 'booked' (✓ Booked badge for a confirmed reservation).",
+    "transport": "The calendar's transport chip comes ONLY from a stop's `leg`; plan activities never generate one. So naming a train/flight inside a plan activity's desc is safe and will not duplicate the calendar event.",
+    "consistency": "A fact often lives in several places (description, highlights, food picks, notes.bookInAdvance, AND the day plan). When one changes, update all of them in the same pass; before overwriting existing detailed content, confirm it's intended rather than silently replacing it."
+  },
+  "pageTitle": "Europe — {tripStart} to {tripEnd}, 2026",
+  "_statsNote": "Hero cards. Edit the values (these are budget estimates, not derived from data).",
+  "eurailPassCost": "658",
+  "statAvgPerNight": "~€115",
+  "_timelineNote": "Booking urgency timeline. Use {date:CityName} to reference a stop's date — it auto-updates if you change the stop.",
+  "timelineNow": "<strong>Hofburg</strong> — Sisi Museum, Imperial Apartments and Silver Collection, {date:Vienna} 16:15 if it fits after the Treasury: fixed-admission-time ticket, book online, last admission 16:30. <strong>Porgy &amp; Bess</strong> Sep 8, 20:30 — the David Helbock Sousaphon Trio, small room, buy at porgy.at.",
+  "timelineSoon": "<strong>Belvedere</strong> (Vienna) — 09:00, Sep 9, timed entry. The last Vienna ticket outstanding.",
+  "timelineJuly": "Nothing outstanding — the Dresden stopover is a walk-up Altstadt block with no timed ticket in it.",
+  "timeline60Days": "Nothing outstanding — every train and flight from here is reserved: RJ 252 to Prague, RJ 382 up the Elbe to Dresden, the Eurostar to Paris, TGV 6611 to Lyon, EasyJet to Venice, the Frecciarossa legs through Bologna and Florence, and FA 8551 to Rome.",
+  "staysTimelineNow": "<strong>London</strong> (Sep 16–20, with parents) — the last stay without a booking.",
+  "staysTimelineSoon": "<strong>Vienna</strong> (Miiro Spittelberg), <strong>Prague</strong>, <strong>Berlin</strong> — booked and paid.",
+  "staysTimeline2Months": "<strong>Paris</strong> (Le Marais), <strong>Lyon</strong>, <strong>Venice</strong>, <strong>Florence</strong>, <strong>Rome</strong> — booked and paid.",
+  "staysTimelineFlexible": "<strong>Dresden</strong> and <strong>Bologna</strong> are same-day stops on the way to Berlin and Florence — no bed needed for either.",
+  "_actsNote": "Acts group stops in the Itinerary tab. Date range and nights are auto-computed from member stops. 'tagline' is whatever extra descriptor you want; the renderer combines: {dateRange} · {tagline} · {nights}",
+  "acts": [
+    {
+      "num": "I",
+      "title": "Netherlands",
+      "tagline": ""
+    },
+    {
+      "num": "II",
+      "title": "Belgium",
+      "tagline": ""
+    },
+    {
+      "num": "III",
+      "title": "Austria/Germany",
+      "tagline": ""
+    },
+    {
+      "num": "IV",
+      "title": "Czech Republic",
+      "tagline": ""
+    },
+    {
+      "num": "V",
+      "title": "Germany",
+      "tagline": ""
+    },
+    {
+      "num": "VI",
+      "title": "United Kingdom",
+      "tagline": ""
+    },
+    {
+      "num": "VII",
+      "title": "France",
+      "tagline": ""
+    },
+    {
+      "num": "VIII",
+      "title": "Italy",
+      "tagline": ""
+    }
+  ],
+  "_trainRegionsNote": "Groups of legs in the Trains tab. Date range auto-computed from member stops. Renderer combines: {dateRange} · {tagline}",
+  "trainRegions": [
+    {
+      "title": "Amsterdam→Berlin"
+    },
+    {
+      "title": "London"
+    },
+    {
+      "title": "France"
+    },
+    {
+      "title": "Italy"
+    }
+  ],
+  "_staysRegionsNote": "Date range auto-computed. Renderer: {dateRange} · {nights} · {tagline}",
+  "staysRegions": [
+    {
+      "title": "Amsterdam→Berlin"
+    },
+    {
+      "title": "London"
+    },
+    {
+      "title": "France"
+    },
+    {
+      "title": "Italy"
+    }
+  ],
+  "_planNote": "Per-day plans for the Itinerary tab. Each stop has a \"plan\" array of {date,name,cost} entries — one stub per day is pre-created. Fill in name (e.g. \"Colosseum tour\") and cost (number, e.g. \"18\"). Named entries show as a bulleted day-by-day list under the city AND as the event name on the Calendar. Costs roll up into the Activities total at the bottom of the Itinerary tab. Add or remove entries freely; blank ones are ignored.",
+  "_stopsNote": "One entry per city. Edit 'start' or 'nights' here and every reference everywhere updates. In leg.detail, use {date} for this stop's arrival date — it's added automatically if you omit it. 'weather' shows the typical temp range, conditions, and approx sunrise/sunset for that stop's dates on the Itinerary tab — edit tempRange/type/sunrise/sunset freely.",
+  "tripEnd": {
+    "date": "2026-10-08",
+    "label": "✈ FCO→ORD",
+    "lat": 41.8003,
+    "lng": 12.2389,
+    "country": "it",
+    "when": "10:00",
+    "transport": "FCO-ORD 10:00, flight AA 111 (~10h30, lands ORD 13:30 Chicago time). Leonardo Express from Roma Termini → FCO: 32 min."
+  },
+  "_homeNote": "Where the 'you are here' marker sits on the map before the trip starts and after it ends. During the trip it moves to whichever city that day belongs to. 'tz' is the clock the countdown runs on before departure; 'tripTimeZone' is the clock the marker runs on during the trip, so every viewer sees the same day whatever time zone their own device is in.",
+  "home": {
+    "name": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "tz": "America/Chicago"
+  },
+  "tripTimeZone": "Europe/Paris",
+  "foodBookingGuide": {
+    "title": "Restaurant Booking Guide",
+    "intro": "Most tables only open 2–6 weeks out — you can't book them in June. This is the order of operations for the ones that matter.",
+    "tiers": [
+      {
+        "when": "Now (call / book this week)",
+        "items": [
+          {
+            "name": "Il Santo Bevitore",
+            "city": "Florence",
+            "action": "Reserve online (their site or Dish Cult) for the evening of Sep 30 — fills on weeknights. Open daily; no phone-only constraint."
+          },
+          {
+            "name": "Afternoon Tea at Fortnum & Mason",
+            "city": "London",
+            "action": "Book online now; Diamond Jubilee Salon slots for Sep 16–19 fill months ahead."
+          },
+          {
+            "name": "Gasthaus Pöschl",
+            "city": "Vienna",
+            "action": "Call to reserve for Sep 6 (phone only, no online booking; cash only)."
+          }
+        ]
+      },
+      {
+        "when": "From early August (as each city's window opens)",
+        "items": [
+          {
+            "name": "De Belhamel, Trattoria Koevoet",
+            "city": "Amsterdam",
+            "action": "Koevoet booked for Aug 30, 20:45."
+          },
+          {
+            "name": "Zum fidelen Affen",
+            "city": "Salzburg",
+            "action": "Reserve a day or two ahead for Sep 4 (arrival-day dinner); closed Sun."
+          },
+          {
+            "name": "Bistro Bruut",
+            "city": "Bruges",
+            "action": "Reserve for the evening of Sep 1 — small room, books out several days ahead. Arrival night (Aug 31) stays walk-in."
+          }
+        ]
+      },
+      {
+        "when": "From mid-August (London, ~4 weeks out)",
+        "items": [
+          {
+            "name": "Noble Rot",
+            "city": "London",
+            "action": "Book online for Sep 16–19."
+          },
+          {
+            "name": "Connaught Bar",
+            "city": "London",
+            "action": "Reserve for a Mayfair evening with your parents."
+          }
+        ]
+      },
+      {
+        "when": "From early–mid September (≈2 weeks out)",
+        "items": [
+          {
+            "name": "Le Garet, Café des Fédérations",
+            "city": "Lyon",
+            "action": ""
+          },
+          {
+            "name": "Anice Stellato",
+            "city": "Venice",
+            "action": "Book a few days ahead for Sep 28 (closed Mon/Tue)."
+          },
+          {
+            "name": "Da Teo",
+            "city": "Rome",
+            "action": ""
+          },
+          {
+            "name": "Roscioli",
+            "city": "Rome",
+            "action": "The hardest table of the five Rome nights; online reservations open ~1 month ahead and vanish fast, so set a reminder for early September and book the instant the window flips (fall back to sister Rimessa Roscioli if full)."
+          }
+        ]
+      },
+      {
+        "when": "Once you're in town (reserve a few days ahead)",
+        "items": [
+          {
+            "name": "Hemingway Bar",
+            "city": "Prague",
+            "action": ""
+          },
+          {
+            "name": "Locale Firenze",
+            "city": "Florence",
+            "action": ""
+          },
+          {
+            "name": "The Jerry Thomas Speakeasy",
+            "city": "Rome",
+            "action": "Needs the website password + reservation."
+          },
+          {
+            "name": "Cordobar",
+            "city": "Berlin",
+            "action": ""
+          },
+          {
+            "name": "Door 74",
+            "city": "Amsterdam",
+            "action": ""
+          }
+        ]
+      }
+    ],
+    "footer": "Already confirmed: La Meunière and Racine (Lyon)."
+  },
+  "_notesNote": "Bottom of the Itinerary tab. {date:CityName} placeholders work here too.",
+  "notes": {
+    "bookInAdvance": [
+      "✓ Rijksmuseum (Amsterdam) — 10:00, Aug 30",
+      "✓ Belfry climb (Bruges) — 09:20, Sep 1 — timed slot, ticket in Apple Wallet,",
+      "✓ Ghent Altarpiece, Saint Bavo's Cathedral (Ghent) — 10:30, Sep 2 — timed entry into the viewing room and it sells out days ahead; booked at sintbaafskathedraal.be.",
+      "✓ Bruxelles-Midi → Köln Hbf ICE — 14:25–16:15, Sep 2, booked",
+      "✓ Munich → Salzburg Railjet/EC — morning of Sep 4 — bahn.de or oebb.at, its own ticket separate from the Nightjet",
+      "✓ Imperial Treasury (Vienna) — 15:00, Sep 7",
+      "Hofburg Sisi Museum/Imperial Apartments (Vienna) — 16:15, Sep 7",
+      "Porgy & Bess (Vienna) — 20:30, Sep 8 — David Helbock Sousaphon Trio; buy at porgy.at now, the room is small.",
+      "Belvedere (Vienna) — 09:00, Sep 9",
+      "✓ Hohenschönhausen / Stasi prison (Berlin) — 10:00, Sep 14",
+      "✓ Reichstag DOME (Berlin) — 18:15, Sep 13 — booking no. SYS-20260814-023003; arrive 18:00, passport required.",
+      "✓ Reichstag roof terrace (Berlin) — 18:45, Sep 14 — booking no. SYS-20260813-230240; arrive 18:30, passport required. KEPT DELIBERATELY as a free backup in case the Sep 13 dome is cancelled for parliamentary business or weather (notice comes by email only). Terrace only — the dome is closed Sep 14–18 for cleaning.",
+      "✓ Royal Cinque Ports golf — 11:00, Sep 17",
+      "✓ Louvre (Paris) — 14:00, Sep 20",
+      "✓ Sainte-Chapelle (Paris) — 09:00, Sep 21",
+      "✓ Notre-Dame (Paris) — 10:30, Sep 21",
+      "✓ Musée d'Orsay (Paris) — 10:00, Sep 22",
+      "✓ Versailles — 09:00, Sep 23",
+      "✓ Ober Mamma (Paris) — 20:00, Sep 23 — counter seat, party of 1, réservation 8HNJ6Y3FWEA9",
+      "✓ Bell Tower (Venice) — 18:30, Sep 27",
+      "✓ St. Mark's Basilica Complete Experience (Venice) — 09:30, Sep 28",
+      "✓ Doge's Palace (Venice) — 11:15, Sep 28",
+      "✓ Archiginnasio Anatomical Theatre (Bologna) — 14:30, Sep 29",
+      "✓ Florence Duomo / Brunelleschi Pass — 08:15, Sep 30",
+      "✓ Uffizi (Florence) — 10:00, Sep 30",
+      "✓ Siena Duomo — 13:30, Oct 1",
+      "✓ Accademia / the David (Florence) — 09:30, Oct 2",
+      "✓ Vatican Museums + Sistine Chapel — 08:00, Oct 5",
+      "✓ St. Peter's Basilica + Dome (stairs) — 14:30/15:30, Oct 5",
+      "✓ Galleria Borghese (Rome) — 13:00–15:00, Oct 7"
+    ]
+  },
+  "trainReminders": [
+    "<strong>Passholder seat reservations sell out.</strong> TGV, Frecciarossa, Eurostar & Railjet all require a separate seat reservation even with a rail pass.",
+    "On <strong>bahn.de</strong>, choose \"Eurail/Interrail pass\" as the ticket type to reserve German ICE seats cheaply and change them for free.",
+    "Keep mobile tickets and confirmation codes saved <strong>offline</strong> (screenshots) — station Wi-Fi and roaming can be unreliable.",
+    "✓ <strong>Nightjet NJ 469</strong> Köln 21:51 → München Ost 05:43 is booked and paid — sleeper cabin, wagon 434, seat 65. The Brussels→Köln and Munich→Salzburg legs are separate tickets and are <em>not</em> included.",
+    "✓ <strong>Bruxelles-Midi 14:25 → Köln Hbf 16:15</strong> is booked — direct, 1h50m, 1 traveller. Reached off the 13:25 Gent-Sint-Pieters train with a 32-minute change at Midi."
+  ]
+}
