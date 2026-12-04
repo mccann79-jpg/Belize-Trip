@@ -1,7 +1,9 @@
 {
   "stops": [
-    "1_san-ignacio",
-    "2_caye-caulker",
-    "3_san-pedro"
+    "1_belize-city-arrival",
+    "2_san-ignacio",
+    "3_caye-caulker",
+    "4_san-pedro",
+    "5_belize-city-return"
   ]
 }

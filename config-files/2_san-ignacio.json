@@ -10,7 +10,7 @@
   "nights": 2,
   "lat": 17.1561,
   "lng": -89.0714,
-  "arrival": "✈ ORD/BOS→BZE",
+  "arrival": "🚐 Belize City→San Ignacio",
   "hub": true,
   "weather": {
     "tempRange": "EST — check forecast",
@@ -33,15 +33,15 @@
     "ATM cave (limited spots)"
   ],
   "leg": {
-    "mode": "✈",
-    "route": "ORD / BOS → BZE → San Ignacio",
-    "detail": "American Airlines via MIA (Boston, Chicago); shared shuttle ~2 hrs (EST)",
-    "duration": "~2h shuttle (EST)",
+    "mode": "🚐",
+    "route": "Belize City (BZE) → San Ignacio",
+    "detail": "Shared airport shuttle, ~2 hrs (EST)",
+    "duration": "~2h (EST)",
     "fee": "$20–40 pp (EST)",
     "feeSub": "shuttle",
-    "when": "13:47–~16:30 (EST)",
+    "when": "14:30–16:30",
     "urgency": "soon",
-    "note": "Both flights land 1:47 PM — share one shuttle. Boston: AA 7:20 AM BOS→MIA→BZE. Chicago: AA 7:00 AM ORD→MIA→BZE. United nonstop ORD→BZE NOT YET CHECKED.",
+    "note": "Share one shuttle — both flights land 1:47 PM. Avoid driving at night between towns.",
     "booked": ""
   },
   "hotel": {
@@ -71,11 +71,11 @@
       "date": "2027-02-09",
       "activities": [
         {
-          "name": "Land at BZE · shared shuttle to San Ignacio",
-          "time": "13:47",
+          "name": "Shuttle BZE to San Ignacio",
+          "time": "14:30",
           "endTime": "16:30",
           "cost": "30",
-          "desc": "Both flights land 1:47 PM. Shuttle ~2 hrs, $20–40 pp (ESTIMATE). Don't linger in Belize City."
+          "desc": "~2 hrs, $20–40 pp (ESTIMATE). Booking not made yet."
         },
         {
           "name": "Dinner in town",

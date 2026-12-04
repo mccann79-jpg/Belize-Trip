@@ -1,0 +1,56 @@
+{
+  "_city": "BELIZE CITY (BZE)",
+  "photos": [],
+  "act": 0,
+  "trainRegion": 0,
+  "staysRegion": 0,
+  "name": "Belize City (BZE)",
+  "country": "bz",
+  "start": "2027-02-09",
+  "nights": 0,
+  "lat": 17.5391,
+  "lng": -88.3082,
+  "arrival": "✈ ORD/BOS→BZE",
+  "weather": {
+    "tempRange": "EST — check forecast",
+    "type": "Dry season (general knowledge)",
+    "sunrise": "",
+    "sunset": ""
+  },
+  "language": {
+    "native": "English",
+    "nativePct": 100,
+    "englishPct": 100
+  },
+  "description": "Arrival airport (Philip Goldson International). Landing only: both flights arrive 1:47 PM and go straight on to San Ignacio by shared shuttle. Spend as little time in Belize City as possible.",
+  "highlights": [
+    "Philip Goldson Intl (BZE)"
+  ],
+  "specialHighlights": [],
+  "leg": {
+    "mode": "✈",
+    "route": "ORD / BOS → BZE",
+    "detail": "American Airlines via MIA (Chicago and Boston); United nonstop ORD→BZE NOT YET CHECKED",
+    "duration": "flight",
+    "fee": "$816 CHI / $687 BOS",
+    "feeSub": "fare",
+    "when": "13:47",
+    "urgency": "soon",
+    "note": "Chicago: AA 7:00 AM ORD→MIA→BZE. Boston: AA 7:20 AM BOS→MIA→BZE. Both land 1:47 PM.",
+    "booked": ""
+  },
+  "plan": [
+    {
+      "date": "2027-02-09",
+      "activities": [
+        {
+          "name": "Land at BZE",
+          "time": "13:47",
+          "endTime": "14:30",
+          "cost": "",
+          "desc": "Both flights land 1:47 PM — meet your brother and share one shuttle to San Ignacio. Immigration/baggage time is a guess."
+        }
+      ]
+    }
+  ]
+}

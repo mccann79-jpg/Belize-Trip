@@ -44,18 +44,6 @@
     "note": "CONFIRM the Feb 14 water taxi schedule.",
     "booked": ""
   },
-  "legOut": {
-    "mode": "⛴",
-    "route": "San Pedro → BZE",
-    "detail": "Water taxi out by ~9:30 AM, ~75 min (EST); Tropic Air hop is the lower-stress option (verify)",
-    "duration": "~75 min (EST)",
-    "fee": "price not provided",
-    "feeSub": "",
-    "when": "09:30–~10:45",
-    "urgency": "soon",
-    "note": "At BZE by ~12:15 PM for the 2:45 PM Chicago flight (Boston flight 3:49 PM). CONFIRM Feb 16 schedule.",
-    "booked": ""
-  },
   "hotel": {
     "neighborhood": "San Pedro",
     "bookedTotal": "",

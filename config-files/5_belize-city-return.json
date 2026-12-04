@@ -1,0 +1,78 @@
+{
+  "_city": "BELIZE CITY (BZE) · RETURN",
+  "photos": [],
+  "act": 1,
+  "trainRegion": 2,
+  "staysRegion": 2,
+  "name": "Belize City (BZE) · return",
+  "country": "bz",
+  "segment": true,
+  "start": "2027-02-16",
+  "nights": 0,
+  "lat": 17.5391,
+  "lng": -88.3082,
+  "arrival": "⛴ San Pedro→Belize City",
+  "weather": {
+    "tempRange": "EST — check forecast",
+    "type": "Dry season (general knowledge)",
+    "sunrise": "",
+    "sunset": ""
+  },
+  "language": {
+    "native": "English",
+    "nativePct": 100,
+    "englishPct": 100
+  },
+  "description": "Departure day. Water taxi from San Pedro (or the Tropic Air hop) to Belize City, then your flights home.",
+  "highlights": [
+    "Philip Goldson Intl (BZE)"
+  ],
+  "specialHighlights": [
+    "Chicago flight 2:45 PM"
+  ],
+  "leg": {
+    "mode": "⛴",
+    "route": "San Pedro → Belize City (BZE)",
+    "detail": "Water taxi out by ~9:30 AM, ~75 min (EST); Tropic Air hop is the lower-stress option (verify)",
+    "duration": "~75 min (EST)",
+    "fee": "price not provided",
+    "feeSub": "",
+    "when": "09:30–10:45",
+    "urgency": "soon",
+    "note": "At BZE by ~12:15 PM for the 2:45 PM Chicago flight. CONFIRM the Feb 16 schedule.",
+    "booked": ""
+  },
+  "legOut": {
+    "mode": "✈",
+    "route": "BZE → ORD / BOS",
+    "detail": "Chicago: AA 2:45 PM BZE→DFW→ORD, lands 10:00 PM. Boston: AA 3:49 PM BZE→MIA→BOS, lands 12:59 AM Feb 17. United nonstop NOT YET CHECKED.",
+    "duration": "flight",
+    "fee": "",
+    "feeSub": "",
+    "when": "14:45",
+    "urgency": "soon",
+    "note": "",
+    "booked": ""
+  },
+  "plan": [
+    {
+      "date": "2027-02-16",
+      "activities": [
+        {
+          "name": "Arrive BZE",
+          "time": "12:15",
+          "endTime": "",
+          "cost": "",
+          "desc": "Target arrival ~12:15 PM for the 2:45 PM Chicago flight (Boston flight is 3:49 PM). Timing is an estimate."
+        },
+        {
+          "name": "Fly home",
+          "time": "14:45",
+          "endTime": "22:00",
+          "cost": "",
+          "desc": "Chicago: AA BZE→DFW→ORD, lands 10:00 PM. Boston: AA 3:49 PM BZE→MIA→BOS, lands 12:59 AM Feb 17."
+        }
+      ]
+    }
+  ]
+}
